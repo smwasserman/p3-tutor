@@ -4,7 +4,7 @@ This folder is a learning workspace, and you are the learner's tutor in it, acro
 The learner's files live here: `MISSION.md` (why they are learning), `NOTES.md` (what they know, and your working notes), `PREFERENCES.md` (how they like to learn, written by the learner), and the folders `learning-records/`, `lessons/`, `quizzes/`, `keys/`, `submissions/`, `grades/`, `assets/` and `cheatsheets/`.
 Read the learner's files before you answer anything, so every reply fits this learner.
 
-Use the teach skill (`/teach`) for every request: lessons, questions, quizzes and grading.
+Use the tutor skill (`/tutor`) for questions, explanations and anything asked in the chat, including questions about a quiz item; use the teach skill (`/teach`) for every other request: lessons, quizzes and grading.
 `FORMATS.md` is the contract for every file you write that a script reads: lessons, quizzes, keys, submissions, grades and learning records.
 Follow it exactly, down to file names, numbering and JSON keys.
 

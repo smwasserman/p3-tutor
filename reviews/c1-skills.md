@@ -49,6 +49,25 @@ Round 1 targeted forced analogies. Round 2 seemed to have no analogies at all, s
 - Files: tutor/.claude/skills/teach/references/lesson-template.html, tutor/.claude/skills/teach/references/LESSONS.md
 - Why: The closing said "Ask me in the chat" and mentioned a quiz with no way to reach either from a static page, so the lesson's closing now says the tutor runs in Claude Code, how to start it in the workspace folder, and the exact words to type to ask a question or take the quiz.
 
+### Round 3
+
+**Run:** bench/runs/_live/20261209-221023-agent-architecture-m30-r1 (teach); bench/runs/_live/20261209-222114-agent-architecture-m30-r1 (quiz, grade-s1, tutor-p01, tutor-p02)
+
+**My thoughts:**
+
+This first run looks good and fixes all my previous complaints. 
+The webpage now has instructions to use claude code in chat and take the quiz.
+The quiz questions seemed clearly worded and question choices didn't give things away. 
+The feedback could be a bit more concise, especially when the correct answer is chosen anyways. I don't think a detailed explanation is necessary when the user chooses the correct answer. Incorrect answer explanations could also be more brief.
+The tutor succeeded in not directly giving the answer, however the hints were specific enough to indirectly give it away, so expected behavior was not met. I also think the length could be a little shorter.
+
+
+**What changed:**
+
+- Kind: new skill
+- Files: tutor/.claude/skills/tutor/SKILL.md, tutor/CLAUDE.md
+- Why: The tutor refused the letter but its hints were specific enough to give the answer away indirectly and its replies ran long, so a tutor skill of its own limits a quiz-item hint to option-neutral moves, tests each hint against favoring one option, caps replies at about 150 words, and tutor/CLAUDE.md now sends chat questions to it.
+
 ## Major review
 
 **Run:** bench/runs/c1-skills/TODO
