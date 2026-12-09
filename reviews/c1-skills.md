@@ -33,17 +33,21 @@ I decided to update PREFERENCES.md after this run.
 
 ### Round 2
 
-**Run:** TODO
+**Run:** bench/runs/_live/20261209-214803-agent-architecture-m30-r1
 
 **My thoughts:**
 
-TODO
+This run is definitely an improvement. 
+The round 1 change seemed to help and this lesson did not reference bookkeeping ids. 
+The lesson ends with "anything unclear? Ask me in the chat" but since it only shows me a static webpage this isn't something I can actually do. 
+Below that it also tells me about a quiz on the lesson without any link I can click or way to take it. If its going to include that information in the web page, there should be some explanation on how to access those things.
+Round 1 targeted forced analogies. Round 2 seemed to have no analogies at all, so I may have been a little over aggressive, but it's also possible they just really weren't necessary.
 
 **What changed:**
 
-- Kind: TODO
-- Files: TODO
-- Why: TODO
+- Kind: modified skill
+- Files: tutor/.claude/skills/teach/references/lesson-template.html, tutor/.claude/skills/teach/references/LESSONS.md
+- Why: The closing said "Ask me in the chat" and mentioned a quiz with no way to reach either from a static page, so the lesson's closing now says the tutor runs in Claude Code, how to start it in the workspace folder, and the exact words to type to ask a question or take the quiz.
 
 ## Major review
 

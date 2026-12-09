@@ -44,7 +44,7 @@ When no length is asked for, use the one `PREFERENCES.md` implies, or 15 minutes
 5. **Worked example, then practice:** a worked example step by step, then a similar task for the learner with the steps faded, and the solution on demand.
 6. **Summary:** the key ideas in three to five lines, and a prompt to explain the main idea in their own words before moving on.
 7. **Go further:** the primary source, the single most high-quality, high-trust resource you found, to read or watch next; two to four other sources you cited; and a community where they can test the skill (see Wisdom below).
-8. **Closing:** a reminder that they can ask you follow-up questions in the chat about anything unclear, and that a short quiz on this lesson is ready when they are.
+8. **Closing:** the lesson is a static page, so say how to reach you: start `claude` in a terminal in the workspace folder and ask there. Then remind them they can ask follow-up questions about anything unclear, with one example request, and that a short quiz on this lesson is ready, with the exact words to type to take it ("Quiz me on quiz NNNN"). Use the template's closing.
 
 ## Examples and analogies
 
