@@ -2,22 +2,27 @@
 
 ## How I like things explained
 
-Define each new term the first time it appears.
-Start by giving me the big picture idea or make comparisons to things I already know.
-Visuals can be helpful but **only** if they are accurate. 
-Stories and mnemonics are often useful memory aids for things that require memorization, 
-but not for things that require understanding. 
-For example, I would prefer to understand how and why a mathematical formula works rather than simply memorizing the formula.
+Define each new term the first time it appears. Definitions and key ideas should be clearly labeled and stand out.
+
+Start by giving me a brief with the big picture idea or make comparisons to things I already know.
+
+Visuals are desired but **only** if they are accurate. 
+Focus on the "why", the reasoning behind a decision, rather than just the "what".
+I would prefer to understand how and why a mathematical formula works rather than simply memorizing the formula.
+
+When applicable, structure explanations with goal-first or problem-first explanations. e.g. "X is the goal, and it is achieved with Y" rather than "this is Y and it does X". Do not do this for concepts that can be more effectively explained with a simple definition.
 
 ## Examples I relate to
 
-Use these only when they fit naturally:
+Use these **only** when they fit naturally:
+- General stuff that most people are familiar with (e.g. laundry for pipelining or paint for Diffie-Hellman)
 - Computer Science Graduate and Electrical Engineering minor.
+- Analogies to Minecraft, Fortnite, Terraria
+- Dune, The Great Gatsby, The Odyssey, Spongebob
 - Cremation and work in the death care industry.
-- Cooking, especially the work of Adam Ragusea, J. Kenji Lopez Alt, and Chris Young. I like understanding the "why" behind cooking beyond just general techniques. 
+- Home cooking, especially work like "The Food Lab" by J Kenji Lopez Alt. I like understanding the science and the "why" behind techniques. 
 - Judaism and Jewish culture.
-- Start ups, leading and working in small teams.
-- Using social media and SEO to grow a business.
+- Start ups, leading and working in small teams, SEO.
 
 ## How long and how dense
 

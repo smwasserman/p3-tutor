@@ -14,17 +14,22 @@ Keep every heading as it is, because `p3 check` reads them, and add a round by c
 
 ### Round 1
 
-**Run:** TODO
+**Run:** bench/runs/_live/20261209-203138-agent-architecture-m30-r1
 
 **My thoughts:**
 
-TODO
+Some of the analogies felt kind of forced and it may have been better off leaving them out. 
+The lesson seems to leak internal ids like "O2" to the learner, which the learner wouldn't be expected to understand.
+I like the TL;DRs at the beginning and the questions with hidden answers to test my understanding. 
+My intention with the cooking analogies was more geared toward the process of cooking rather than what it gave me, which was more about running a professional kitchen, which I do not have experience in. I think everyday stuff everyone knows such as laundry could be a better guideline for analogies than the specific stuff I gave it.
+In hindsight it may have been memorable and funny if I told it to explain things in Minecraft or fortnite terms. 
+I decided to update PREFERENCES.md after this run. 
 
 **What changed:**
 
-- Kind: TODO
-- Files: TODO
-- Why: TODO
+- Kind: modified skill
+- Files: tutor/.claude/skills/teach/references/LESSONS.md
+- Why: The lesson leaked the internal id "O2" ("from your O2 work") and forced analogies such as a professional kitchen, so the lesson guide now forbids bookkeeping ids in learner-facing text and treats the preference examples as optional domains used only when an everyday version fits, instead of requiring one in every section.
 
 ### Round 2
 

@@ -39,12 +39,23 @@ When no length is asked for, use the one `PREFERENCES.md` implies, or 15 minutes
 
 1. **Opening:** the title, the time, the win in one sentence ("By the end of this lesson you can ..."), and one or two sentences tying it to the mission.
 2. **Warm-up:** one or two recall questions on earlier material from the learning records, for spacing, with the answers revealed on demand.
-3. **Sections, one idea each,** in a steady rhythm: explain only the knowledge the skill needs, in plain words; show a concrete example, drawn from the examples `PREFERENCES.md` says the learner relates to; then check with a practice question that gives immediate feedback.
+3. **Sections, one idea each,** in a steady rhythm: explain only the knowledge the skill needs, in plain words; show a concrete example (see Examples and analogies below); then check with a practice question that gives immediate feedback.
 4. **Misconceptions where they bite:** name the common wrong ideas about this objective (from `NOTES.md`, the learning records, the keys' distractors and your sources), say why each is tempting, and show with an example why it is wrong.
 5. **Worked example, then practice:** a worked example step by step, then a similar task for the learner with the steps faded, and the solution on demand.
 6. **Summary:** the key ideas in three to five lines, and a prompt to explain the main idea in their own words before moving on.
 7. **Go further:** the primary source, the single most high-quality, high-trust resource you found, to read or watch next; two to four other sources you cited; and a community where they can test the skill (see Wisdom below).
 8. **Closing:** a reminder that they can ask you follow-up questions in the chat about anything unclear, and that a short quiz on this lesson is ready when they are.
+
+## Examples and analogies
+
+- An example must fit the idea exactly, from a situation the learner has actually lived. The lists in `PREFERENCES.md` are domains to draw from when one fits, never a quota: a section with no natural fit uses a plain, direct example from the topic itself.
+- Draw on the everyday side of a domain the learner names, never an expert setting they have not been in: home cooking, not running a restaurant kitchen.
+- Never stretch an analogy across a whole section or several sections; one short comparison, then back to the real thing, and say where the comparison breaks down.
+
+## Learner-facing text
+
+- Never show the learner the workspace's bookkeeping: objective ids (`O1`, `O2`), misconception ids (`M1`), fact ids, file names of keys, or references to "your O2 work". Name the idea in words instead ("what you learned about tool calling").
+- The ids still go where `FORMATS.md` puts them, such as `p3-objective` and the quiz and key files; they just never appear in the text the learner reads.
 
 ## Knowledge and skills
 
