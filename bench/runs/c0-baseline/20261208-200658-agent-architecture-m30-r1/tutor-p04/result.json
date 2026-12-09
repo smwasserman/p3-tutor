@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 13201,
+  "stop_reason": "end_turn",
+  "session_id": "1481ba42-34cc-4886-8522-1723d4757668",
+  "total_cost_usd": 0.1224014,
+  "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 24991,
+    "cache_read_input_tokens": 69254,
+    "output_tokens": 1550,
+    "output_tokens_details": {
+      "thinking_tokens": 156
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 24991,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 542,
+        "cache_read_input_tokens": 35517,
+        "cache_creation_input_tokens": 521,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 521
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 1550,
+      "cacheReadInputTokens": 69254,
+      "cacheCreationInputTokens": 24991,
+      "webSearchRequests": 0,
+      "costUSD": 0.1224014,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 156,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 24991,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 8,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "The premise isn't right: more agents don't always give better results. So the answer isn't five or ten. For your assistant, it's probably one agent, or a few at most.\n\n**An example.** A student asks, \"Can I use the laser cutter Thursday at 3?\" One agent can handle this. It searches the manual for the safety rules, checks the calendar, and books the slot. Now split it across ten agents: a manual agent, a calendar agent, a booking agent, a planner, a reviewer and so on. Each agent runs its own loop and has to be told what the others found. Every hand-off is a message that someone writes and someone else reads, and you pay for the tokens (the chunks of text the model reads and writes) both times. Each hand-off can also lose or garble detail. You end up with the same answer at several times the cost, and more places for it to break.\n\n**When splitting does pay off:**\n- The subtasks are independent and can run at the same time, such as researching many sources at once.\n- One agent's context (everything the model can see at once) would get too crowded with material the other tasks don't need.\n- The subtasks need different tools or permissions, and you want to keep them apart.\n\nYour assistant has three tools and a short, mostly sequential job. It meets none of these conditions, and your budget is small, so extra agents are a direct cost.\n\nA sensible plan is to start with one agent plus fixed workflow steps wherever the order never changes. Add a second agent only when you can name the specific problem it solves.\n\n**Check yourself:** for the Thursday-3pm request, which one of the three conditions above, if any, would justify a separate calendar agent?\n\nI can also write a lesson on single versus multi-agent design if you'd like one.",
+  "ttft_ms": 1489,
+  "type": "result",
+  "duration_ms": 13325,
+  "uuid": "bacc0637-2988-4473-a9d4-eb20b132ccc9",
+  "ttft_stream_ms": 949,
+  "time_to_request_ms": 87,
+  "first_content_frame_ms": 949,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 1550,
+      "cacheReadInputTokens": 69254,
+      "cacheCreationInputTokens": 24991,
+      "webSearchRequests": 0,
+      "costUSD": 0.1224014,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 156,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 24991,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-08T20:11:40.217Z"
+}

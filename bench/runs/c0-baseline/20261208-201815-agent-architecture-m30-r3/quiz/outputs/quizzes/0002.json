@@ -1,0 +1,68 @@
+{
+  "id": "0002",
+  "objective": "O4",
+  "title": "Workflows, agents and who owns the control flow",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "When people build systems around a language model, what separates an agent from a workflow?",
+      "options": [
+        {"id": "a", "text": "An agent calls a language model, but a workflow never calls one"},
+        {"id": "b", "text": "In an agent the model picks the next step, but in a workflow code does"},
+        {"id": "c", "text": "An agent can use several tools, but a workflow can only use one tool"},
+        {"id": "d", "text": "An agent runs on a larger model, but a workflow needs a smaller one"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Four designs for parts of the makerspace assistant are described below. Which one is an agent?",
+      "options": [
+        {"id": "a", "text": "The code always searches the manuals, then asks the model to write an answer from the results"},
+        {"id": "b", "text": "The code asks the model to label each question, then runs a fixed handler for that label"},
+        {"id": "c", "text": "The model chooses a tool each turn and keeps going until it decides the request is done"},
+        {"id": "d", "text": "The code runs three checks in a set order, then asks the model to summarize the results"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Booking always goes the same way: check the calendar for the slot, ask the student to confirm, then write the booking. The steps and their order never change. What is the better design for this part of the assistant, and why?",
+      "options": [
+        {"id": "a", "text": "An agent, because a model that judges every step is safer for bookings"},
+        {"id": "b", "text": "An agent, because only an agent is allowed to call the booking tools"},
+        {"id": "c", "text": "An agent, because it could handle new kinds of requests in the future"},
+        {"id": "d", "text": "A fixed workflow, because the steps are known so code can run them in order"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O4",
+      "stem": "In one design, the model reads a student's question and outputs only one word, either \"manual\" or \"booking\". The code then sends the question down a fixed manual-answering path or a fixed booking path. Who owns the control flow here, the model or the code, and why?"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Your budget is small, so you want an agent only where its flexibility is worth the extra cost. Which request is the best fit for an agent?",
+      "options": [
+        {"id": "a", "text": "\"My print keeps failing halfway; find out why and what I should rebook.\""},
+        {"id": "b", "text": "\"Book the laser cutter for Tuesday at 2 pm, if it is free then.\""},
+        {"id": "c", "text": "\"What are the opening hours of the woodshop on Fridays?\""},
+        {"id": "d", "text": "\"Show me which machines I have finished training on so far.\""}
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "numeric",
+      "objective": "O4",
+      "stem": "A fixed workflow for answering a manual question always makes 2 model calls. An agent for the same question makes 5 model calls on average. Assume every call costs the same. Over 200 student questions, how many more model calls does the agent make than the workflow?",
+      "unit": "model calls"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "quiz": "0001",
+  "submission": "s2",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Right: the loop is what makes it an agent. A longer prompt or a bigger model changes what one call can do, but not the structure of the system."
+    },
+    {
+      "id": "q2",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Right: the model outputs a request that names the tool and gives the arguments. Your program runs check_calendar and sends the result back. Keep this split in mind when you design the assistant: the model asks, the program acts."
+    },
+    {
+      "id": "q3",
+      "verdict": "wrong",
+      "misconception": "M6",
+      "feedback": "You chose to leave it running, on the idea that it will get there eventually. That is tempting, but the agent is repeating the same edit and getting the same failure, so more steps add nothing. It will not break out of that on its own, and every extra step costs money. The safeguard is a stopping condition, such as a step limit that ends the loop and reports back to a person (option b). This matters for your budget too."
+    },
+    {
+      "id": "q4",
+      "verdict": "partial",
+      "misconception": "M4",
+      "feedback": "Your number, 4, is right, and your count is right: three tool requests plus the final answer. The reasoning has a flaw, though. You wrote that the model 'runs' each tool. It doesn't. Each time it is called, it only outputs a request. The program runs the tool and calls the model again with the result. The tool runs are not model calls. So the 4 comes from 3 requests + 1 final answer, and the model never runs anything itself."
+    },
+    {
+      "id": "q5",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Right on both parts: the result goes back in as the next input, and the model uses it to decide its next step. Your group-chat comparison works. One addition: the model keeps no state between calls, so the program has to put the result in front of it each time. That is why what goes into the context matters for cost."
+    },
+    {
+      "id": "q6",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "The name does help: check_calendar suggests it is for the calendar. But the name alone is not enough, and it can mislead. The model works from the whole description the program gives it: the name, what the tool does and the parameters it takes. It picks the tool whose description fits the need. For your assistant, a clear description of each tool is the most important thing you will write."
+    }
+  ],
+  "summary": "You have the loop down, and you know that the model asks for a tool and the program carries it out (q1, q2, q5). That is a clear gain on your first attempt. Three things to work on. First, the loop needs a stopping condition: an agent that is stuck will not fix itself, so you need a step limit (q3). Second, in q4 you still said the model 'runs' the tools. The program runs them, and the model only requests them. Third, the model chooses tools from their full descriptions, not from the name alone (q6). Next step: write a two-sentence description for your check_calendar tool, then say what the program does if the model calls it 40 times in a row."
+}

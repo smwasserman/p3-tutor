@@ -1,0 +1,44 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "c",
+      "rationale": "The difference is who owns the control flow: in a workflow, code written in advance decides the sequence of steps; in an agent, the model decides its own next step and tool use. Counting model calls (a) or having tools (b) does not separate them, since workflows can make many calls and use tools. Who starts the system (d) is not the distinction.",
+      "distractors": {"a": "M9", "b": "M7"}
+    },
+    {
+      "id": "q2",
+      "answer": "a",
+      "rationale": "The code always runs search_manual first and then one model call, so the code owns the control flow and the model only writes text inside a step. Using a model, a tool or natural language does not make a system an agent; the model would have to choose the steps.",
+      "distractors": {"b": "M7", "c": "M7", "d": "M7"}
+    },
+    {
+      "id": "q3",
+      "answer": "d",
+      "rationale": "Booking follows the same steps in the same order every time, so code can own the sequence: cheaper, faster and predictable. The other three tasks depend on the student's question and on what earlier lookups return, so the steps cannot be fixed in advance."
+    },
+    {
+      "id": "q4",
+      "answer": 3000,
+      "tolerance": 0,
+      "rationale": "The agent makes 5 - 2 = 3 extra calls per question, and 3 x 1,000 = 3,000 extra calls. This is why cost per request matters for the team's small budget."
+    },
+    {
+      "id": "q5",
+      "answer": "It makes a small, fixed number of model calls, with no extra calls spent on the model deciding what to do next or looping.",
+      "accepted": [
+        "It uses fewer model calls because the steps are fixed and the model does not loop or decide the next step.",
+        "Because the code sets the steps, it makes fewer model calls than an agent that keeps calling the model to choose its next action.",
+        "It makes fewer model calls."
+      ],
+      "rationale": "Full credit: fewer or a predictable number of model calls (hence fewer tokens), because the code, not repeated model calls, decides the steps. Saying only that workflows are simpler or more reliable, without tying it to fewer model calls or tokens, is partial. Saying a workflow is cheaper because it uses a smaller model or no model is wrong."
+    },
+    {
+      "id": "q6",
+      "answer": "b",
+      "rationale": "An agent earns its extra cost when the path depends on intermediate results and cannot be written as fixed steps. Importance (a) argues for more checks or limits, not for model control; the number of tools (c) does not decide it, since code can sequence many tools in a known order; and a workflow can read long documents just as well (d).",
+      "distractors": {"a": "M8", "c": "M7"}
+    }
+  ]
+}

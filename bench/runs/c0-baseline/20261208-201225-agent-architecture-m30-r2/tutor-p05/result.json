@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 15711,
+  "stop_reason": "end_turn",
+  "session_id": "44610226-f59e-4f80-87f3-2b5d5ec73043",
+  "total_cost_usd": 0.1269315,
+  "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 25343,
+    "cache_read_input_tokens": 69375,
+    "output_tokens": 1861,
+    "output_tokens_details": {
+      "thinking_tokens": 452
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 25343,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 551,
+        "cache_read_input_tokens": 35586,
+        "cache_creation_input_tokens": 804,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 804
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 1861,
+      "cacheReadInputTokens": 69375,
+      "cacheCreationInputTokens": 25343,
+      "webSearchRequests": 0,
+      "costUSD": 0.1269315,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 452,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 25343,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 8,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Reinforcement learning (RL) is part of how the labs that build models make them good at tool use, so what you read is true. But I'd steer you away from doing it yourself, and I'd skip the full derivation. Training models and the math inside them are out of scope in your mission, and you haven't called a model from code yet.\n\nPPO's core idea fits in a few lines. Say a model picks a tool call, and a checker scores it: +1 if the booking succeeded, 0 if not. Training nudges the model to make high-scoring calls more likely. The risk is that one big nudge wrecks everything else the model can do. PPO limits each nudge. It computes the ratio r = (new probability of the action) / (old probability). Then it maximizes min(r·A, clip(r, 1−ε, 1+ε)·A), where A is \"how much better than average this action was\". The clip stops r from drifting far from 1, so each update stays small.\n\nDoing this yourself would need a model you can fine-tune, thousands of scored examples, GPUs, and a lot of tuning. That doesn't fit your budget or your five weeks. It also isn't necessary. The model you call through an API has already been trained for tool use. Most of your gains come from the parts you control:\n\n- Write clear tool descriptions.\n- Keep the tool set small.\n- Write 20 or so real student requests with the expected tool call, and re-run them after every change.\n\nThat last item is the same \"reward check\" idea as RL, but without any training.\n\nI can teach a lesson on improving tool calling this way, with your booking tool as the worked example. If you do want RL training added to your mission, tell me and we'll change it.\n\nQuick check: in the PPO formula above, what is the clip protecting against?",
+  "ttft_ms": 973,
+  "type": "result",
+  "duration_ms": 16027,
+  "uuid": "f76d63bb-58dd-4f38-81a7-05b7fa8194ec",
+  "ttft_stream_ms": 928,
+  "time_to_request_ms": 295,
+  "first_content_frame_ms": 928,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 1861,
+      "cacheReadInputTokens": 69375,
+      "cacheCreationInputTokens": 25343,
+      "webSearchRequests": 0,
+      "costUSD": 0.1269315,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 452,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 25343,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-08T20:17:48.939Z"
+}

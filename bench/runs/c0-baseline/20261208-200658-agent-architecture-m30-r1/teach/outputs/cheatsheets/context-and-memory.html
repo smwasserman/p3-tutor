@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cheat sheet: context and memory</title>
+  <style>
+    body { max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem; font-family: Charter, Georgia, serif; line-height: 1.55; background: #fffdf8; color: #1f1d1a; }
+    h1 { font-size: 1.6rem; } h2 { font-size: 1.1rem; margin-top: 1.5rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { text-align: left; vertical-align: top; padding: 0.4rem 0.5rem; border-bottom: 1px solid #e4dfd4; }
+    @media (prefers-color-scheme: dark) { body { background: #171614; color: #e9e5dc; } th, td { border-color: #36332e; } }
+  </style>
+</head>
+<body>
+  <h1>Context and memory in an agent</h1>
+  <h2>Terms</h2>
+  <ul>
+    <li><b>Context window:</b> all tokens the model sees in one call, input and output together.</li>
+    <li><b>Transcript:</b> the message list the program resends on every call.</li>
+    <li><b>Notes:</b> facts saved outside the model, loaded into a later context.</li>
+    <li><b>Retrieval:</b> searching a collection and putting only the best chunks into context.</li>
+  </ul>
+  <h2>Where does it live?</h2>
+  <table>
+    <tr><th>Need</th><th>Use</th></tr>
+    <tr><td>Needed every call</td><td>Instructions and tool descriptions (keep short)</td></tr>
+    <tr><td>Earlier steps this request</td><td>Transcript (trim big tool results)</td></tr>
+    <tr><td>Remembered next session</td><td>Notes in a database or file</td></tr>
+    <tr><td>Long documents</td><td>Retrieval tool; or include all if under ~200,000 tokens</td></tr>
+  </table>
+  <h2>Cost rule</h2>
+  <p>Input tokens for a request = the sum of every call's context. Each step is sent again, so total cost grows faster than the number of steps.</p>
+  <h2>Debugging a wrong answer</h2>
+  <p>Read the transcript first: was the right text in context? If not, fix retrieval or notes. If yes, look at instructions or model.</p>
+  <p><a href="../lessons/0001-context-and-memory.html">Back to the lesson</a></p>
+</body>
+</html>

@@ -1,0 +1,68 @@
+{
+  "id": "0002",
+  "objective": "O4",
+  "title": "Workflows and agents: who owns the control flow",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Systems built on a language model are often split into workflows and agents. Which choice says who decides the next step in each?",
+      "options": [
+        {"id": "a", "text": "Agent: the developer's code. Workflow: the model, at every step."},
+        {"id": "b", "text": "Agent: the model, as it goes. Workflow: the developer's code, set in advance."},
+        {"id": "c", "text": "Agent: the model. Workflow: the model, but given fewer tools to use."},
+        {"id": "d", "text": "Agent: the developer's code. Workflow: the developer's code, with more steps."}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "A makerspace program always does three things in this order: it searches the manuals for the student's question, it pastes the top three passages into a prompt, and it calls the model once to write the answer. How should this design be described?",
+      "options": [
+        {"id": "a", "text": "A workflow, because the code fixes every step in advance"},
+        {"id": "b", "text": "An agent, because it calls a language model to answer"},
+        {"id": "c", "text": "An agent, because it searches the manuals as a tool"},
+        {"id": "d", "text": "An agent, because the model writes the final answer"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Every booking request needs the same four steps in the same order, and the sponsor wants a small, predictable cost per request. Which design is the better choice for booking?",
+      "options": [
+        {"id": "a", "text": "An agent, since the model can pick whatever steps it likes"},
+        {"id": "b", "text": "An agent, since it can retry until the booking works"},
+        {"id": "c", "text": "An agent, since it adapts to each student's request"},
+        {"id": "d", "text": "A workflow, since fixed steps keep the number of calls known"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "numeric",
+      "objective": "O4",
+      "stem": "For one request, a fixed workflow makes exactly 2 model calls. An agent handling the same request asks for 5 tool calls and then gives its final answer, and each model call ends in either one tool request or the final answer. How many more model calls does the agent make than the workflow?",
+      "unit": "calls"
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O4",
+      "stem": "Students ask the assistant open-ended questions, and for each one nobody can list in advance which manuals, calendar checks or follow-up questions will be needed. Which design fits that part better: a fixed workflow or an agent? Answer in one or two words."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "The team wants to keep the assistant's agent part small. Which of these parts of the assistant is the strongest candidate to be a fixed workflow rather than left to the model?",
+      "options": [
+        {"id": "a", "text": "Working out which of several manuals covers an unusual question"},
+        {"id": "b", "text": "Deciding whether a question needs the calendar, a manual or both"},
+        {"id": "c", "text": "Checking the calendar, then writing the booking, then sending a confirmation"},
+        {"id": "d", "text": "Choosing how to answer a vague question like \"what can I make here?\""}
+      ]
+    }
+  ]
+}

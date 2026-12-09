@@ -1,0 +1,38 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "a",
+      "rationale": "The model works only from the text in its context. A rule held in the program's configuration but never sent to the model is invisible to it, so it may book the machine."
+    },
+    {
+      "id": "q2",
+      "answer": 9000,
+      "tolerance": 1,
+      "rationale": "Call 1 sends 2,000, call 2 sends 3,000, call 3 sends 4,000: total 9,000. Each call resends the whole history. An answer of 4,000 counts only the final history size, and 6,000 counts only new content."
+    },
+    {
+      "id": "q3",
+      "answer": "b",
+      "rationale": "Nothing survives a session unless it is saved. A saved record loaded at session start puts the information back into the new context."
+    },
+    {
+      "id": "q4",
+      "answer": "It costs tokens on every call, and a crowded context makes the model worse at finding the relevant part; retrieve only the needed passages instead.",
+      "accepted": [
+        "it is expensive because every token is paid for on every call",
+        "a crowded context makes the model less accurate at using the relevant information",
+        "context rot",
+        "too many tokens cost money on every call",
+        "the relevant paragraph gets buried and recall gets worse"
+      ],
+      "rationale": "Two valid reasons: cost (every token in the context is resent and paid for on every call) and quality (recall degrades as the context grows, context rot). Either one is a full answer."
+    },
+    {
+      "id": "q5",
+      "answer": "a",
+      "rationale": "Availability changes constantly, so a saved copy would go stale; fetch it live. Training history, preferences and profile details are stable and personal, and fit saved notes."
+    }
+  ]
+}

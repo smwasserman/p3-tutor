@@ -1,0 +1,44 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "The difference is who owns the control flow: in a workflow, code written in advance decides the sequence of steps; in an agent, the model decides what to do next, step by step. Both may call a model (a), use several tools (c) or run on any model size (d), so those are surface features, not the distinction.",
+      "distractors": {"a": "M7", "c": "M9", "d": "M9"}
+    },
+    {
+      "id": "q2",
+      "answer": "c",
+      "rationale": "Only in (c) does the model choose the next action and decide when to stop, so the model owns the control flow. In (a), (b) and (d) the code fixes the path (a fixed chain, a routing step, and a fixed set of checks), and the model is called inside it, so they are workflows even though they use a model.",
+      "distractors": {"a": "M7", "b": "M7", "d": "M7"}
+    },
+    {
+      "id": "q3",
+      "answer": "d",
+      "rationale": "When the steps and their order are known in advance, a fixed workflow is the better choice: code can run them in order, the cost per request is predictable, and it is easy to test. An agent adds cost and variability without adding anything here. Choosing an agent because it feels safer or more capable (a, c) is the belief that an agent is always the better design (M8); tools can be called from workflows too (b).",
+      "distractors": {"a": "M8", "b": "M9", "c": "M8"}
+    },
+    {
+      "id": "q4",
+      "answer": "The code owns it: the model only supplies a label, and the code picks the next step by fixed rules.",
+      "accepted": [
+        "The code, because it decides which path runs; the model just classifies the question.",
+        "The code. The paths are fixed in advance and the model's output is only an input to the code's routing.",
+        "Code, because the model does not choose what happens next, it only labels the question."
+      ],
+      "rationale": "Full credit needs the owner (the code) and the reason (the paths are fixed in advance and the model only produces a label that the code routes on). Answering the model because it makes the decision about the question shows M7, the belief that using a model to decide something makes the system an agent. Saying the code without a reason is partial."
+    },
+    {
+      "id": "q5",
+      "answer": "a",
+      "rationale": "The failing-print request is open-ended: the steps cannot be listed in advance, since they depend on what each tool returns, so the model must choose them, and that is where an agent earns its extra cost. Booking a named slot (b), a single lookup (c) and a status check (d) each follow a known path, so a fixed workflow does them more cheaply and predictably."
+    },
+    {
+      "id": "q6",
+      "answer": 600,
+      "tolerance": 0,
+      "rationale": "The agent makes 5 - 2 = 3 more calls per question, and 3 x 200 = 600. An answer of 1000 or 400 gives only one design's total (5 x 200 or 2 x 200) instead of the difference."
+    }
+  ]
+}

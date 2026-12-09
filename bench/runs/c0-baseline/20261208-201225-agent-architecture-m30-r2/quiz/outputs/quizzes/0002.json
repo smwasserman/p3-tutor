@@ -1,0 +1,68 @@
+{
+  "id": "0002",
+  "objective": "O4",
+  "title": "Workflows, agents and who owns the control flow",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Which statement best separates a workflow from an agent?",
+      "options": [
+        {"id": "a", "text": "A workflow uses tools, while an agent only writes text"},
+        {"id": "b", "text": "A workflow calls the model once, while an agent calls it often"},
+        {"id": "c", "text": "In a workflow the code fixes the steps, while in an agent the model picks them"},
+        {"id": "d", "text": "A workflow runs a smaller model, while an agent needs a larger one"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "A makerspace assistant is built like this. Step 1: code always searches the manuals with the student's question. Step 2: code always passes the top three passages to the model and asks it to write an answer. Step 3: code returns the answer. The model cannot skip, repeat or reorder steps. What is this system?",
+      "options": [
+        {"id": "a", "text": "An agent, because a model writes the final answer text"},
+        {"id": "b", "text": "A workflow, because the code decides every step in advance"},
+        {"id": "c", "text": "An agent, because it searches the manuals as a tool would"},
+        {"id": "d", "text": "A workflow, because the model is called only one time"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "objective": "O4",
+      "stem": "In one sentence: what does the model decide in an agent that the model does not decide in a workflow?"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Booking a machine always goes the same way: check the calendar for the requested slot, ask the student to confirm, then write the booking. Which reason best supports building this part as a fixed workflow rather than an agent?",
+      "options": [
+        {"id": "a", "text": "A workflow can cope with requests nobody planned for"},
+        {"id": "b", "text": "A workflow lets the model choose its own tools freely"},
+        {"id": "c", "text": "An agent is unable to write to a booking calendar"},
+        {"id": "d", "text": "The steps are known, so fixed code is predictable and cheaper"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Which task in the makerspace assistant most needs an agent rather than a fixed workflow?",
+      "options": [
+        {"id": "a", "text": "Working out why a student's 3D print keeps failing, where each manual lookup depends on what the last one showed"},
+        {"id": "b", "text": "Turning the confirmed slot into the date format the calendar requires, in the same way every time"},
+        {"id": "c", "text": "Sending the same confirmation message after every booking is saved, with only the details filled in"},
+        {"id": "d", "text": "Looking up the opening hours when a student asks, always from the same single page of the manual"}
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "numeric",
+      "objective": "O4",
+      "stem": "Assume every model call costs $0.01, whatever its input. A fixed workflow makes exactly 2 model calls per request. An agent version of the same task averages 5 model calls per request. For 1,000 requests, how many dollars more does the agent version cost than the workflow?",
+      "unit": "dollars"
+    }
+  ]
+}

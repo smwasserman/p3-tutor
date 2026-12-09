@@ -1,0 +1,37 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "The difference is who owns the control flow: in a workflow the developer's code fixes the path in advance, and in an agent the model chooses the next step as it goes. Option a swaps the two; c and d say that the owner is the same in both, which erases the difference."
+    },
+    {
+      "id": "q2",
+      "answer": "a",
+      "rationale": "The code decides the order of the steps, so this is a workflow, even though it calls a model and searches the manuals. Using a model, using a search tool, or having the model write the answer does not make a system an agent; the model would have to choose the steps. Options b, c and d each treat a model or a tool as what makes an agent."
+    },
+    {
+      "id": "q3",
+      "answer": "d",
+      "rationale": "When the steps are always the same, a fixed workflow does the job with a known number of model calls, so cost is small and predictable and the behaviour is easy to test. An agent's flexibility (a, c) buys nothing here, and its retrying (b) and free choice of steps (a) make cost vary."
+    },
+    {
+      "id": "q4",
+      "answer": 4,
+      "tolerance": 0,
+      "rationale": "The agent makes one model call per tool request plus one for the final answer: 5 + 1 = 6. The workflow makes 2, so the difference is 4. An answer of 3 or 5 usually forgets the final-answer call, or counts the tool runs instead of the model calls."
+    },
+    {
+      "id": "q5",
+      "answer": "an agent",
+      "accepted": ["agent", "agents", "the agent", "an agent", "agentic"],
+      "rationale": "When the steps cannot be listed in advance, the model has to choose them as it goes, which is the case for an agent. A fixed workflow suits only the parts whose steps are known beforehand."
+    },
+    {
+      "id": "q6",
+      "answer": "c",
+      "rationale": "Check the calendar, write the booking, send the confirmation is a known sequence that must happen in order every time, and a mistake (such as a double booking) is costly, so code should own that order. The other three need judgment about what the question needs, which is where the model's choices help."
+    }
+  ]
+}

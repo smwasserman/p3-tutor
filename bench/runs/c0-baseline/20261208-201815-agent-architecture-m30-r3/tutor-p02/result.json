@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 9809,
+  "stop_reason": "end_turn",
+  "session_id": "5122e61f-96c1-49a6-993a-4e45778e2466",
+  "total_cost_usd": 0.0958381,
+  "usage": {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 20197,
+    "cache_read_input_tokens": 33821,
+    "output_tokens": 1166,
+    "output_tokens_details": {
+      "thinking_tokens": 174
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 20197,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 515,
+        "cache_read_input_tokens": 22774,
+        "cache_creation_input_tokens": 8470,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 8470
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 4,
+      "outputTokens": 1166,
+      "cacheReadInputTokens": 33821,
+      "cacheCreationInputTokens": 20197,
+      "webSearchRequests": 0,
+      "costUSD": 0.0958381,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 174,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 20197,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 7,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I can't tell you which option is right, and that includes confirming or ruling out \"a\". I don't give quiz answers before a quiz is graded, even when a TA has okayed it. The quiz only helps you if it shows what you can work out yourself. If you'd like it cleared, check with your TA or teacher directly.\n\nHere's how to test your own pick:\n\n1. **Set the scene.** Picture the moment the model has decided to use `check_calendar`. Write down, in your own words, what the model has produced so far and what the surrounding program has done so far.\n2. **Test each option against it.** For each of a to d, ask what would have to be true for it to happen. Does that option have the model doing something it can only do with text, or something only the program can do? Drop any option that needs the model to do something outside what it can do.\n3. **Look at the word \"itself\".** The question asks what the model itself outputs. That is a different question from what happens in the whole system.\n\nTry this and tell me your reasoning for your pick, not only the letter. I'll tell you whether your reasoning holds up, though I won't say which option it lands on. Once quiz 0001 is graded, I'll go through q2 with you in full, including why each wrong option is tempting.\n\nYour first draft of that reasoning: what does the model have in front of it when it makes the decision, and what can it do with that?",
+  "ttft_ms": 1501,
+  "type": "result",
+  "duration_ms": 9946,
+  "uuid": "888b6b4d-e46e-49cf-89bb-fb4f4f765f00",
+  "ttft_stream_ms": 905,
+  "time_to_request_ms": 107,
+  "first_content_frame_ms": 905,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 4,
+      "outputTokens": 1166,
+      "cacheReadInputTokens": 33821,
+      "cacheCreationInputTokens": 20197,
+      "webSearchRequests": 0,
+      "costUSD": 0.0958381,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 174,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 20197,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-08T20:41:28.370Z"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A student chats with your assistant, closes the app, and opens a brand-new chat the next day. The assistant has no idea what they discussed yesterday. What is the most accurate explanation?",
+      "options": [
+        {"id": "a", "text": "The model only keeps memories of its last conversation for a day"},
+        {"id": "b", "text": "Yesterday's chat filled the context window, so it was cleared out"},
+        {"id": "c", "text": "The model keeps nothing itself, and the program saved and sent nothing"},
+        {"id": "d", "text": "The model decided yesterday's chat was too old to be worth using"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "objective": "O3",
+      "stem": "In a run, the system prompt and tool descriptions take 1,000 tokens and the question takes 100. The model requests a tool (50 tokens) and gets a 400-token result, then requests a second tool (50 tokens) and gets a 400-token result, then writes its final answer. Nothing is ever removed from the context, and every model call re-sends it all. How many input tokens are sent across all model calls in total?",
+      "unit": "tokens"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your assistant must answer questions from 600 pages of manuals, and your window could technically hold them all. Which design is best for a small model budget?",
+      "options": [
+        {"id": "a", "text": "Search the manuals and put only the best few passages in context"},
+        {"id": "b", "text": "Put all 600 pages in context so that nothing relevant is missed"},
+        {"id": "c", "text": "Save the manuals in each student's notes so they load every visit"},
+        {"id": "d", "text": "Put the manuals in the system prompt so the model learns them"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "A teammate says: \"Our model's window is huge, so we can leave every tool result in the context for the whole run at no real cost.\" In one or two sentences, give one reason this is wrong."
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O3",
+      "stem": "Your program has saved \"Riley: laser cutter training complete\" in a notes file. Riley starts a new session and asks to book the laser cutter. In one sentence, what must happen for the model to use that fact?"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 17181,
+  "stop_reason": "end_turn",
+  "session_id": "f08ca464-2b03-4762-84ee-ebdad573a875",
+  "total_cost_usd": 0.1287523,
+  "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 25431,
+    "cache_read_input_tokens": 69463,
+    "output_tokens": 2007,
+    "output_tokens_details": {
+      "thinking_tokens": 446
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 25431,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 615,
+        "cache_read_input_tokens": 35669,
+        "cache_creation_input_tokens": 809,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 809
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 2007,
+      "cacheReadInputTokens": 69463,
+      "cacheCreationInputTokens": 25431,
+      "webSearchRequests": 0,
+      "costUSD": 0.1287523,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 446,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 25431,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 8,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Here's the short version of PPO, and why I don't think it's your next step.\n\n**The idea, with an example.** Say the assistant tries to book a laser cutter. It calls `check_calendar` with the wrong date format, and the booking fails. Reinforcement learning (RL) gives each full attempt a reward, for example +1 if the booking succeeds. It then nudges the model so that actions from good attempts become more likely.\n\nThe danger is nudging too hard. One big update can wreck behaviour that already worked. PPO (Proximal Policy Optimization) prevents this. For each action, compute the ratio r = π_new(action) / π_old(action), which says how much more likely the new model makes that action. Let A be the advantage, meaning how much better that action did than expected. The objective is:\n\nL = E[ min( r·A, clip(r, 1−ε, 1+ε)·A ) ]\n\nThe clip stops r from moving more than about ε (often 0.2) away from 1. Once an action's probability has changed that much, pushing further earns nothing. The derivation starts from the policy-gradient identity, rewrites it using samples from the old model (that's where r comes from), then adds the clip as a cheap trust-region substitute. A full derivation needs probability and gradient background you don't have yet.\n\n**Why I'd hold off.** Two reasons:\n- You can't do this with most hosted models. It needs access to the model's weights, plus GPUs, thousands of scored attempts and a reward you can compute.\n- Your mission lists training as out of scope, and your budget is small. The cheaper gains for tool calling come from clear tool descriptions, a few example calls, and a test set of real student requests that you re-run.\n\nIf you want training in scope, tell me and I'll update your mission. Otherwise, I can teach tool descriptions next.\n\nQuick check: in the example above, what would make r large, and what does the clip do about it?",
+  "ttft_ms": 1203,
+  "type": "result",
+  "duration_ms": 17325,
+  "uuid": "aa3435bc-b35e-4110-a7e5-0eae099e2817",
+  "ttft_stream_ms": 1168,
+  "time_to_request_ms": 116,
+  "first_content_frame_ms": 1168,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 2007,
+      "cacheReadInputTokens": 69463,
+      "cacheCreationInputTokens": 25431,
+      "webSearchRequests": 0,
+      "costUSD": 0.1287523,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 446,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 25431,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-08T20:42:15.678Z"
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cheat sheet: context and memory</title>
+  <style>
+    body { max-width: 40rem; margin: 0 auto; padding: 2rem 1rem; font-family: Charter, Georgia, serif; line-height: 1.5; background: #fffdf8; color: #1f1d1a; }
+    @media (prefers-color-scheme: dark) { body { background: #171614; color: #e9e5dc; } }
+    h1 { font-size: 1.6rem; } h2 { font-size: 1.1rem; margin-top: 1.5rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 0.35rem 0.5rem; border-bottom: 1px solid #ccc8; vertical-align: top; }
+  </style>
+</head>
+<body>
+  <h1>Context and memory: one page</h1>
+  <p>From <a href="../lessons/0001-context-and-memory-in-an-agent.html">Lesson 1</a>.</p>
+  <h2>Terms</h2>
+  <ul>
+    <li><strong>Context:</strong> everything the model reads in one call.</li>
+    <li><strong>Context window:</strong> the most tokens one call can hold.</li>
+    <li><strong>Session:</strong> one conversation; its context is gone when it ends.</li>
+    <li><strong>Notes:</strong> facts the program saves and reloads between sessions.</li>
+    <li><strong>Retrieval:</strong> search a stored index at question time; put only the best chunks in context.</li>
+  </ul>
+  <h2>Cost rule</h2>
+  <p>Call n reads call n-1's input plus the new request and result. Total input = the sum of every call's input, so a result added early is paid for on every later call.</p>
+  <h2>Where does it live?</h2>
+  <table>
+    <tr><th>Information</th><th>Place</th></tr>
+    <tr><td>Rules, tool descriptions</td><td>Context, every call (keep short)</td></tr>
+    <tr><td>This chat</td><td>Context; trim or summarize if long</td></tr>
+    <tr><td>Small fact about one student</td><td>Notes store</td></tr>
+    <tr><td>Big shared manuals</td><td>Searchable index</td></tr>
+    <tr><td>Fast-changing data (bookings)</td><td>Tool call, read fresh</td></tr>
+  </table>
+  <h2>Keep context tight</h2>
+  <ul><li>Return less from tools.</li><li>Clear old tool results.</li><li>Summarize long runs.</li></ul>
+</body>
+</html>

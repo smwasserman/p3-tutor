@@ -1,0 +1,56 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your assistant's program makes a model call for step 3 of a request. Which statement about what the model knows about steps 1 and 2 is correct?",
+      "options": [
+        {"id": "a", "text": "It sees them only because the program sent them again"},
+        {"id": "b", "text": "It keeps them inside itself until the request has ended"},
+        {"id": "c", "text": "It recalls them from its training on similar requests"},
+        {"id": "d", "text": "It sees them because its window stores every past call"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A student was told on Monday that she may use the 3D printer. On Friday she opens a new chat and the assistant asks her to complete training. What is the most direct fix?",
+      "options": [
+        {"id": "a", "text": "Switch to a model that has a much larger context window"},
+        {"id": "b", "text": "Save her training status as a record the program loads"},
+        {"id": "c", "text": "Tell the model in its instructions to remember students"},
+        {"id": "d", "text": "Make the model repeat its answers more slowly each time"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "numeric",
+      "objective": "O3",
+      "stem": "Instructions, tool descriptions and the question total 1,000 tokens. Each tool step (request plus result) adds 500 tokens to the transcript. The model requests two tools one after another and then writes its final answer, which is 3 model calls. Counting only input tokens, how many are sent in total across the 3 calls?",
+      "unit": "tokens"
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "In one or two sentences: why would you not simply paste all of the makerspace's machine manuals into every request?"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A search tool returns a chunk of the wrong machine's manual, and the assistant answers confidently from it. Where is the fault?",
+      "options": [
+        {"id": "a", "text": "The model, which should have read the manuals itself"},
+        {"id": "b", "text": "The window, which was too small to hold the manuals"},
+        {"id": "c", "text": "The retrieval step, which put the wrong text in context"},
+        {"id": "d", "text": "The student, who should have named the machine again"}
+      ]
+    }
+  ]
+}

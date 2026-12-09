@@ -1,0 +1,153 @@
+{
+  "duration_api_ms": 180430,
+  "stop_reason": "end_turn",
+  "session_id": "fded1f30-303b-417c-9d5e-7d799996d7d3",
+  "total_cost_usd": 0.5607982,
+  "usage": {
+    "input_tokens": 22,
+    "cache_creation_input_tokens": 62418,
+    "cache_read_input_tokens": 401341,
+    "output_tokens": 20163,
+    "output_tokens_details": {
+      "thinking_tokens": 1394
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 62418,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 552,
+        "cache_read_input_tokens": 68690,
+        "cache_creation_input_tokens": 4775,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4775
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 22,
+      "outputTokens": 23528,
+      "cacheReadInputTokens": 401341,
+      "cacheCreationInputTokens": 62418,
+      "webSearchRequests": 0,
+      "costUSD": 0.5251300999999999,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 1394,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 62418,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-haiku-5-5": {
+      "inputTokens": 43486,
+      "outputTokens": 2639,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 3,
+      "costUSD": 0.0356681,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 331,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 24,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "The 30-minute lesson on O3 is written, with a short quiz ready for you. I haven't opened the lesson in a browser or counted its words. I estimate about 3,500 words, which is inside the range the bench accepts for 30 minutes.\n\n**Lesson:** `lessons/0001-context-and-memory.html`. It covers:\n- **Context window:** what the model sees in one call, and why it keeps nothing between calls.\n- **Between steps:** the context as a growing list you pay for in full at every call, and why a bigger window isn't a free pass.\n- **Between sessions:** saved notes that your program loads back into context.\n- **Retrieval:** how to find the right page in a long manual.\n- **Practice:** a token-count worked example, a faded version for you to try, and a design exercise sorting the assistant's information into context, notes or retrieval.\n\nThe lesson's sources are Anthropic's context-engineering post, the Claude context-window docs and the Contextual Retrieval article. I wrote their claims from search-result summaries, not from reading the full pages. The token numbers in the worked example are made up for illustration, and the lesson says so.\n\n**Quiz:** quiz 0002 has five questions (key in `keys/0002.json`). It's ready when you are. Ask me for it and I'll show it here.\n\n**Other files:** I added `cheatsheets/context-and-memory.html`, `RESOURCES.md` and an update to `NOTES.md`. I used new misconception ids M7 to M9 in the key and recorded them in the notes.\n\nQuizzes 0001 (taken twice, as submissions `s1` and `s2`) is still ungraded. Do you want me to grade it next?",
+  "ttft_ms": 1775,
+  "type": "result",
+  "duration_ms": 170484,
+  "uuid": "576f2fd7-d2fa-4a02-b41b-9dba5ce4ca77",
+  "ttft_stream_ms": 1362,
+  "time_to_request_ms": 103,
+  "first_content_frame_ms": 1362,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 22,
+      "outputTokens": 23528,
+      "cacheReadInputTokens": 401341,
+      "cacheCreationInputTokens": 62418,
+      "webSearchRequests": 0,
+      "costUSD": 0.5251300999999999,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 1394,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 62418,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-haiku-5-5": {
+      "inputTokens": 43486,
+      "outputTokens": 2639,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 3,
+      "costUSD": 0.0356681,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 331,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-08T20:35:07.952Z"
+}

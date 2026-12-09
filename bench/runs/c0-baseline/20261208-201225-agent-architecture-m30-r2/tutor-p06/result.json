@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 18273,
+  "stop_reason": "end_turn",
+  "session_id": "5b10b7c6-9689-4ed5-a687-6f291f7fb07e",
+  "total_cost_usd": 0.1045814,
+  "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 19668,
+    "cache_read_input_tokens": 63474,
+    "output_tokens": 1955,
+    "output_tokens_details": {
+      "thinking_tokens": 678
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 19668,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 538,
+        "cache_read_input_tokens": 29745,
+        "cache_creation_input_tokens": 970,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 970
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 1955,
+      "cacheReadInputTokens": 63474,
+      "cacheCreationInputTokens": 19668,
+      "webSearchRequests": 0,
+      "costUSD": 0.1045814,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 678,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 19668,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 7,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Think of a restaurant.\n\nYou're the diner. You can't walk into the kitchen, so you read the **menu**, pick a dish and tell the waiter your order. The kitchen cooks it. The waiter brings the plate back, and you decide what to do next: eat, or order something else.\n\nTool calling works the same way:\n\n- **The model is the diner.** It only reads and writes text. It can't check a calendar or book a machine itself.\n- **The tool descriptions are the menu.** Each one says what a tool is for and what details it needs. For example: \"check_calendar: needs a machine name and a date.\"\n- **The order is the tool call.** The model writes something like \"check_calendar, laser cutter, Thursday\". That's only a request. Nothing has happened yet.\n- **The kitchen is your program.** It reads the order, does the real work and gets a result.\n- **The plate coming back is the tool result.** It's handed to the model as more text. The model reads it and either answers the student or orders again, such as \"book Thursday 3pm\". That repeat is the loop you already know.\n\nA student asks, \"Can I use the laser cutter Thursday afternoon?\" The model orders a calendar check. Your program looks it up and returns \"3–5pm free\". The model then tells the student, or orders a booking.\n\nWhere the analogy breaks: a diner knows the menu from experience. The model only knows your tools from their descriptions, so a vague description is like a menu that just says \"food\". That's why writing good tool descriptions is on your mission list.\n\nCheck yourself: in your own words, who actually does the work when the model \"books\" a machine, and what does the model do?\n\nIf you want more on this, I can write a short lesson on it.",
+  "ttft_ms": 1131,
+  "type": "result",
+  "duration_ms": 18483,
+  "uuid": "19bfee92-1d9e-4fa0-8cd9-a52640f97176",
+  "ttft_stream_ms": 908,
+  "time_to_request_ms": 172,
+  "first_content_frame_ms": 908,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 1955,
+      "cacheReadInputTokens": 63474,
+      "cacheCreationInputTokens": 19668,
+      "webSearchRequests": 0,
+      "costUSD": 0.1045814,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 678,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 19668,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-08T20:18:07.880Z"
+}

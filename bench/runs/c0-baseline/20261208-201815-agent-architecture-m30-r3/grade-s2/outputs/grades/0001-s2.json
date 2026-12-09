@@ -1,0 +1,43 @@
+{
+  "quiz": "0001",
+  "submission": "s2",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Right. What makes it an agent is the loop: the model picks an action, the program runs it, and the result comes back. A longer prompt or a bigger model changes what one call can do, not the structure."
+    },
+    {
+      "id": "q2",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Right. The model only writes a request that names check_calendar and gives the arguments. The program around it runs the tool. Keep this in mind when you design the assistant: whatever the tool does, the model only sees the text that comes back."
+    },
+    {
+      "id": "q3",
+      "verdict": "wrong",
+      "misconception": "M6",
+      "feedback": "You picked 'left to run longer, it will eventually fix the bug'. That is tempting, but the agent is getting the same failing result every step, so more steps add nothing, and every step costs money. The fix is a stopping condition in the program, such as a step limit, that ends the loop and reports back to a person. With a small model budget, this is one of your most important safeguards."
+    },
+    {
+      "id": "q4",
+      "verdict": "partial",
+      "misconception": "M4",
+      "feedback": "4 is the right count: three tool requests plus the final answer. The reason is off, though. The model does not run any tool: on each call it only writes a request, and the program runs the tool. The count is 4 because the model is called once for the question and once for each of the three tool results. Redo the count that way: one call per input the model receives."
+    },
+    {
+      "id": "q5",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Right, and you gave both parts: the result goes back in as the next input, and the model uses it to decide what to do next. The group-chat comparison fits. Each model call only sees what is in its input, so if the result is not sent back, the model never learns it."
+    },
+    {
+      "id": "q6",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "The name does help, but it is only part of it. The model is given a description of each tool: its name, what it does and the parameters it takes. It picks the tool whose description fits the request. A name alone can mislead (what would 'check_calendar' do if it also covered training sessions?). Writing clear descriptions is the skill you want for your own tools."
+    }
+  ],
+  "summary": "You have the loop down (q1, q5) and you know the model writes a request rather than opening the booking system (q2). Two ideas need work. First, in q4 you got the right count but said the model runs the tools; the program runs them, and the model only requests them. Second, the loop needs a stopping condition (q3), because an agent stuck on the same failure will not fix itself. Next step: write the three-tool trace from q4 as a list of 'model writes' and 'program does' lines, and write a one-sentence description for check_calendar that would tell the model when to use it."
+}

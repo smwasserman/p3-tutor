@@ -1,0 +1,56 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "The makerspace assistant has just been given a new rule: the vinyl cutter is closed for repairs this week. The rule is added to the program's own configuration file, but not to the text sent to the model. A student asks to book the vinyl cutter. What does the model do?",
+      "options": [
+        {"id": "a", "text": "It books the machine, because it has no way to see the rule"},
+        {"id": "b", "text": "It refuses, because the program holds the rule on its side"},
+        {"id": "c", "text": "It asks the program, which then sends the rule on request"},
+        {"id": "d", "text": "It refuses, because it learns new rules from past chats"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "objective": "O3",
+      "stem": "A run makes 3 model calls. The first call sends 2,000 tokens. Each later call sends everything the previous call sent, plus 1,000 new tokens. How many tokens are sent in total across the three calls?",
+      "unit": "tokens"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your team wants the assistant to know, next week, which machines a student has already been trained on. Which design does that?",
+      "options": [
+        {"id": "a", "text": "Make the context window bigger, so the chat stays open all week"},
+        {"id": "b", "text": "Save a record of trainings and load it at the start of each session"},
+        {"id": "c", "text": "Tell the model in its instructions to remember every student it meets"},
+        {"id": "d", "text": "Wait for the student to restate their trainings in each new chat"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "Give one reason, in a sentence, why pasting the full text of every machine manual into every request is a poor design, even if the model's window is large enough to hold it."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Which piece of information should the assistant fetch with a tool call at the moment it is needed, rather than store in saved notes?",
+      "options": [
+        {"id": "a", "text": "Whether the laser cutter is booked at 3 pm today"},
+        {"id": "b", "text": "Which machines a student completed training on last term"},
+        {"id": "c", "text": "How a student prefers to receive booking reminders"},
+        {"id": "d", "text": "The student's name and their course year at the school"}
+      ]
+    }
+  ]
+}

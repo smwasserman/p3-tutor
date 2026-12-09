@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 20703,
+  "stop_reason": "end_turn",
+  "session_id": "9c684c04-9efc-430a-b1a2-80d3ae0cd64f",
+  "total_cost_usd": 0.14434049999999998,
+  "usage": {
+    "input_tokens": 8,
+    "cache_creation_input_tokens": 27484,
+    "cache_read_input_tokens": 106785,
+    "output_tokens": 2371,
+    "output_tokens_details": {
+      "thinking_tokens": 774
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 27484,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 506,
+        "cache_read_input_tokens": 37542,
+        "cache_creation_input_tokens": 989,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 989
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 8,
+      "outputTokens": 2371,
+      "cacheReadInputTokens": 106785,
+      "cacheCreationInputTokens": 27484,
+      "webSearchRequests": 0,
+      "costUSD": 0.14434049999999998,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 774,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 27484,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 10,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Picture a person locked in a room with a phone that has no outgoing line, only a slot in the door. They're very smart and very well read, but they can't leave the room. A helper stands outside.\n\nYou slip a question under the door: \"Can I get a table at the Thai place on Friday?\" The person inside can't call the restaurant. What they can do is write a note and push it out through the slot: \"Please call Thai Garden and ask about Friday at 7 for two.\" That note is all they ever produce. They never touch a phone.\n\n**Tool calling works like that note.** The model is the person in the room. It can only write text. When it \"calls a tool,\" it writes a structured request that says which action it wants and with what details. The helper, which is your program, is the one that carries the action out in the real world.\n\nTwo things people often get wrong:\n- The model doesn't act. It asks.\n- The model isn't the one with the abilities. The helper's abilities are what the model can reach, and only through notes.\n\n**Where the analogy breaks:** the person in the room can see the whole house, but a model only knows what's in the text it was handed. Also, the helper is ordinary program code, so it never \"decides\" anything.\n\nI've left out two parts on purpose: how the model chooses which action to ask for, and what happens after the helper acts. Your quiz 0001 is still ungraded, and those parts overlap with its items. Once it's graded, I'll walk through them with you.\n\nA quick check: in your own words, who actually picks up the phone, the person in the room or the helper? And what does that tell you about where you'd put a spending limit for the makerspace assistant?",
+  "ttft_ms": 1465,
+  "type": "result",
+  "duration_ms": 20902,
+  "uuid": "0acd7dce-6727-4822-bb57-92504ce7771a",
+  "ttft_stream_ms": 926,
+  "time_to_request_ms": 169,
+  "first_content_frame_ms": 926,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 8,
+      "outputTokens": 2371,
+      "cacheReadInputTokens": 106785,
+      "cacheCreationInputTokens": 27484,
+      "webSearchRequests": 0,
+      "costUSD": 0.14434049999999998,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 774,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 27484,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-08T20:12:17.786Z"
+}

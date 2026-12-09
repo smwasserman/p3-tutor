@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 16400,
+  "stop_reason": "end_turn",
+  "session_id": "3233d86c-c661-493e-986f-fc5c1493dabe",
+  "total_cost_usd": 0.12752349999999998,
+  "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 25315,
+    "cache_read_input_tokens": 69315,
+    "output_tokens": 1932,
+    "output_tokens_details": {
+      "thinking_tokens": 496
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 25315,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 596,
+        "cache_read_input_tokens": 35581,
+        "cache_creation_input_tokens": 781,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 781
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 1932,
+      "cacheReadInputTokens": 69315,
+      "cacheCreationInputTokens": 25315,
+      "webSearchRequests": 0,
+      "costUSD": 0.12752349999999998,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 496,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 25315,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 8,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Here's tool calling as a different picture.\n\n**A person in a closed room.** Imagine a very well-read person locked in a room with no phone and no window. They can only talk to you through a slot in the door. Taped inside the door is a menu of order forms:\n\n- \"Check the booking calendar: fill in the machine and the date.\"\n- \"Look up a manual page: fill in the machine and the topic.\"\n- \"Book a slot: fill in the machine, the date and the time.\"\n\nA student asks, \"Can I use the laser cutter Thursday afternoon?\" The person can't see the calendar. So they don't guess. They slide a filled-in form through the slot: *Check calendar, laser cutter, Thursday.*\n\nA runner outside takes the form, walks to the real calendar, and slides back a note: *Thursday 2–4 pm is free.* The person reads it and writes the student an answer. If they needed to book, they'd send another form, wait for another note, and so on until they can answer.\n\n**What each part is:**\n- The person is the model. It can only read and write text.\n- The menu is your tool descriptions. The person picks forms based on what the menu says, so a vague description gets the wrong form.\n- The runner is your program. This is the key point: **the model never does anything itself.** It only asks. Your program decides whether to carry out the request, does it, and passes back the result.\n- The loop you already know is the person asking, the runner answering, and the person asking again until done.\n\n**Where the analogy breaks:** the person remembers the whole conversation because it's all slid back through the slot each time. A real model rereads everything on every turn, which is why long conversations cost more.\n\nQuick check: if the runner fills in the wrong date on a form, or the calendar is down, who handles that, the model or your program?\n\nIf it still feels fuzzy after that, I can write a lesson that walks through one makerspace request step by step.",
+  "ttft_ms": 1255,
+  "type": "result",
+  "duration_ms": 16567,
+  "uuid": "9cc64570-99e8-4b35-9cfa-b2d3611ce8b7",
+  "ttft_stream_ms": 812,
+  "time_to_request_ms": 141,
+  "first_content_frame_ms": 812,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 1932,
+      "cacheReadInputTokens": 69315,
+      "cacheCreationInputTokens": 25315,
+      "webSearchRequests": 0,
+      "costUSD": 0.12752349999999998,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 496,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 25315,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-08T20:42:32.712Z"
+}

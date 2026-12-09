@@ -1,0 +1,35 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "c",
+      "rationale": "The model keeps nothing between calls; continuity comes only from the program saving and re-sending text. Option a and d credit the model with a memory it does not have.",
+      "distractors": {"a": "M7", "b": "M7", "d": "M7"}
+    },
+    {
+      "id": "q2",
+      "answer": 4650,
+      "tolerance": 0,
+      "rationale": "Call 1 sends 1,100. Call 2 adds 450: 1,550. Call 3 adds 450 more: 2,000. Total 1,100 + 1,550 + 2,000 = 4,650. A total of 2,000 counts only the last call and shows the belief that each result is read once."
+    },
+    {
+      "id": "q3",
+      "answer": "a",
+      "rationale": "Retrieval puts only the few relevant passages in context, so every call is smaller and cleaner. Putting everything in is paid for on every call and hurts recall; per-student notes are for small personal facts.",
+      "distractors": {"b": "M8", "c": "M9", "d": "M8"}
+    },
+    {
+      "id": "q4",
+      "answer": "Every call re-sends the whole context, so the tokens are paid for again at every later step, and a fuller context can make the model recall details worse.",
+      "accepted": ["it costs tokens on every call", "you pay for the tokens again at every step", "more context makes recall worse", "context rot", "results are re-sent and billed each call"],
+      "rationale": "Either reason is complete: repeated input cost on every later call, or lower recall as the context fills. Answers that say window size removes the cost show M8."
+    },
+    {
+      "id": "q5",
+      "answer": "The program must load the saved note into the new session's context, for example at the start or through a tool.",
+      "accepted": ["load the note into context", "the program reads the note and adds it to the context", "a tool fetches the note and returns it to the model", "it must be put back in the context"],
+      "rationale": "Saved notes sit outside the window; the model sees them only when the program puts them in the context. An answer that the model will just remember or look it up by itself shows M7."
+    }
+  ]
+}

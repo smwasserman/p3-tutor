@@ -1,0 +1,48 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "c",
+      "rationale": "The difference is who owns the control flow: in a workflow, predefined code decides the sequence of steps; in an agent, the model decides what to do next. Both can use tools (a) and both can call the model several times (b), and model size (d) has nothing to do with the definition.",
+      "distractors": {"b": "M7", "a": "M8", "d": "M8"}
+    },
+    {
+      "id": "q2",
+      "answer": "b",
+      "rationale": "The code fixes the order of the steps and the model only fills in one step, writing text, so this is a workflow. Having a model in the system (a, d) or a retrieval step (c) does not make it an agent; the model would have to choose the next step.",
+      "distractors": {"a": "M8", "c": "M8", "d": "M7"}
+    },
+    {
+      "id": "q3",
+      "answer": "Which step to take next: which tool to call, with what input, and when to stop.",
+      "accepted": [
+        "what to do next",
+        "which action or tool to use next and when to stop",
+        "the next step",
+        "it chooses its own next step",
+        "it decides which tool to call and when to finish",
+        "the control flow"
+      ],
+      "rationale": "In an agent the model owns the control flow: it chooses the next action and when the task is done. In a workflow the code decides that. An answer that only says the model writes the text is wrong, because a workflow's model does that too."
+    },
+    {
+      "id": "q4",
+      "answer": "d",
+      "rationale": "When the steps are known in advance, fixed code gives predictable behaviour and uses only the model calls it needs, which keeps the cost per request low. Handling unplanned requests (a) and free tool choice (b) are agent strengths, and agents can write to a calendar if given a tool (c).",
+      "distractors": {"a": "M9", "b": "M9"}
+    },
+    {
+      "id": "q5",
+      "answer": "a",
+      "rationale": "Diagnosis is open-ended: the number and kind of lookups cannot be fixed in advance because each result changes the next step, which is what an agent is for. The other three tasks have the same steps every time, so fixed code does them more cheaply and predictably.",
+      "distractors": {"b": "M10", "c": "M10", "d": "M10"}
+    },
+    {
+      "id": "q6",
+      "answer": 30,
+      "tolerance": 0.5,
+      "rationale": "Workflow: 2 calls x $0.01 x 1,000 requests = $20. Agent: 5 x $0.01 x 1,000 = $50. The difference is $30. An answer of 50 or 20 gives one system's cost instead of the difference; 0.03 is the per-request difference, not the total for 1,000."
+    }
+  ]
+}

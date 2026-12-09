@@ -1,0 +1,43 @@
+{
+  "quiz": "0001",
+  "submission": "s1",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Right: what makes a system an agent is the loop of the model picking an action, the program running it, and the result coming back. A longer prompt or a bigger model changes what one call can do, not the structure. Keep this loop in mind for the next questions."
+    },
+    {
+      "id": "q2",
+      "verdict": "wrong",
+      "misconception": "M4",
+      "feedback": "You picked 'the calendar entries, read by opening the booking system on its own'. That treats the model as if it can reach into systems itself. A model only writes text. Here it writes a request naming check_calendar with the laser cutter and tomorrow's date as arguments (option c), and the program around it runs the tool and sends the result back. It is a tempting idea because the final answer looks as if the model checked the calendar."
+    },
+    {
+      "id": "q3",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Right: the agent is repeating itself, so more room or more urging won't help. A step limit that stops the loop and reports back is the safeguard. This matters for your budget too, because every extra loop is a paid model call."
+    },
+    {
+      "id": "q4",
+      "verdict": "wrong",
+      "misconception": "M4",
+      "feedback": "You answered 1, on the idea that the model runs the 3 tools itself inside one call. It doesn't: each model call ends with one tool request or the final answer, and the program runs the tools between calls. So the count is 3 tool requests plus 1 final answer = 4 model calls. Another way to see it: the model is called once for the question and once for each of the 3 tool results."
+    },
+    {
+      "id": "q5",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "Right on what happens: the result goes back to the model. The question also asked why. The program adds the result to the model's next input and calls the model again, so the model can use it to pick its next step or write the final answer. For this kind of 'what and why' question, give both parts."
+    },
+    {
+      "id": "q6",
+      "verdict": "partial",
+      "misconception": "M3",
+      "feedback": "Your first sentence is exactly right: the program sends a list of tools, each with a name and a short description, and the model picks the one that fits the request. The second sentence is wrong. The model does not remember its past choices across sessions on its own. It starts each session knowing only what is put in its input, so any memory between sessions has to be saved and supplied by the program. That is the topic we cover next."
+    }
+  ],
+  "summary": "You have the core of the agent loop: you spotted what makes an agent, the need for a stopping condition, and how the model chooses a tool from its descriptions. The idea to fix is who does what. The model only writes text, either a tool request or an answer. The program runs the tools, passes results back and calls the model again, and anything the model 'remembers' has to be supplied by the program. This gap cost you q2 and q4 (M4) and part of q6 (M3). Next step: redraw the loop for the laser cutter question as two columns, 'model writes' and 'program does', then recount the model calls for q4. After that we move on to context and memory."
+}

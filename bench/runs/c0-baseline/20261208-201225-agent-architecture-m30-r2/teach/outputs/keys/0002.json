@@ -1,0 +1,39 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "a",
+      "rationale": "The model keeps no state between calls; it reads only the input the program sends. With nothing saved, last week's chat is not in that input. Picking b or c shows the misconception that a model automatically remembers past users (M3).",
+      "distractors": {"b": "M3", "c": "M3"}
+    },
+    {
+      "id": "q2",
+      "answer": 8650,
+      "tolerance": 0,
+      "rationale": "Call 1 reads 2,000. Call 2 reads 2,000 + 50 + 500 = 2,550. Call 3 reads 2,550 + 50 + 1,500 = 4,100. Total 2,000 + 2,550 + 4,100 = 8,650. Giving 4,100 counts only the last call; giving 4,050 adds up the pieces once and ignores that each call re-reads everything."
+    },
+    {
+      "id": "q3",
+      "answer": "c",
+      "rationale": "Large, shared documents belong in a searchable index: chunk them, search at question time and return only the best few chunks. Pasting everything (a, d) is paid for on every call and crowds the context; per-student notes (b) are for small facts about one student, not shared documents.",
+      "distractors": {"d": "M3"}
+    },
+    {
+      "id": "q4",
+      "answer": "Every token is re-sent and paid for on every call, and the model uses a crowded context less well, so cost rises and answers can get worse.",
+      "accepted": [
+        "It costs money on every call because all the tokens are re-read each time.",
+        "A crowded context makes the model recall less accurately (context rot).",
+        "Cost grows with every call, since the whole input is billed each time."
+      ],
+      "rationale": "Either reason is fully correct: cost (all tokens are billed on every call) or quality (recall degrades as the context fills). Saying only that it is not possible, or that the window would be full, misses the point because the stem says the manuals fit."
+    },
+    {
+      "id": "q5",
+      "answer": "b",
+      "rationale": "Memory is a tool in the loop: the model writes a request to save a note and the program carries it out, just as with any other tool. The model does not write to storage itself, which shows the misconception that the model runs tools itself (M4).",
+      "distractors": {"a": "M4"}
+    }
+  ]
+}

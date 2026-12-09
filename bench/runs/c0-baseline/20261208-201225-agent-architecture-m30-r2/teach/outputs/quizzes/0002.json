@@ -1,0 +1,56 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A student finishes a chat with your assistant and returns a week later. Your program saved nothing from the first chat. The student writes, \"Same laser project as last time.\" What does the model have to go on?",
+      "options": [
+        {"id": "a", "text": "Only what the program puts into this call's input, so nothing from last week"},
+        {"id": "b", "text": "A short internal summary the model keeps about each student it has met"},
+        {"id": "c", "text": "Last week's chat, found by the model searching its own earlier replies"},
+        {"id": "d", "text": "Nothing at all, since the model cannot read any text sent to it"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "objective": "O3",
+      "stem": "A run starts with 2,000 tokens of system prompt, tool descriptions and question. The model requests tool A (result: 500 tokens), then tool B (result: 1,500 tokens), then writes its final answer. Each tool request the model writes is 50 tokens. Counting only input tokens, and adding up what the model reads in all three calls, how many tokens is that in total?",
+      "unit": "tokens"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your assistant must answer from 400 pages of machine manuals that are the same for every student. Which design best balances answer quality and model cost?",
+      "options": [
+        {"id": "a", "text": "Paste every manual into the start of each call so nothing is missed"},
+        {"id": "b", "text": "Keep each manual in a per-student note and load the note each session"},
+        {"id": "c", "text": "Split the manuals into chunks, search them, and return only the best few"},
+        {"id": "d", "text": "Rely on a larger context window and skip any search step in the program"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "A teammate says, \"Our model's context window is huge, so we can just put all the manuals in every call.\" In one or two sentences, give one reason this is still a poor design."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your assistant uses a memory tool that lets the model save and read note files between sessions. When the model decides to save a note, what actually writes the file?",
+      "options": [
+        {"id": "a", "text": "The model itself, which writes straight to storage as it generates text"},
+        {"id": "b", "text": "The program, which carries out the save request the model wrote out"},
+        {"id": "c", "text": "The context window, which copies its contents to disk when a session ends"},
+        {"id": "d", "text": "The student's browser, which keeps a copy of whatever the model says"}
+      ]
+    }
+  ]
+}
