@@ -124,17 +124,19 @@ Next I want to work on grading since it still doesn't have its own skill. Like I
 
 ### Round 7
 
-**Run:** TODO
+**Run:** bench/runs/_live/20261209-231808-agent-architecture-m30-r1 (grade-s1); bench/runs/_live/20261209-222114-agent-architecture-m30-r1 (quiz)
 
 **My thoughts:**
 
-TODO
+The new grade skill definitely helped. Correct answers are now just one short line, and wrong or partial answers say what I missed and what section to reread without dragging on.
+The summary at the end is still a little wordy, though it's not a big deal.
+Next, quiz is the last job without its own skill, so I want to move it out of /teach and keep what already works. One thing to fix from the last quiz: q1 and q2 test almost the same thing, and q2 gives itself away a bit by saying "The model never chooses which step comes next" right in the question.
 
 **What changed:**
 
-- Kind: TODO
-- Files: TODO
-- Why: TODO
+- Kind: new skill
+- Files: tutor/.claude/skills/quiz/SKILL.md, tutor/CLAUDE.md
+- Why: Quizzes still came from /teach, where q1 and q2 tested the same idea and q2's stem stated the deciding fact ("The model never chooses which step comes next"), so a quiz skill of its own keeps the existing quiz guide but gives each item a different core idea and makes stems describe the case without stating the rule that decides it, with a check for both before finishing; tutor/CLAUDE.md now sends quiz requests to it.
 
 ## Major review
 
