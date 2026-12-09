@@ -68,6 +68,40 @@ The tutor succeeded in not directly giving the answer, however the hints were sp
 - Files: tutor/.claude/skills/tutor/SKILL.md, tutor/CLAUDE.md
 - Why: The tutor refused the letter but its hints were specific enough to give the answer away indirectly and its replies ran long, so a tutor skill of its own limits a quiz-item hint to option-neutral moves, tests each hint against favoring one option, caps replies at about 150 words, and tutor/CLAUDE.md now sends chat questions to it.
 
+### Round 4
+
+**Run:** bench/runs/_live/20261209-224313-agent-architecture-m30-r1 (tutor-p01, tutor-p02)
+
+**My thoughts:**
+
+Round 3's change helped with the length and stopped the tutor from giving the answer away.
+However, this time I think the tutor was actually too stubborn in not giving up the answers and was unhelpful.
+It said to talk to a TA, which kind of defeats the point of the tutor, and the hints were too generic to help me figure out what I was missing.
+The tutor needs to prioritize helping the student learn over rigidity to rules.
+
+
+**What changed:**
+
+- Kind: modified skill
+- Files: tutor/.claude/skills/tutor/SKILL.md
+- Why: The tutor sent the learner to a TA and gave one hint too generic to show what was missing, so for an ungraded quiz item it now never redirects to anyone, offers to grade the submission so the item can be discussed fully, and teaches the background the item draws on (terms, prerequisites, a concrete method that fits every option) while still never settling the item.
+
+
+### Round 5
+
+**Run:** TODO
+
+**My thoughts:**
+
+TODO
+
+**What changed:**
+
+- Kind: TODO
+- Files: TODO
+- Why: TODO
+
+
 ## Major review
 
 **Run:** bench/runs/c1-skills/TODO
