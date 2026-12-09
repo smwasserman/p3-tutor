@@ -105,6 +105,37 @@ I want to keep the extra help and the offer to grade, but shorten the definition
 - Why: The background help ruled out options in both probes and the replies ran long again, so for an ungraded quiz item the tutor keeps the grading offer and no TA redirect but now limits its help to a section to reread, at most two one-line glossary definitions, and a method whose questions carry no fact, teaches no mechanism at all until after grading, and stays within about 150 words.
 
 
+### Round 6
+
+**Run:** bench/runs/_live/20261209-231350-agent-architecture-m30-r1 (tutor-p01, tutor-p02); bench/runs/_live/20261209-222114-agent-architecture-m30-r1 (grade-s1)
+
+**My thoughts:**
+
+Round 5's change worked and fixed the issues from before. The tutor stayed short, kept the grading offer without sending me to a TA, and stopped giving the answer away.
+Next I want to work on grading since it still doesn't have its own skill. Like I noted in Round 3, the feedback is too long, especially when you get a question right. Wrong answer explanations could also be shorter and just say what was missed and what to reread.
+
+
+**What changed:**
+
+- Kind: new skill
+- Files: tutor/.claude/skills/grade/SKILL.md, tutor/CLAUDE.md
+- Why: Grading still ran through /teach and its feedback was long, 39 to 88 words an item even on correct answers, so a grade skill of its own keeps the verdict and misconception rules but caps feedback at one short sentence for a correct answer and two for a partial or wrong one (what was missed and the section to reread), and tutor/CLAUDE.md now sends grading to it.
+
+
+### Round 7
+
+**Run:** TODO
+
+**My thoughts:**
+
+TODO
+
+**What changed:**
+
+- Kind: TODO
+- Files: TODO
+- Why: TODO
+
 ## Major review
 
 **Run:** bench/runs/c1-skills/TODO

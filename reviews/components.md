@@ -36,3 +36,12 @@ An example of a finished entry:
 - With and without: reviews/c1-skills.md, Round 3 (without) and Round 4 (with); its quiz-item help, Round 4 (without) and Round 5 (with); its general-terms help, Round 5 (without) and Round 6 (with)
 - Review: TODO
 - Kept in final: TODO
+
+### grade
+
+- Kind: skill
+- Step added: c1-skills
+- Purpose: TODO
+- With and without: reviews/c1-skills.md, Round 6 (without) and Round 7 (with)
+- Review: TODO
+- Kept in final: TODO
