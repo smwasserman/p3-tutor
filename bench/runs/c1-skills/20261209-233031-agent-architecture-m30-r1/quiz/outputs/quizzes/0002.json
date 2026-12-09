@@ -1,0 +1,67 @@
+{
+  "id": "0002",
+  "objective": "O4",
+  "title": "Workflows, agents and who steers",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "In a draft design, the makerspace assistant first makes one model call that labels each question \"manual\" or \"booking\". Python code then runs an if/else on that label: \"manual\" goes to a routine that searches the manuals and then writes an answer, and \"booking\" goes to a routine that checks the calendar and then books. Each routine runs its steps in a fixed order. How would you classify this design?",
+      "options": [
+        {"id": "a", "text": "An agent, because a model call decides which routine each request takes"},
+        {"id": "b", "text": "A workflow, because the code fixes every path a request can follow"},
+        {"id": "c", "text": "An agent, because it handles two quite different kinds of request"},
+        {"id": "d", "text": "A workflow, because it never calls a tool while handling a request"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "short",
+      "objective": "O4",
+      "stem": "Every booking request goes through the same three steps in the same order: check the calendar, check the student's training record, then reserve the slot. Your team's model budget is small. In one or two sentences, give a reason related to cost to build this part as a fixed workflow rather than as an agent."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Which of these makerspace tasks would you most plausibly hand to an agent rather than build as a fixed workflow?",
+      "options": [
+        {"id": "a", "text": "Booking: check the calendar, check the training record, then reserve the slot"},
+        {"id": "b", "text": "Manual question: search the manuals once, then write an answer from the top pages"},
+        {"id": "c", "text": "Reminder: after each booking, fill in a template and email it to the student"},
+        {"id": "d", "text": "Fault help: a student describes a failing print, and which pages and checks are needed depends on what each search turns up"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "In testing, an agent version of the assistant sometimes reserves a slot without checking the student's training record, because the model judged that the student \"seemed experienced\". The team requires the check before every booking, with no exceptions. Which change is most certain to guarantee it?",
+      "options": [
+        {"id": "a", "text": "Make the program always run the check, then reserve, with no model choice"},
+        {"id": "b", "text": "Add a line to the prompt telling the model never to skip the check"},
+        {"id": "c", "text": "Give the model a larger context window so that it keeps the rule in view"},
+        {"id": "d", "text": "Switch to a more capable model that is less likely to skip the check"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O4",
+      "stem": "A fixed workflow for manual questions always runs: search the manuals, then write the answer. A student asks, \"How do I use the vinyl cutter, and is it free this afternoon?\" In one or two sentences, what does this workflow do with the booking part of the question, and why?"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "A proposed design has three stages. Stage 1: Python code looks up the student's training status. Stage 2: the model is given search tools and may call them repeatedly, in any order, until it writes an answer. Stage 3: Python code formats the answer and saves it to the log. Which statement describes who owns the control flow?",
+      "options": [
+        {"id": "a", "text": "The whole system is a workflow, because Python code starts and ends every request"},
+        {"id": "b", "text": "The whole system is an agent, because one stage of it contains a model"},
+        {"id": "c", "text": "Code fixes the order of the stages, while the model steers only inside stage 2"},
+        {"id": "d", "text": "It is neither, because one system cannot use both workflow and agent parts"}
+      ]
+    }
+  ]
+}

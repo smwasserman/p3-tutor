@@ -1,0 +1,43 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "The model only produces a label; the if/else in the code decides which routine runs, and each routine's steps are fixed, so the code owns the control flow: a workflow. A model call inside the system (a) does not make it an agent, and neither does handling several kinds of request (c). Option d gives a workflow for a wrong reason: whether tools are called is not what decides it."
+    },
+    {
+      "id": "q2",
+      "answer": "Because the steps never vary, the program can run them directly: the number of model calls is known and small, with no extra calls spent letting a model decide what to do next, so cost per request is lower and predictable.",
+      "accepted": [
+        "The steps are always the same, so there is no need to pay for a model to decide them; a fixed workflow uses fewer model calls and costs are predictable.",
+        "A fixed workflow has a known, bounded number of calls per request, while an agent loop can take extra steps and cost more."
+      ],
+      "rationale": "Full credit names a cost reason tied to the fixed steps: fewer or no deciding calls, or a predictable and bounded number of calls per request. Saying only that it is more reliable or simpler, without cost, is partial. Saying an agent is cheaper is wrong."
+    },
+    {
+      "id": "q3",
+      "answer": "d",
+      "rationale": "An agent pays off when the steps cannot be listed in advance, because what to do next depends on what earlier steps found. Fault diagnosis is that case. Options a, b and c each follow the same steps every time, so a fixed workflow does them more cheaply and predictably."
+    },
+    {
+      "id": "q4",
+      "answer": "a",
+      "rationale": "A requirement that must hold every time is best guaranteed by putting it in code that owns the order, so the model never gets the chance to skip it. A prompt line (b), a larger context window (c) or a stronger model (d) only make skipping less likely, not impossible."
+    },
+    {
+      "id": "q5",
+      "answer": "It ignores or cannot do the booking part, because it only runs the steps its code lists (search, then answer) and has no calendar step; the model cannot add a step the code does not contain.",
+      "accepted": [
+        "It cannot check the calendar; the code fixes the steps, so the model cannot choose to add one.",
+        "It only answers the manual part, since the workflow has no booking step and nothing lets the model add one."
+      ],
+      "rationale": "Full credit says the booking part is not handled (or is guessed at or ignored) and that the reason is that the steps are fixed by the code, so the model has no way to add a calendar check. Saying only that it fails, without the reason, is partial. Saying the workflow figures out and calls the calendar tool by itself is wrong."
+    },
+    {
+      "id": "q6",
+      "answer": "c",
+      "rationale": "Control flow can be owned part by part: code fixes the sequence of the three stages, while inside stage 2 the model chooses the next tool call, so that stage behaves like an agent. This is why a design can use workflow steps where the path is known and an agent only where it is not. Options a and b classify the whole system from one feature, and d is false."
+    }
+  ]
+}

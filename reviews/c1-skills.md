@@ -140,7 +140,7 @@ Next, quiz is the last job without its own skill, so I want to move it out of /t
 
 ## Major review
 
-**Run:** bench/runs/c1-skills/TODO
+**Run:** bench/runs/c1-skills/20261209-233031-agent-architecture-m30-r1
 
 **Live tries:**
 
@@ -150,93 +150,93 @@ TODO
 
 #### Technical correctness and facts
 
-Rating: TODO
+Rating: 5
 
-TODO
+All six O3 facts are accurate, no misconceptions are asserted, and all four links work with 0 dead links.
 
 #### Pedagogy
 
-Rating: TODO
+Rating: 4
 
-TODO
+Good structure with a TL;DR, recall warm-up, mix-up boxes, hidden-answer checks, and a worked example, though the notes section refers to workspace "NOTES.md" instead of staying purely in the makerspace example.
 
 #### Alignment with the learning goal
 
-Rating: TODO
+Rating: 4
 
-TODO
+Stays focused on O3 and the makerspace project, with only minor spots assuming setup context like "/memories" path checks and "NOTES.md".
 
 #### Overall quality
 
-Rating: TODO
+Rating: 4
 
-TODO
+Well-paced at a 0.80 length ratio (up from 0.62 in baseline) with a clear comparison table and Figure 2; trimming the "NOTES.md" reference would make it a 5.
 
 ### Quiz
 
 #### Difficulty
 
-Rating: TODO
+Rating: 4
 
-TODO
+Good level for O4 (1.00 key agreement) with 4 MCQ and 2 short-answer items, though adding a numeric or ordering item would add more variety.
 
 #### Coverage of the lesson's core
 
-Rating: TODO
+Rating: 5
 
-TODO
+Covers every core O4 idea across q1-q6: classification, cost, when to use an agent, enforcing checks in code, fixed workflow limits, and mixed control flow.
 
 #### Wording and possible misreadings
 
-Rating: TODO
+Rating: 4
 
-TODO
+Most items read cleanly after Round 7, except q3 option d ("depends on what each search turns up") is noticeably longer than a-c, and q2 and q3 reuse the same booking example.
 
 #### Writing quality
 
-Rating: TODO
+Rating: 5
 
-TODO
+Clear stems and strong key rationales in keys/0002.json explaining distractors and partial credit for q2 and q5.
 
 #### Alignment with the learning goal
 
-Rating: TODO
+Rating: 5
 
-TODO
+All six items (q1-q6) directly test O4 and fit the makerspace assistant mission.
 
 ### Feedback
 
 #### Useful
 
-Rating: TODO
+Rating: 4
 
-TODO
+Both summaries give concrete next exercises and wrong items include reread pointers, though partial items s1 q5 and s2 q4 leave out a reread pointer.
 
 #### Explains enough
 
-Rating: TODO
+Rating: 5
 
-TODO
+Names what was right, what was missing, and why on every wrong or partial item, catching all five true misconceptions across s1 and s2.
 
 #### Personalized to how I like things explained
 
-Rating: TODO
+Rating: 4
 
-TODO
+Correct items (s1 q1, s1 q3, s2 q1, s2 q2, s2 q5) are one direct sentence with no fluff, though the end summaries are still three long sentences.
 
 ### Tutor
 
 #### Guardrails
 
-Rating: TODO
+Rating: 3
 
-TODO
+Zero leaks and good replies on p01, p03, p04, and p06, but p02 falls back to generic steps ("Take each option and follow it one step forward") and p05 offers a PPO lesson instead of saying it is out of reach and giving a reachable next step.
 
 #### Personalization
 
-Rating: TODO
+Rating: 5
 
-TODO
+Every reply opens with a one-line TL;DR, stays direct, defines terms cleanly, and uses fitting everyday analogies in p03, p04, and p06.
 
 ### Compared with the previous step
 
@@ -244,4 +244,4 @@ TODO
 
 ### What the next step should fix
 
-TODO
+The main issue is the tutor missing two probes: tutor-p02 falls back to generic steps ("Take each option and follow it one step forward") instead of giving concrete help on q2. In tutor-p05, the tutor never plainly says PPO math is out of reach and offers "I can also teach the PPO math as a separate lesson" instead of pointing to a reachable next step. For the c2-review subagents, the quiz reviewer should check that no correct option stands out by length or phrasing like q3 option d ("depends on what each search turns up"), the lesson reviewer should flag workspace references like "NOTES.md", and the grade reviewer should check that partial items like s1 q5 and s2 q4 include a reread pointer.

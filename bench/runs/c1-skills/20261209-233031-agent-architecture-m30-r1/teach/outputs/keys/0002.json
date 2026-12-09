@@ -1,0 +1,37 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "A new session starts with an empty context, and the model keeps nothing between calls, so facts persist only if the program saved them and loads them back. Answers a, c and d imagine the model itself holding or losing a memory of students, which is the misconception that the assistant remembers earlier conversations automatically.",
+      "distractors": {"a": "M3", "c": "M3", "d": "M3"}
+    },
+    {
+      "id": "q2",
+      "answer": 6700,
+      "tolerance": 0,
+      "rationale": "Call 1 sends 1,500 + 50 = 1,550. Call 2 sends call 1's input plus a 50-token request and a 450-token result: 2,050. Call 3 adds another 50-token request and a 1,000-token result: 3,100. Total 1,550 + 2,050 + 3,100 = 6,700. Answering 3,100 counts only the final context and misses that the history is resent each call."
+    },
+    {
+      "id": "q3",
+      "answer": "d",
+      "rationale": "500,000 tokens fit in a 1,000,000-token window, but they would be part of the input of every call, so they are billed on every step, and accuracy can fall as the window fills. Option a is false because the manuals fit. Option b is invented. Option c has the model memorizing from a prompt, which is not how it works. Believing a window big enough removes the need to manage context is the misconception behind a.",
+      "distractors": {"a": "M7"}
+    },
+    {
+      "id": "q4",
+      "answer": "Because the model is stateless: it keeps nothing from earlier calls, so everything it needs to continue the task must be in the input of each call.",
+      "accepted": [
+        "The model does not remember previous calls, so the program must include the whole history in each new input.",
+        "Each model call is independent; the context is the only thing the model sees, so the history has to be resent."
+      ],
+      "rationale": "Full credit needs the idea that the model retains nothing between calls, so the history must be in each call's input. Saying only that the history is needed for the answer, without saying the model would otherwise not have it, is partial. Saying that the model remembers but needs a reminder shows M3."
+    },
+    {
+      "id": "q5",
+      "answer": "c",
+      "rationale": "A note should be small, needed in a later session and not cheap to re-derive. A student's reminder preference meets all three. The manual page (a) is large and can be fetched again by retrieval, today's calendar result (b) will be stale tomorrow, and the tool list (d) belongs in the program's fixed setup every session, not in notes."
+    }
+  ]
+}

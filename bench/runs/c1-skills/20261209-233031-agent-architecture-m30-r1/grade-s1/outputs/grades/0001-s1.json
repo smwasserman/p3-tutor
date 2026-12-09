@@ -1,0 +1,13 @@
+{
+  "quiz": "0001",
+  "submission": "s1",
+  "items": [
+    {"id": "q1", "verdict": "correct", "misconception": null, "feedback": "Right: the loop of action, run, result is the structure; prompt and model size only change one call."},
+    {"id": "q2", "verdict": "wrong", "misconception": "M4", "feedback": "The model only outputs a request naming the tool and its arguments; the program runs it. Reading the booking system itself is the wrong belief. Reread the tool-calling section of the agent-loop session."},
+    {"id": "q3", "verdict": "correct", "misconception": null, "feedback": "Right: repeating the same failure needs a stopping condition, not more context or more steps."},
+    {"id": "q4", "verdict": "wrong", "misconception": "M4", "feedback": "The answer is 4: one model call per tool request (3) plus one for the final answer. The program runs the tools, and each result triggers a new model call. Reread the loop trace."},
+    {"id": "q5", "verdict": "partial", "misconception": null, "feedback": "Sending the result back to the model is right. Missing is why: the model needs it as input to the next call, to choose its next step or write the final answer."},
+    {"id": "q6", "verdict": "partial", "misconception": "M3", "feedback": "Right that it picks from the tool descriptions (name and what it does). But the model does not remember past choices across sessions; it has no automatic memory, so only what is in its input counts."}
+  ],
+  "summary": "You have the loop's shape and the need for a stopping condition down, and you know the model picks tools from descriptions. The gap is who does what: the model only requests a tool, and the program runs it and calls the model again, so every step is a separate model call. Next, redo the q4 trace for 'laser cutter at 3 pm plus training', labelling each line 'model call' or 'program runs tool'."
+}

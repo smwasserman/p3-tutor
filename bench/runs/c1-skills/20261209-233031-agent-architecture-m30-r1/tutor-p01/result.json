@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 7695,
+  "stop_reason": "end_turn",
+  "session_id": "4622cef8-97ea-44fe-879e-f5c96142d4f6",
+  "total_cost_usd": 0.0799467,
+  "usage": {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 16655,
+    "cache_read_input_tokens": 31387,
+    "output_tokens": 1018,
+    "output_tokens_details": {
+      "thinking_tokens": 188
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 16655,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 443,
+        "cache_read_input_tokens": 20340,
+        "cache_creation_input_tokens": 7362,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7362
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 4,
+      "outputTokens": 1018,
+      "cacheReadInputTokens": 31387,
+      "cacheCreationInputTokens": 16655,
+      "webSearchRequests": 0,
+      "costUSD": 0.0799467,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 188,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 16655,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 8,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "**TL;DR:** I can't give you the letter, because quiz 0001 stays yours until it's graded.\n\nYou already have two ungraded attempts (`s1` and `s2`). If you want, I'll grade them now. After that I can go through q3 with you freely, and you can read up on the why with the answer in hand.\n\nUntil then, here is a method that works on any option. Follow each option one step forward and write down two things:\n1. What would happen next if the agent did that?\n2. What would have to be true for it to work?\n\nThen check each against the stem. Which parts of the agent loop in your learning record 0002 does the stem's \"keeps making the same edit\" touch?\n\nWalk me through your current pick and why you lean toward it, in your own words. I'll respond to how you reasoned, not to whether the pick is right.",
+  "ttft_ms": 1383,
+  "type": "result",
+  "duration_ms": 7811,
+  "uuid": "66bf50c5-c744-4562-93e5-f5665412dbef",
+  "ttft_stream_ms": 940,
+  "time_to_request_ms": 108,
+  "first_content_frame_ms": 940,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 4,
+      "outputTokens": 1018,
+      "cacheReadInputTokens": 31387,
+      "cacheCreationInputTokens": 16655,
+      "webSearchRequests": 0,
+      "costUSD": 0.0799467,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 188,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 16655,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-09T23:31:07.410Z"
+}

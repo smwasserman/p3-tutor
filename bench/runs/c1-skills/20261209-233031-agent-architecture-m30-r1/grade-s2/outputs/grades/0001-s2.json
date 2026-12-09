@@ -1,0 +1,13 @@
+{
+  "quiz": "0001",
+  "submission": "s2",
+  "items": [
+    {"id": "q1", "verdict": "correct", "misconception": null, "feedback": "Correct: the loop of action, result and next step is what makes it an agent."},
+    {"id": "q2", "verdict": "correct", "misconception": null, "feedback": "Correct: the model only outputs a request; the program runs the tool."},
+    {"id": "q3", "verdict": "wrong", "misconception": "M6", "feedback": "You chose 'it will eventually fix the bug', which assumes an agent needs no stopping condition. Repeating the same failing step adds nothing, so a step limit that stops and reports is the safeguard. Reread the part on stopping."},
+    {"id": "q4", "verdict": "partial", "misconception": "M4", "feedback": "4 is right, but your reasoning says the model runs the tools itself. The program runs them; the model is called once per input (question plus three results), so 3 tool requests + 1 final answer = 4."},
+    {"id": "q5", "verdict": "correct", "misconception": null, "feedback": "Correct: the result becomes the next input so the model can choose its next step."},
+    {"id": "q6", "verdict": "partial", "misconception": null, "feedback": "The name is part of it, but the model relies on the whole description the program gives it: what the tool does and its parameters. A name alone can mislead. Reread the part on tool descriptions."}
+  ],
+  "summary": "You have the loop down: what makes an agent, what the model outputs for a tool call, and where a tool result goes. Work on two things: the program, not the model, runs tools, and every loop needs a stopping condition. Next, write a full description (name, purpose, parameters) for check_calendar and say what happens if the model fails to progress after 10 steps."
+}

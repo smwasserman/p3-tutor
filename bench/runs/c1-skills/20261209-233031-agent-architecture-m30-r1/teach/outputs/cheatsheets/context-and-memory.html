@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cheat sheet: context and memory in an agent</title>
+  <style>
+    body { max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem; font-family: Charter, Georgia, serif; line-height: 1.5; color: #1f1d1a; background: #fffdf8; }
+    h1 { font-size: 1.6rem; } h2 { font-size: 1.1rem; margin-top: 1.5rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { text-align: left; vertical-align: top; padding: 0.4rem; border-bottom: 1px solid #e4dfd4; }
+    @media (prefers-color-scheme: dark) { body { background: #171614; color: #e9e5dc; } th, td { border-color: #36332e; } }
+  </style>
+</head>
+<body>
+  <h1>Context and memory in an agent</h1>
+  <p>From <a href="../lessons/0001-context-and-memory-in-an-agent.html">the lesson</a>. The model sees only the context of the current call; everything else is storage your program controls.</p>
+  <h2>Terms</h2>
+  <table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td>Context</td><td>All text given to the model in one call: system prompt, tool descriptions, messages, tool results.</td></tr>
+    <tr><td>Context window</td><td>Maximum tokens for the context and reply together.</td></tr>
+    <tr><td>Stateless</td><td>The model keeps nothing between calls; the program resends the history.</td></tr>
+    <tr><td>Context rot</td><td>Accuracy falls as the window fills.</td></tr>
+    <tr><td>Compaction / clearing</td><td>Summarise, or drop old tool results, to shrink the context.</td></tr>
+    <tr><td>Notes</td><td>Information saved outside the context and loaded in a later session.</td></tr>
+    <tr><td>Retrieval</td><td>Searching storage and adding only a few relevant passages to the context.</td></tr>
+  </table>
+  <h2>Where does it live?</h2>
+  <table>
+    <tr><th>Ask</th><th>If yes</th></tr>
+    <tr><td>Needed on every step, short?</td><td>Context (system prompt)</td></tr>
+    <tr><td>Large, needed only for some questions?</td><td>Searchable store, retrieve on demand</td></tr>
+    <tr><td>Small, must survive the session?</td><td>Notes or a record loaded at the start</td></tr>
+    <tr><td>Only useful for this request?</td><td>Tool result; clear when done</td></tr>
+  </table>
+  <h2>Cost rule</h2>
+  <p>Total input of a request = the sum of every call's full input, because history is resent. Cost grows faster than what the agent gathers.</p>
+</body>
+</html>

@@ -1,0 +1,56 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "On Monday, a makerspace assistant told Priya she is cleared to use the vinyl cutter. On Tuesday, in a brand-new chat session, it has no idea who she is. The program saved nothing after Monday's session. What best explains Tuesday's behavior?",
+      "options": [
+        {"id": "a", "text": "The model's memory was wiped overnight, and it must relearn each student"},
+        {"id": "b", "text": "Tuesday's context started empty, and nothing carried Monday's facts into it"},
+        {"id": "c", "text": "Monday's context window filled up, so the model could not store Priya"},
+        {"id": "d", "text": "The model remembers only one student and then replaces that student"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "objective": "O3",
+      "stem": "In one request, the system prompt and tool descriptions take 1,500 tokens and the student's question takes 50. The model is called three times: first with the question alone, then after a 450-token tool result, then after a 1,000-token tool result. Each of the model's two tool requests takes 50 tokens and stays in the history. Counting every call's full input, how many input tokens are sent in total across the three calls?",
+      "unit": "tokens"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your sponsor suggests pasting all 500,000 tokens of machine manuals into the system prompt, since your chosen model's window is 1,000,000 tokens. What is the strongest objection to this plan?",
+      "options": [
+        {"id": "a", "text": "The manuals would not fit, so the model would refuse the input"},
+        {"id": "b", "text": "System prompts can only hold rules, never reference material or manuals"},
+        {"id": "c", "text": "The model would memorize the manuals and stop checking the calendar"},
+        {"id": "d", "text": "Those tokens would be resent on every step, costing money and accuracy"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "In one or two sentences, why must the program send the earlier messages and tool results to the model again on every call in the loop?"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Which of these is the best candidate to save as a note for the assistant to load in a later session?",
+      "options": [
+        {"id": "a", "text": "The full text of a laser cutter manual page a student asked about"},
+        {"id": "b", "text": "The result of today's calendar check for tomorrow's laser cutter slots"},
+        {"id": "c", "text": "A student's stated wish to get booking reminders by email, not text"},
+        {"id": "d", "text": "The list of tool names that the assistant can call in every session"}
+      ]
+    }
+  ]
+}
