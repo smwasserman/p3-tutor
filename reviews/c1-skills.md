@@ -89,17 +89,20 @@ The tutor needs to prioritize helping the student learn over rigidity to rules.
 
 ### Round 5
 
-**Run:** TODO
+**Run:** bench/runs/_live/20261209-230321-agent-architecture-m30-r1 (tutor-p01, tutor-p02)
 
 **My thoughts:**
 
-TODO
+Round 4's change made the tutor much more helpful and I liked that it offered to grade the quiz instead of referring to a TA.
+However, the background explanations went too far and ended up ruling out wrong options in both probes, which defeated the point of not giving the answer away. 
+The replies got too long again.
+I want to keep the extra help and the offer to grade, but shorten the definitions and background rules so they stick to more general terms without favoring any option, and bring the length back down.
 
 **What changed:**
 
-- Kind: TODO
-- Files: TODO
-- Why: TODO
+- Kind: modified skill
+- Files: tutor/.claude/skills/tutor/SKILL.md
+- Why: The background help ruled out options in both probes and the replies ran long again, so for an ungraded quiz item the tutor keeps the grading offer and no TA redirect but now limits its help to a section to reread, at most two one-line glossary definitions, and a method whose questions carry no fact, teaches no mechanism at all until after grading, and stays within about 150 words.
 
 
 ## Major review
