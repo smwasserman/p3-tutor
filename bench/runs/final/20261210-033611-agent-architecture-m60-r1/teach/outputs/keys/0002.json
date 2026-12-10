@@ -1,0 +1,37 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "The model has no memory between sessions and the old window is gone, so anything it knows about last week came from storage the program read and put into the new window. Options a, c and d treat the model, the window or the provider as remembering by themselves."
+    },
+    {
+      "id": "q2",
+      "answer": 14000,
+      "tolerance": 0,
+      "rationale": "Each call resends everything before it: call 1 sends 2,000, call 2 sends 3,000, call 3 sends 4,000 and call 4 sends 5,000, which is 14,000 in total. An answer of 5,000 counts only the last call's size and misses that earlier material is sent again every call."
+    },
+    {
+      "id": "q3",
+      "answer": "d",
+      "rationale": "Fitting is not the same as working well: every call resends and processes the extra text, and accuracy and recall degrade as the window fills (context rot). The other options state false limits on windows or on how models read text."
+    },
+    {
+      "id": "q4",
+      "answer": "The model chooses what to write, so the note may be wrong or incomplete; a safety gate should read a record the program or staff control.",
+      "accepted": [
+        "the model wrote it so it could be wrong",
+        "model-written notes are not authoritative; use a staff-controlled record",
+        "the model decides what to save so it may be inaccurate or missing; use a trusted record",
+        "it is not a reliable source because the model chooses what to write"
+      ],
+      "rationale": "Memory quality depends on what the model chooses to write, and training status is a safety and personal-data matter, so the authority should be a record your program or staff control. A note can be a convenience copy. An answer about file size or cost misses the point."
+    },
+    {
+      "id": "q5",
+      "answer": "a",
+      "rationale": "Reading on demand keeps the window small: loading every student's file adds irrelevant, personal text to every call, costing room and accuracy. The other options invent restrictions that do not exist."
+    }
+  ]
+}

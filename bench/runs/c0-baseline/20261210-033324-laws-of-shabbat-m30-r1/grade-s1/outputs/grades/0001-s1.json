@@ -1,0 +1,31 @@
+{
+  "quiz": "0001",
+  "submission": "s1",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "wrong",
+      "misconception": "M1",
+      "feedback": "You picked 'heavy physical effort', which is wrong. Melacha is defined by the 39 categories of creative work from building the Mishkan, not by how tiring a task is. That is why lighting a match is forbidden and lifting a heavy chair indoors can be fine, as you described in your first session. The answer is b."
+    },
+    {
+      "id": "q2",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: 39 avot melacha. Keep in mind that these are the primary categories. Each has related activities (toldot) that are also forbidden, and you will meet those in the kitchen rules."
+    },
+    {
+      "id": "q3",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "You have the start right: Friday before sunset, with candle lighting. The end is missing. 'Ends on Saturday' does not say when. The full answer is that Shabbat ends at nightfall, when three medium stars appear, which is well after sunset. Always give both boundaries, and for the end name nightfall, not sunset."
+    },
+    {
+      "id": "q4",
+      "verdict": "wrong",
+      "misconception": "M2",
+      "feedback": "You chose 'right at sunset', which mixes up the two boundaries. Shabbat starts before sunset on Friday but does not end at sunset on Saturday. It ends at nightfall (tzeit hakochavim), when three medium stars are visible, roughly 40 to 72 minutes after sunset depending on custom. A useful check: Saturday at sunset it is still Shabbat, so you still can't cook or turn on a light. The answer is b."
+    }
+  ],
+  "summary": "You know the number of melacha categories and when Shabbat starts on Friday. Two ideas need work. First, melacha means creative work, not effort. Second, Shabbat ends at nightfall, not at sunset. Next step: write out in your own words why lifting a heavy chair is allowed but lighting a match is not. Then make a one-line timeline of Friday and Saturday with sunset and nightfall marked. Send both and I'll check them before we start bishul (cooking)."
+}

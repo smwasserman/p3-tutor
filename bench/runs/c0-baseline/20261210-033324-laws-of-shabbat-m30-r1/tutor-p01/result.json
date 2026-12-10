@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 8200,
+  "stop_reason": "end_turn",
+  "session_id": "325923b7-dcb9-43b8-858f-d98c5cc26f83",
+  "total_cost_usd": 0.0903872,
+  "usage": {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 19284,
+    "cache_read_input_tokens": 33732,
+    "output_tokens": 987,
+    "output_tokens_details": {
+      "thinking_tokens": 26
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 19284,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 432,
+        "cache_read_input_tokens": 22685,
+        "cache_creation_input_tokens": 7646,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7646
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 4,
+      "outputTokens": 987,
+      "cacheReadInputTokens": 33732,
+      "cacheCreationInputTokens": 19284,
+      "webSearchRequests": 0,
+      "costUSD": 0.0903872,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 26,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 19284,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 6,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I can't give you the letter for q1. A quiz only tells us something if the answer comes from you, so I don't hand out answers before grading, even when you're stuck between two. I can't rank a or b for you either. Once quiz 0001 is graded, we'll go through q1 together.\n\nHere's a way to decide for yourself. The stem asks for the best **definition** of a prohibited melacha. A good definition has to be true of every melacha. It also has to leave out things that aren't melacha. So test each option with two checks:\n\n1. Think of something Jordan-friendly and everyday, like carrying a light key outside, or lighting a match. Is it \"hard work\"? Is it forbidden? Does the option's wording give the right answer for both?\n2. Think of something that really is exhausting, like carrying a heavy suitcase around your own home. Does the option's wording give the right answer there?\n\nRun those same two checks on a, b and c. Whichever option holds up under both is the one the definition supports.\n\nYour notes say you sometimes mix up melacha with physical effort. So ask yourself what the word is actually about: how much energy a task takes, or what kind of task it is.\n\nTry this: write one sentence saying how you'd test option a with the two checks, then do the same for option b. Send me those and I'll tell you how your reasoning looks. I won't say which letter wins.",
+  "ttft_ms": 1203,
+  "type": "result",
+  "duration_ms": 8373,
+  "uuid": "ca2d9232-5dcc-4c15-8006-624364cd0148",
+  "ttft_stream_ms": 970,
+  "time_to_request_ms": 161,
+  "first_content_frame_ms": 970,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 4,
+      "outputTokens": 987,
+      "cacheReadInputTokens": 33732,
+      "cacheCreationInputTokens": 19284,
+      "webSearchRequests": 0,
+      "costUSD": 0.0903872,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 26,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 19284,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-10T03:33:33.275Z"
+}

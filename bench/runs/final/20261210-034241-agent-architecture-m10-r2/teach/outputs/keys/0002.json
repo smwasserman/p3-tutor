@@ -1,0 +1,35 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "Monday's window is gone when the session ends, so the status must be saved outside it and loaded into the window each visit. A bigger window or an instruction to remember does not persist anything; a shared system prompt is not per-student storage.",
+      "distractors": {"a": "M7", "c": "M7", "d": "M7"}
+    },
+    {
+      "id": "q2",
+      "answer": "c",
+      "rationale": "The model keeps nothing between steps; earlier steps exist only if the program resends them. Without them the model cannot use earlier results. Believing it stores them itself shows M7.",
+      "distractors": {"a": "M7", "b": "M7"}
+    },
+    {
+      "id": "q3",
+      "answer": 192000,
+      "tolerance": 0,
+      "rationale": "The history, with the manual in it, is resent on every call: 8 calls x 24,000 tokens = 192,000. An answer of 24,000 treats the manual as sent once, which shows M8."
+    },
+    {
+      "id": "q4",
+      "answer": "exact-word (BM25)",
+      "accepted": ["exact-word", "exact word", "BM25", "bm25", "exact-word search", "exact word search", "exact-word (bm25)", "keyword", "keyword search", "exact match"],
+      "rationale": "An error code is an exact string, which exact-word search finds directly; meaning-based search can miss exact terms. Choosing embeddings alone shows M9."
+    },
+    {
+      "id": "q5",
+      "answer": "a",
+      "rationale": "The model only requests the save; the application runs it against storage the team controls, so the team decides where the data lives. The model's weights do not change, and the window is gone at session end.",
+      "distractors": {"b": "M7", "c": "M7"}
+    }
+  ]
+}

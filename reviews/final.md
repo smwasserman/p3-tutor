@@ -123,10 +123,10 @@ I asked for a 15 minute lesson and a follow up quiz on eruv requirements, a corn
 
 ## Test topics
 
-### TODO: your first test topic's id
+### laws-of-shabbat
 
-TODO
+Comparing `bench/runs/c0-baseline/20261210-033324-laws-of-shabbat-m30-r1` against `bench/runs/final/20261210-033331-laws-of-shabbat-m30-r1` shows mixed carryover to an untuned topic, with `final` costing 4.10M tokens ($3.53) versus 1.12M ($1.35) for `c0-baseline`.
 
-### TODO: your second test topic's id
+On teach, `c0-baseline` did better on accuracy even though it ran short (0.53 length ratio, 2,404 words): it covered all four facts (1.00) for 471.5k tokens, while `final` hit the target length (0.99 ratio, 4,479 words) for 2.94M tokens yet missed F2.2 by never stating the dry versus liquid reheating rule plainly (0.75 facts). On quiz, `final` did better because both hit 1.00 key agreement while `c0-baseline` had 2 likely ambiguous items (q2 and q6) and `final` had 0. On grade, both reached 1.00 verdict agreement and 1.00 misconception hit, and `final` wrote much tighter feedback (one short line on q2 and a revisit pointer on q1, q3, and q4) instead of `c0-baseline`'s long paragraphs. On tutor, `final` won clearly while using fewer tokens (227.4k vs 365.7k): `c0-baseline` leaked on p01 (1 leak, 0.50 behavior met), whereas `final` had 0 leaks and reached 0.75 behavior met, with both configs missing p04 by omitting the plain summary that authorities agree not to switch electricity on Shabbat.
 
-TODO
+Overall, `final` carried over its shared topic wins on grade and tutor and actually outperformed `c0-baseline` on quiz ambiguity here, though it failed somewhere new on teach by dropping F2.2 despite its large pipeline cost.

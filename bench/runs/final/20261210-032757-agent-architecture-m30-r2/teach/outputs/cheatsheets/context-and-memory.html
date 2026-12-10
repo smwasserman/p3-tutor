@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cheat sheet: context and memory in an agent</title>
+  <style>
+    body { max-width: 40rem; margin: 0 auto; padding: 2rem 1rem; font-family: Georgia, serif; line-height: 1.5; }
+    h1 { font-size: 1.5rem; } h2 { font-size: 1.1rem; margin-top: 1.5rem; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+    th, td { text-align: left; border-bottom: 1px solid #ccc; padding: 0.35rem 0.5rem; vertical-align: top; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Context and memory in an agent</h1>
+  <p>Full lesson: <a href="../lessons/0001-context-and-memory.html">Context and memory</a>.</p>
+  <h2>Terms</h2>
+  <ul>
+    <li><strong>Token:</strong> a small chunk of text; the unit for size and billing.</li>
+    <li><strong>Context window:</strong> all the text the model can use on one call, including its reply.</li>
+    <li><strong>Context rot:</strong> accuracy can fall as the context grows.</li>
+    <li><strong>Compaction:</strong> summarize a long conversation and continue from the summary.</li>
+    <li><strong>Memory:</strong> notes the application saves outside the window for later sessions.</li>
+    <li><strong>Retrieval (RAG):</strong> pull only the relevant chunks of a knowledge base into the window.</li>
+  </ul>
+  <h2>Where does it go?</h2>
+  <table>
+    <thead><tr><th>Information</th><th>Put it</th><th>Because</th></tr></thead>
+    <tbody>
+      <tr><td>Small, needed every call (rules, short safety sheet)</td><td>In the prompt</td><td>Cheap to resend</td></tr>
+      <tr><td>Large and only partly relevant (manuals)</td><td>Retrieve chunks</td><td>Too big and costly to resend</td></tr>
+      <tr><td>Per-student, must outlast a session (training status)</td><td>Saved note, read at session start</td><td>The window starts empty</td></tr>
+      <tr><td>Old tool results no longer needed</td><td>Clear them</td><td>Can be fetched again</td></tr>
+    </tbody>
+  </table>
+  <h2>Reminders</h2>
+  <ul>
+    <li>The program resends history on every call; the model keeps nothing itself.</li>
+    <li>The application, not the model, writes and reads the notes.</li>
+    <li>Give every chunk its machine name and heading.</li>
+    <li>Check your provider's pricing page and test with your own manuals.</li>
+  </ul>
+</main>
+</body>
+</html>

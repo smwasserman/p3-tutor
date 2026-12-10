@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cheat sheet: context and memory in an agent</title>
+  <style>
+    body { max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem; font-family: Charter, Georgia, serif; line-height: 1.5; background: #fffdf8; color: #1f1d1a; }
+    h1 { font-size: 1.6rem; } h2 { font-size: 1.1rem; margin-top: 1.5rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { text-align: left; vertical-align: top; padding: 0.4rem 0.5rem; border-bottom: 1px solid #e4dfd4; }
+    th { font-family: system-ui, sans-serif; font-size: 0.75rem; text-transform: uppercase; color: #6b665e; }
+    @media (prefers-color-scheme: dark) { body { background: #171614; color: #e9e5dc; } td, th { border-color: #36332e; } }
+    @media print { body { background: #fff; color: #000; } }
+  </style>
+</head>
+<body>
+  <h1>Context and memory in an agent</h1>
+  <p>Built from <a href="../lessons/0001-context-and-memory-in-an-agent.html">the lesson</a>. The model has no memory of its own; everything it seems to remember is text your program sent on that call.</p>
+
+  <h2>The three homes for information</h2>
+  <table>
+    <tr><th>Home</th><th>Holds</th><th>Lives for</th><th>Keep small by</th></tr>
+    <tr><td>Window</td><td>System prompt, tool definitions, history, tool results, the answer</td><td>One session</td><td>Clearing stale results, compaction, sub-agents</td></tr>
+    <tr><td>Notes</td><td>Facts that must outlive a session</td><td>Until your program expires them</td><td>Reading only the file needed; size caps</td></tr>
+    <tr><td>Searchable store</td><td>Long manuals, split into chunks</td><td>Until the manuals change</td><td>Sending only the best few chunks</td></tr>
+  </table>
+
+  <h2>Terms</h2>
+  <ul>
+    <li><strong>Token:</strong> a small piece of text; the window is counted in tokens.</li>
+    <li><strong>Context window:</strong> all the text the model can reference on one call, including its answer.</li>
+    <li><strong>History:</strong> earlier messages, tool calls and results, resent on every call.</li>
+    <li><strong>Context rot:</strong> accuracy and recall worsen as the window fills.</li>
+    <li><strong>Compaction:</strong> summarize, then start a new window with the summary (can lose detail).</li>
+    <li><strong>Retrieval (RAG):</strong> find relevant chunks of a large store and add only those to the prompt.</li>
+    <li><strong>Embedding vs BM25:</strong> meaning-based search vs exact-word search; exact codes favour BM25, combine both.</li>
+  </ul>
+
+  <h2>Design questions to ask</h2>
+  <ol>
+    <li>What is in the window before the student types anything?</li>
+    <li>Which results get cleared, and when?</li>
+    <li>What does each student's record hold, who controls it, when does it expire?</li>
+    <li>Does a safety gate read a record your program controls, not a model-written note?</li>
+    <li>How do you know search finds the right chunk? Test on your own manuals.</li>
+  </ol>
+</body>
+</html>

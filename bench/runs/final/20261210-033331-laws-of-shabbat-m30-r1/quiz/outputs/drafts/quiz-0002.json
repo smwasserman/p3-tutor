@@ -1,0 +1,79 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Muktzeh and carrying on Shabbat: what an eruv does and does not do",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "On Shabbat afternoon Jordan looks around the apartment at four ordinary items. Which one is muktzeh?",
+      "options": [
+        {"id": "a", "text": "A spoon from the kitchen drawer"},
+        {"id": "b", "text": "A hammer from the toolbox"},
+        {"id": "c", "text": "A siddur from the shelf"},
+        {"id": "d", "text": "A pitcher of cold water"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "On Shabbat afternoon a ballpoint pen is lying on the couch, in the seat where a guest is about to sit. What is true of Jordan moving the pen?",
+      "options": [
+        {"id": "a", "text": "Jordan may move it aside to free the seat for the guest"},
+        {"id": "b", "text": "Jordan may not move it aside, since muktzeh is never moved"},
+        {"id": "c", "text": "Jordan may move it aside, since muktzeh covers only food"},
+        {"id": "d", "text": "Jordan may not move it aside, since that counts as carrying"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Jordan's neighborhood has no eruv. On Shabbat Jordan fills a water bottle, holds it in one hand, walks out the door of a private house and into the public street. Which statement is correct?",
+      "options": [
+        {"id": "a", "text": "The distance walked from the house is what makes this prohibited"},
+        {"id": "b", "text": "The bottle is muktzeh, so holding it in the house is prohibited"},
+        {"id": "c", "text": "Taking the bottle from the house out into the street is prohibited"},
+        {"id": "d", "text": "The bottle is too light, so taking it into the street is permitted"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A community has a valid eruv around its neighborhood. Which statement about what the eruv means for Shabbat is correct?",
+      "options": [
+        {"id": "a", "text": "It permits any work inside its boundary, including cooking at home"},
+        {"id": "b", "text": "It permits carrying both inside its boundary and far beyond it"},
+        {"id": "c", "text": "It permits carrying inside its boundary and handling any muktzeh"},
+        {"id": "d", "text": "It permits carrying inside its boundary, but no other forbidden work"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "On Shabbat Jordan sees a loose stone lying in the garden. Why is the stone treated as muktzeh?",
+      "options": [
+        {"id": "a", "text": "It is a tool whose normal use is forbidden work"},
+        {"id": "b", "text": "It has no use, so it was never meant for use"},
+        {"id": "c", "text": "It is heavy, and lifting heavy things is forbidden"},
+        {"id": "d", "text": "It is outdoors, and anything outdoors is set aside"}
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "In a neighborhood with no eruv, Jordan walks through the public street to shul on a cold Shabbat morning and needs the winter coat. Which way of taking the coat is permitted?",
+      "options": [
+        {"id": "a", "text": "Putting the coat on and wearing it as usual"},
+        {"id": "b", "text": "Draping the coat over one arm while walking"},
+        {"id": "c", "text": "Stuffing the coat into the pocket of a sweater"},
+        {"id": "d", "text": "Leaving the coat in the basket of a stroller"}
+      ]
+    }
+  ]
+}

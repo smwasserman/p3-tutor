@@ -1,0 +1,56 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your makerspace assistant has just received a calendar tool result and now chooses its next action. What lets the model take that result into account?",
+      "options": [
+        {"id": "a", "text": "The model keeps a private memory of its earlier calls between steps"},
+        {"id": "b", "text": "The calendar tool writes its result into the model's learned patterns"},
+        {"id": "c", "text": "Your program sends the earlier messages and the result with the new call"},
+        {"id": "d", "text": "The result is added to the training data after every single tool call"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "objective": "O3",
+      "stem": "In step 1, your assistant sends a 1,500-token system prompt, 2,500 tokens of tool definitions and a 200-token student message. The model replies with a 100-token tool request, and the tool returns a 3,000-token result. Nothing is removed from the context. How many input tokens does step 2 send?",
+      "unit": "tokens"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Which one of these facts belongs in per-student notes, rather than being found by retrieval from the manuals?",
+      "options": [
+        {"id": "a", "text": "The date this student passed the 3D printer training"},
+        {"id": "b", "text": "The maximum sheet thickness the laser cutter can cut"},
+        {"id": "c", "text": "The safety procedure for starting up the bandsaw"},
+        {"id": "d", "text": "The recommended settings for engraving on acrylic"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "What is the name for summarising a long conversation that is near the window limit, then continuing from the summary instead of the full history?"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your sponsor offers a model whose context window is ten times larger. Which is the strongest reason not to put every manual into every call anyway?",
+      "options": [
+        {"id": "a", "text": "Input that fits the window is silently cut off at the end"},
+        {"id": "b", "text": "Everything is resent each step, costing more, and recall gets worse"},
+        {"id": "c", "text": "Tool definitions stop counting once the manuals fill the window"},
+        {"id": "d", "text": "The model forgets what it learned in training when the window is full"}
+      ]
+    }
+  ]
+}

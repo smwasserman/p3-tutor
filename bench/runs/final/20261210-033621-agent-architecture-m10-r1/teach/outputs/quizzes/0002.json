@@ -1,0 +1,55 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your makerspace assistant finishes a conversation with a student on Monday. On Thursday the same student starts a new conversation, and the assistant greets them knowing which machines they are trained on. Where does that knowledge most plausibly come from?",
+      "options": [
+        {"id": "a", "text": "The model keeps what it learned from every conversation it has had"},
+        {"id": "b", "text": "The context window holds all past conversations until it is full"},
+        {"id": "c", "text": "A note the application saved and loaded into the new context"},
+        {"id": "d", "text": "The model looks it up in the manuals by retrieval at start"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A teammate says: \"The model now accepts a very large context window, so we can paste all twelve machine manuals into every request and skip retrieval.\" What is the best reply?",
+      "options": [
+        {"id": "a", "text": "Fine, because anything that fits in the window will be used well"},
+        {"id": "b", "text": "Fitting is not enough: more tokens can mean worse recall and more cost"},
+        {"id": "c", "text": "Wrong, because a window can never hold more than a few pages"},
+        {"id": "d", "text": "Fine, but only if the manuals are saved as notes between sessions"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "objective": "O3",
+      "stem": "In one or two sentences: in the assistant's loop, the model calls check_calendar and then, in its next step, writes the booking. Why can the model use the calendar result in that next step?"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Which of these is retrieval, rather than notes, in the makerspace assistant?",
+      "options": [
+        {"id": "a", "text": "Saving a student's certification date for their next visit"},
+        {"id": "b", "text": "Summarizing a long chat so the conversation can continue"},
+        {"id": "c", "text": "Clearing the first step's output from the running context"},
+        {"id": "d", "text": "Finding the one section of a long manual that answers a question"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O3",
+      "stem": "Your assistant keeps each student's training status as a saved note. Name one problem this note could cause if it is not managed, and one way to manage it."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "c",
+      "rationale": "Each step is a separate model call; the model holds nothing between calls, so the program resends the earlier messages and tool results as part of the new input. A learner who picks a private memory between steps thinks the model carries state by itself."
+    },
+    {
+      "id": "q2",
+      "answer": 7300,
+      "tolerance": 0,
+      "rationale": "Step 2 resends everything from step 1 plus the model's output and the tool result: 1,500 + 2,500 + 200 + 100 + 3,000 = 7,300. An answer of 3,100 counts only the new items; 4,200 or 4,300 omits the tool result or the model's request."
+    },
+    {
+      "id": "q3",
+      "answer": "a",
+      "rationale": "A student's training date is about one person and must outlive the session, so it is stored as a note and loaded next visit. The other three are facts in the manuals, found by retrieval."
+    },
+    {
+      "id": "q4",
+      "answer": "compaction",
+      "accepted": ["compacting", "context compaction", "compact", "conversation compaction"],
+      "rationale": "Compaction summarises a conversation nearing the window limit and continues from the summary. An answer of context editing or clearing tool results is a different technique that drops stale results without summarising."
+    },
+    {
+      "id": "q5",
+      "answer": "b",
+      "rationale": "Every step resends the whole context, so more text costs more on every step, and recall degrades as the context grows (context rot). Input over the window is rejected with an error, not silently cut, and tool definitions always count."
+    }
+  ]
+}

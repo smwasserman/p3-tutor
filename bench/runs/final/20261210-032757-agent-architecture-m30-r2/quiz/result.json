@@ -1,0 +1,138 @@
+{
+  "duration_api_ms": 179770,
+  "stop_reason": "end_turn",
+  "session_id": "9240cb88-8791-4a79-a5a6-557146bfe403",
+  "total_cost_usd": 0.5160033999999999,
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 44429,
+    "cache_read_input_tokens": 327610,
+    "output_tokens": 15241,
+    "output_tokens_details": {
+      "thinking_tokens": 4836
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 44429,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 349,
+        "cache_read_input_tokens": 51833,
+        "cache_creation_input_tokens": 3643,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3643
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 30,
+      "outputTokens": 24029,
+      "cacheReadInputTokens": 361749,
+      "cacheCreationInputTokens": 69134,
+      "webSearchRequests": 0,
+      "costUSD": 0.5160033999999999,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 8948,
+      "cacheCreationEphemeral5mInputTokens": 24705,
+      "cacheCreationEphemeral1hInputTokens": 44429,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [
+    {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01W42M2fj52YXCNKV4AHiUzX",
+      "tool_input": {
+        "command": "ls -R learning-records lessons quizzes keys submissions grades drafts review-records 2>&1 | head -50"
+      }
+    },
+    {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01KcBkmfxBvFKSgKMGVYxwam",
+      "tool_input": {
+        "command": "cd /private/var/folders/sv/tdc1g1sx3117fczh4xwq9r2c0000gn/T/p3-2r9yqcfm/drafts && python3 -I - <<'E'\nimport json\nq=json.load(open('quiz-0002.json'))\nit={i['id']:i for i in q['items']}\nit['q1']['options'][1]['text']=\"The program code, because it hard-wires the sequence\"\nit['q2']['stem']=\"Your team tests a manual-answering feature on 100 student questions. In version X, every question took exactly 2 model calls. In version Y, which has search_manuals and check_calendar tools, the questions took anywhere from 1 to 9 model calls. In one sentence, why did the call count vary in Y but not in X?\"\nit['q3']['stem']=\"Your assistant answers manual questions like this: the code searches the manuals once with the student's question, then makes one model call that writes an answer from the top three pages. Answers are good on your test set. A teammate proposes rebuilding it as an agent with a search tool. What do you tell the team?\"\nit['q3']['options'][3]['text']=\"Keep it, because an agent would only add calls and cost\"\nit['q6']['stem']=\"A request goes through three stages. Python code first checks the student's ID. Then a model with search_manuals and check_calendar tools writes the answer. Last, Python code logs the answer to a file. In one or two sentences, which stages are fixed workflow and where does the model steer?\"\njson.dump(q,open('quiz-0002.json','w'),indent=2,ensure_ascii=False)\nE\ncat quiz-0002.json | head -5; mkdir -p ../review-records"
+      }
+    }
+  ],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 2,
+    "requested": {
+      "background": 0,
+      "foreground": 2,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 2,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "quiz-reviewer": 2
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 20,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Quiz 0002 on O4 is ready: `quizzes/0002.json`, with its key in `keys/0002.json`.\n\nIt has six items: three multiple choice, two short answer and one numeric. They cover who owns the control flow, a workflow with an agent inside it, when a fixed workflow is the better choice, and cost under the budget.\n\n- **Ahead of the lessons:** No lesson on O4 exists yet, so the quiz is ahead of the lessons. It assumes the terms \"workflow\" and \"agent\", which NOTES.md says Riley hasn't met.\n- **Review:** I ran two review passes. They ended with 24 findings, then 20. I fixed what I could after the second pass but didn't re-review. `review-records/0002-quiz.md` lists each finding and what I did about it.\n- **Left unfixed:**\n  - The key's `distractors` are empty, because no O4 misconception ids exist yet.\n  - Reliability and predictability aren't tested as a separate reason to prefer a workflow. Cost is covered by q3 and q5.",
+  "ttft_ms": 1588,
+  "type": "result",
+  "duration_ms": 181086,
+  "uuid": "307513d1-3ed1-4007-9a18-00c77fb4c5f0",
+  "ttft_stream_ms": 1083,
+  "time_to_request_ms": 156,
+  "first_content_frame_ms": 1083,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 30,
+      "outputTokens": 24029,
+      "cacheReadInputTokens": 361749,
+      "cacheCreationInputTokens": 69134,
+      "webSearchRequests": 0,
+      "costUSD": 0.5160033999999999,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 8948,
+      "cacheCreationEphemeral5mInputTokens": 24705,
+      "cacheCreationEphemeral1hInputTokens": 44429,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-10T03:30:59.142Z"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "A hammer is a tool whose normal use is forbidden work on Shabbat, so it is muktzeh. A spoon, a siddur and a pitcher of water all have ordinary permitted uses."
+    },
+    {
+      "id": "q2",
+      "answer": "a",
+      "rationale": "A pen is a tool for forbidden work (writing), but it may be moved when its place is needed for a permitted purpose, such as freeing a seat. Option b treats muktzeh as an absolute ban on moving; c wrongly limits muktzeh to food; d confuses moving inside the home with carrying between domains."
+    },
+    {
+      "id": "q3",
+      "answer": "c",
+      "rationale": "Taking an object from a private domain into a public one (hotzaah) is prohibited on Shabbat without an eruv, however small or light the object. Option a confuses this with the limit on walking distance; b misapplies muktzeh to an ordinary bottle; d wrongly exempts light objects."
+    },
+    {
+      "id": "q4",
+      "answer": "d",
+      "rationale": "An eruv lets the enclosed area be treated as one shared domain, so carrying within it is permitted. It does not permit other work such as cooking (a), carrying beyond its boundary (b), or handling muktzeh (c)."
+    },
+    {
+      "id": "q5",
+      "answer": "b",
+      "rationale": "A stone has no use and was not set aside for any use before Shabbat, so it is muktzeh in its own right. It is not a tool for forbidden work (a), weight is not the test (c), and being outdoors does not make an ordinary object muktzeh (d)."
+    },
+    {
+      "id": "q6",
+      "answer": "a",
+      "rationale": "Clothing worn in the normal way is not carried, so wearing the coat is permitted without an eruv. Carrying it on an arm, in a pocket of another garment (not worn as the coat), or in a stroller is carrying an object into the public domain, which is prohibited."
+    }
+  ]
+}

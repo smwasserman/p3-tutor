@@ -1,0 +1,111 @@
+{
+  "duration_api_ms": 75409,
+  "stop_reason": "end_turn",
+  "session_id": "f19b7960-e488-4864-84ba-09e75d8c35bd",
+  "total_cost_usd": 0.3590034,
+  "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 4856,
+    "cache_read_input_tokens": 86667,
+    "output_tokens": 3127,
+    "output_tokens_details": {
+      "thinking_tokens": 126
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4856,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 520,
+        "cache_read_input_tokens": 44109,
+        "cache_creation_input_tokens": 3305,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3305
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 36,
+      "outputTokens": 10876,
+      "cacheReadInputTokens": 396434,
+      "cacheCreationInputTokens": 62391,
+      "webSearchRequests": 0,
+      "costUSD": 0.3590034,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 711,
+      "cacheCreationEphemeral5mInputTokens": 26024,
+      "cacheCreationEphemeral1hInputTokens": 36367,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "origin": {
+    "kind": "task-notification",
+    "producer": "session-task",
+    "runId": "0mxh06ep1-dd190ffb"
+  },
+  "subagent_stats": {
+    "spawned": 2,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 2
+    },
+    "started_in_background": 2,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 2,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "grade-reviewer": 2
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 7,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I graded quiz 0001 and wrote the grades to `grades/0001-s1.json`. Jordan got 1 correct, 1 partial and 2 wrong.\n\n- **q1 (wrong):** Jordan picked \"heavy physical effort\" as the definition of melacha. Melacha is one of the 39 categories of creative work from building the Mishkan.\n- **q2 (correct):** 39 categories.\n- **q3 (partial):** The start was right (Friday evening, candles before sunset). The end time was missing.\n- **q4 (wrong):** Jordan picked sunset as the end of Shabbat. It ends at nightfall, when three stars appear.\n\n**Summary for Jordan:** You know there are 39 categories of work and that Shabbat starts Friday before sunset. The one thing to work on is the end: Shabbat ends at nightfall with three stars, not at sunset. Next, write one sentence stating when Shabbat starts and ends, with the reason the end comes after sunset.\n\nI couldn't read `keys/0001.json` myself because the keys guard blocks it. I took the misconception ids on q1 (M1) and q4 (M2) from the reviewer's report on the key, and I haven't confirmed them against the key.\n\nI ran the reviewer twice. The first pass found 10 issues and the second found 1, in the summary. I fixed that one before writing the final file, but the fixed version wasn't re-reviewed. The review record is in `review-records/0001-s1-grade.md`.\n\nI updated `NOTES.md` and wrote three learning records (0002–0004).",
+  "ttft_ms": 1688,
+  "type": "result",
+  "duration_ms": 20661,
+  "uuid": "7b1c763e-a927-4469-b994-1e5dd041e47a",
+  "ttft_stream_ms": 643,
+  "time_to_request_ms": 10,
+  "first_content_frame_ms": 643,
+  "queued_turn_count": 0,
+  "result_index": 2,
+  "model_usage_since_last_result": {},
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-10T03:34:45.192Z"
+}

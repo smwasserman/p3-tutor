@@ -1,0 +1,56 @@
+{
+  "id": "0001",
+  "objective": "O1",
+  "title": "What makes an eruv valid",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O1",
+      "stem": "In the laws of Shabbat, what decides whether an area counts as a private domain, where carrying is allowed?",
+      "options": [
+        {"id": "a", "text": "Who legally owns the land"},
+        {"id": "b", "text": "How many people live inside"},
+        {"id": "c", "text": "How fully the area is enclosed"},
+        {"id": "d", "text": "Whether it is paved or not"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O1",
+      "stem": "Why can a ring of posts with a wire across their tops enclose a neighbourhood, according to the halachic reasoning?",
+      "options": [
+        {"id": "a", "text": "Each post and wire counts as a doorway, and a wall with doorways is still a wall"},
+        {"id": "b", "text": "The wire is a reminder to residents, so it works by keeping them aware of the boundary"},
+        {"id": "c", "text": "The wire transfers ownership of the streets inside it to the local Jewish community"},
+        {"id": "d", "text": "The posts and wire physically stop people from carrying things out past the boundary"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "numeric",
+      "objective": "O1",
+      "stem": "In a tzurat hapetach eruv, what is the largest distance allowed between two neighbouring posts, in amot, before the eruv is disqualified?",
+      "unit": "amot"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O1",
+      "stem": "For which kind of area is a doorway-style eruv of posts and wire NOT enough, so that a real wall or fence with gates locked at night is needed?",
+      "options": [
+        {"id": "a", "text": "A karmelit"},
+        {"id": "b", "text": "A shared courtyard"},
+        {"id": "c", "text": "A Torah-law public domain"},
+        {"id": "d", "text": "An exempt area"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O1",
+      "stem": "An eruv chatzerot merges the residents of an area into one household by setting aside food from every home in one place. According to the Alter Rebbe's code, which kind of food must it be? Answer in one word."
+    }
+  ]
+}

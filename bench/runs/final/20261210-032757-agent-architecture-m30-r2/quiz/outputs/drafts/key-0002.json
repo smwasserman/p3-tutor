@@ -1,0 +1,48 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "The code fixes the sequence (extract, check calendar, reply), so it owns the control flow and this is a workflow, even though two steps are model calls. Picking a shows the idea that a system with several model steps is an agent."
+    },
+    {
+      "id": "q2",
+      "answer": "The model decides which tool to call next and when to stop.",
+      "accepted": [
+        "the model decides how many tool calls to make",
+        "the model",
+        "the model chooses the steps and when to stop",
+        "the model controls the loop",
+        "the model decides each next step and when it is done"
+      ],
+      "rationale": "In an agent the model owns the control flow, choosing the next action and when to finish, so the call count varies by question; in version X, code fixes the steps and the count."
+    },
+    {
+      "id": "q3",
+      "answer": "d",
+      "rationale": "Fixed steps already work and an agent would add model calls, and so cost, without a demonstrated gain. a claims an unproven accuracy gain, b is false because more calls cost more, and c is false because code can pass pages to a model."
+    },
+    {
+      "id": "q4",
+      "answer": "c",
+      "rationale": "Only the diagnosis has an unknown number and order of steps, where each result decides the next action, which is where a model-steered loop earns its cost. The other three have steps known in advance."
+    },
+    {
+      "id": "q5",
+      "answer": 400,
+      "tolerance": 1,
+      "rationale": "W costs 3 x $0.02 = $0.06 per question, so $42 covers 700. A costs 7 x $0.02 = $0.14 per question, so $42 covers 300. The difference is 400. An answer of 700 or 300 stops before taking the difference."
+    },
+    {
+      "id": "q6",
+      "answer": "The ID check and the logging are fixed workflow; the model steers only in the middle stage, choosing which tools to call and when to stop.",
+      "accepted": [
+        "the first and last stages are fixed code and the model decides only in the middle loop",
+        "code owns the outer stages, the model owns the control flow in the middle stage",
+        "the whole is a workflow with an agent in the middle step"
+      ],
+      "rationale": "Code fixes the order of the first and last stages, so they are workflow; the repeated model-and-tools stage is where the model chooses the next action, so it is an agent inside a workflow."
+    }
+  ]
+}

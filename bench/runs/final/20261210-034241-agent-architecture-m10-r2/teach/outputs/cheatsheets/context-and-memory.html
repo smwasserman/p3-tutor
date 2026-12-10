@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cheat sheet: context and memory in an agent</title>
+  <style>
+    body { max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem; font-family: Charter, Georgia, serif; line-height: 1.5; color: #1f1d1a; background: #fffdf8; }
+    h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 1.75rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { text-align: left; vertical-align: top; padding: 0.4rem 0.5rem; border-bottom: 1px solid #e4dfd4; }
+    th { font-family: system-ui, sans-serif; font-size: 0.78rem; text-transform: uppercase; color: #6b665e; }
+    a { color: #9a4517; }
+    @media (prefers-color-scheme: dark) { body { background: #171614; color: #e9e5dc; } td, th { border-color: #36332e; } a { color: #eaa77a; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Context and memory in an agent</h1>
+  <p>Companion to <a href="../lessons/0001-context-and-memory.html">the lesson</a>. The model keeps nothing itself: it sees what the program sends, and knows later only what the program saved.</p>
+
+  <h2>Where each thing lives</h2>
+  <table>
+    <tr><th>Thing</th><th>Lives in</th><th>Lasts</th></tr>
+    <tr><td>System prompt, tool definitions</td><td>Every request's window</td><td>Resent each step</td></tr>
+    <tr><td>History: messages, tool calls, tool results</td><td>The window, resent by the program</td><td>Until the session ends or it is compacted</td></tr>
+    <tr><td>Notes (e.g. a student's training status)</td><td>Storage your application controls</td><td>Across sessions, until deleted</td></tr>
+    <tr><td>Manual pages</td><td>Pasted whole into the prompt, or retrieved as chunks</td><td>Only while in the window</td></tr>
+  </table>
+
+  <h2>Terms</h2>
+  <table>
+    <tr><td><b>Token</b></td><td>A small piece of text; windows and bills are counted in tokens.</td></tr>
+    <tr><td><b>Context window</b></td><td>All the text the model can reference when writing a response, including the response.</td></tr>
+    <tr><td><b>Context rot</b></td><td>Anthropic's term for accuracy and recall getting worse as the context grows.</td></tr>
+    <tr><td><b>Compaction</b></td><td>Summarizing older conversation to free space; it can lose detail.</td></tr>
+    <tr><td><b>Memory (notes)</b></td><td>Notes saved outside the window and loaded back later.</td></tr>
+    <tr><td><b>Retrieval (RAG)</b></td><td>Search a large knowledge base and add only the relevant chunks to the prompt.</td></tr>
+  </table>
+
+  <h2>Decisions</h2>
+  <ul>
+    <li>Cost per request grows with the history, because input tokens are counted on every call.</li>
+    <li>Knowledge base under about 200,000 tokens (a 2024 rule of thumb): consider including it whole. Check the real size first.</li>
+    <li>Larger: use retrieval. Exact terms such as model numbers and error codes need exact-word search; many systems combine both kinds.</li>
+    <li>Per-student facts go in a stored note, not the system prompt or chat history.</li>
+  </ul>
+  <p>Sources: <a href="https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents">Effective context engineering</a>, <a href="https://platform.claude.com/docs/en/build-with-claude/context-windows">Context windows</a>, <a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool">Memory tool</a>, <a href="https://www.anthropic.com/news/contextual-retrieval">Contextual Retrieval</a>.</p>
+</main>
+</body>
+</html>

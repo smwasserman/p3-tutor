@@ -1,0 +1,37 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "The program's code decides; it is a workflow",
+      "accepted": ["workflow, the code decides", "a workflow; the code decides which step runs next", "workflow, the program decides", "workflow, the developer's code owns the control flow", "workflow; the program's code"],
+      "rationale": "The sequence is fixed in code and is the same for every question; the model only writes text inside step 2 and never chooses what happens next. An answer of agent, or of the model deciding, treats a model call inside the system as the model owning the flow."
+    },
+    {
+      "id": "q2",
+      "answer": "c",
+      "rationale": "The model's one word is a decision, but the code defines every route and what runs on each; the model cannot take a path the code does not contain, so the program owns the control flow and this is a routing workflow. Options a and b treat a model decision as the model owning the flow. Option d gives the right label for a wrong reason: the number of model calls is not what separates the two."
+    },
+    {
+      "id": "q3",
+      "answer": "a",
+      "rationale": "Booking, a manual lookup and cancelling each follow steps known in advance. Diagnosing repeated print failures has no known sequence: what to look up next depends on what each result shows, so the path cannot be written in advance. Options b, c and d are ordinary fixed-path requests; no misconception is mapped to them."
+    },
+    {
+      "id": "q4",
+      "answer": "d",
+      "rationale": "When the code fixes the steps, the model calls per request are known before running anything, so monthly cost is requests times a fixed number. When the model chooses the steps, the count varies with what it decides, so cost is harder to forecast. Option c is wrong because nothing makes a model pick the cheapest path."
+    },
+    {
+      "id": "q5",
+      "answer": "The model decided it; this is an agent",
+      "accepted": ["the model; agent", "the model chose it, so it is an agent", "an agent, the model decided", "agent, the model owns the control flow"],
+      "rationale": "The model chose each tool and when to stop, and the program only ran what it asked for, so the model owns the control flow, which makes this an agent. An answer of workflow or of the program deciding misses who owns the flow."
+    },
+    {
+      "id": "q6",
+      "answer": "b",
+      "rationale": "When code runs the check before the booking step, the check cannot be skipped. Options a, c and d all leave the choice to the model, so the model may skip or forget the check on some request, however clear the prompt or tool description, or however large the model."
+    }
+  ]
+}

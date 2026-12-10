@@ -1,0 +1,41 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "Muktzeh means 'set aside': items not designated for Shabbat use (such as money or tools) may not be handled. Option a confuses it with cooking (bishul), c with hotzaah, d is invented.",
+      "distractors": {"a": "M3", "c": "M3"}
+    },
+    {
+      "id": "q2",
+      "answer": "c",
+      "rationale": "Money is the classic muktzeh item: it has no permitted Shabbat use. A spoon, a prayer book and a chair all have permitted Shabbat uses.",
+      "distractors": {"a": "M3", "b": "M3", "d": "M3"}
+    },
+    {
+      "id": "q3",
+      "answer": "hotzaah",
+      "accepted": ["hotza'ah", "hotzaa", "hotzah", "hotzaah (carrying)", "hotzaah carrying", "hoza'ah", "hotsaah", "hotzaat"],
+      "rationale": "Hotzaah ('taking out') is carrying between domains, one of the 39 categories of melacha."
+    },
+    {
+      "id": "q4",
+      "answer": "d",
+      "rationale": "Without an eruv, moving any object from a private domain into the street is hotzaah. Size, weight and carrying it in a pocket do not make a difference.",
+      "distractors": {"a": "M4", "b": "M4", "c": "M4"}
+    },
+    {
+      "id": "q5",
+      "answer": "a",
+      "rationale": "An eruv symbolically enclosing an area lets it be treated as one shared private domain, so carrying within it is permitted. It does not permit other melacha, change muktzeh, or extend beyond its boundary.",
+      "distractors": {"b": "M5", "c": "M5", "d": "M5"}
+    },
+    {
+      "id": "q6",
+      "answer": "c",
+      "rationale": "An eruv only removes the carrying prohibition. Cooking (bishul) and the other melachot remain forbidden. The other three are all carrying and are permitted within a valid eruv.",
+      "distractors": {"a": "M6", "b": "M6", "d": "M6"}
+    }
+  ]
+}

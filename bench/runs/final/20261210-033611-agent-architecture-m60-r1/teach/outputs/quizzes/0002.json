@@ -1,0 +1,56 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in the makerspace assistant",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A student finished laser-cutter training last week. Today, in a brand-new session, the assistant correctly says they are trained. The window from last week's session no longer exists. What is the most likely source of this knowledge?",
+      "options": [
+        {"id": "a", "text": "The model itself learned it from last week's chat"},
+        {"id": "b", "text": "A stored record the program read and placed in the window"},
+        {"id": "c", "text": "The model's window quietly carried over from last week"},
+        {"id": "d", "text": "The model provider keeps every student's chats for it"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "objective": "O3",
+      "stem": "In your assistant's loop, the system prompt and tool definitions take 2,000 tokens. The student's question adds nothing noticeable. Each tool step (the model's request plus the tool's result) adds 1,000 tokens to the history, and the program resends the whole history on every call. The model is called four times, with three tool steps before the final answer. How many input tokens are sent across all four calls, in total?",
+      "unit": "tokens"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your teammate notes that all of the makerspace's manuals together would fit inside the model's context window, so they want to paste all of them into every request. Which is the strongest objection that still applies even though everything fits?",
+      "options": [
+        {"id": "a", "text": "A window can only ever hold a single document at once"},
+        {"id": "b", "text": "Models cannot read a document unless a search found it"},
+        {"id": "c", "text": "The manuals would be erased from the window after one call"},
+        {"id": "d", "text": "More text per call costs more, and accuracy can drop as it grows"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "A notes file the model wrote says a student is certified on the laser cutter. In one or two sentences, why should the booking gate not rely on that file alone?"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A teammate proposes loading every student's notes file into the window at the start of each session, so the assistant is always ready. What is the best objection?",
+      "options": [
+        {"id": "a", "text": "It fills the window with irrelevant personal text on every call"},
+        {"id": "b", "text": "Notes files can only be read after the session has ended"},
+        {"id": "c", "text": "The model cannot read any text that is stored in files"},
+        {"id": "d", "text": "The provider forbids loading more than one file per session"}
+      ]
+    }
+  ]
+}

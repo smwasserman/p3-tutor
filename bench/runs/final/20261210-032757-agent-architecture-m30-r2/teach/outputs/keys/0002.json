@@ -1,0 +1,40 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "Each model call is separate and the model keeps nothing between calls, so the program resends the earlier messages and tool results. Option a is the belief that the model remembers by itself; option c confuses the window with training data."
+    },
+    {
+      "id": "q2",
+      "answer": "c",
+      "rationale": "Anything in the window is resent on every call, so it likely costs more, and more context can lower accuracy (context rot). A system prompt is read normally, and text that fits is not ignored. Option d confuses the window with saved memory."
+    },
+    {
+      "id": "q3",
+      "answer": "The window starts empty each session, so the app must save the training record outside the window and read it back at the start of the next session.",
+      "accepted": [
+        "It must save a note and load it at the next session",
+        "Save the training status in storage and read it into the context next time",
+        "The model keeps nothing between sessions, so store the record in memory and load it when the student returns"
+      ],
+      "rationale": "The model keeps nothing between sessions. Anything that must last is written to storage outside the window and read back in. An answer that says the model remembers the student shows the belief that memory lives inside the model."
+    },
+    {
+      "id": "q4",
+      "answer": "a",
+      "rationale": "The model only requests the file operation; the application decides whether to do it and runs it against storage the team controls. Option b is the belief that the model has direct access, and d confuses memory with training."
+    },
+    {
+      "id": "q5",
+      "answer": "The chunk has lost its context (it does not say which machine or bit), so add the machine name and section heading to each chunk when preparing them.",
+      "accepted": [
+        "It does not say which machine; attach the machine name and heading to every chunk",
+        "Chunks lose surrounding context; prepend the machine and section title to each chunk",
+        "No context about which tool it refers to; add context to each chunk before indexing"
+      ],
+      "rationale": "A chunk read alone loses its surroundings, so a search can return it for the wrong machine. The fix is to give each chunk its machine name and heading (or add context to each chunk). A bigger window does not address the problem."
+    }
+  ]
+}

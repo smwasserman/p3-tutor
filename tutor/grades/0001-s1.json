@@ -1,0 +1,37 @@
+{
+  "quiz": "0001",
+  "submission": "s1",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: enclosure, not ownership, which is why a city street can join an eruv."
+    },
+    {
+      "id": "q2",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: a wall full of doors is still a wall, so doorways enclose."
+    },
+    {
+      "id": "q3",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: ten amot, about 4.56 m."
+    },
+    {
+      "id": "q4",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: doorways suffice only for a karmelit; a Torah-law public domain needs a real wall."
+    },
+    {
+      "id": "q5",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: bread, because a person dwells where their food is; matzah counts too."
+    }
+  ],
+  "summary": "You have the four requirements this quiz tested: enclosure defines the domain, doorways act as walls with posts no more than ten amot apart, a Torah-law public domain needs a real wall, and the merger uses bread. The fifth requirement, renting from the authorities, was not on this quiz, so it is the next thing to check. Reread the lesson's section on renting and say which residents make it necessary."
+}

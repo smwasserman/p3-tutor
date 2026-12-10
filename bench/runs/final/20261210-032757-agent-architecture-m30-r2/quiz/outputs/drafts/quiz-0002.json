@@ -1,0 +1,62 @@
+{
+  "id": "0002",
+  "objective": "O4",
+  "title": "Workflows, agents and who steers",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Your makerspace booking feature runs like this for every request. First, a model call pulls the machine name and date out of the student's message. Next, the Python code calls check_calendar with those values. Last, a second model call writes the reply from the calendar result. Who decides which step runs next?",
+      "options": [
+        {"id": "a", "text": "The model, because it handles both the first step and the last"},
+        {"id": "b", "text": "The program code, because it fixes the order of the steps"},
+        {"id": "c", "text": "The calendar tool, because its result shapes the final reply"},
+        {"id": "d", "text": "The student, because each question picks which steps will run"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "short",
+      "objective": "O4",
+      "stem": "Your team tests a manual-answering feature on 100 student questions. In version X, every question took exactly 2 model calls. In version Y, the model was given search_manuals and check_calendar, and the questions took anywhere from 1 to 9 model calls. In one sentence, what in version Y's design decides how many calls a question gets?"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Your assistant answers manual questions like this: the code searches the manuals once with the student's question, then makes one model call that writes an answer from the top three pages. Answers are good on your test set. A teammate proposes rebuilding it as an agent with a search tool. Your sponsor's model budget is small. What do you tell the team?",
+      "options": [
+        {"id": "a", "text": "Switch, because an agent will answer every question more accurately"},
+        {"id": "b", "text": "Switch, because an agent's costs stay the same as the current design"},
+        {"id": "c", "text": "Keep it, because only an agent can read a manual page"},
+        {"id": "d", "text": "Keep it, because an agent would add calls and cost with no clear gain"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Four parts of the makerspace assistant are being designed. Which one is the best candidate for an agent rather than a fixed workflow?",
+      "options": [
+        {"id": "a", "text": "Emailing tomorrow's bookings for each machine every night"},
+        {"id": "b", "text": "Writing the standard confirmation message after a booking"},
+        {"id": "c", "text": "Diagnosing why a student's print keeps failing, from the manuals"},
+        {"id": "d", "text": "Checking a student's training status from their student ID"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "numeric",
+      "objective": "O4",
+      "stem": "Design W is a fixed workflow that makes exactly 3 model calls per question. Design A is an agent that averaged 7 model calls per question in testing. Each model call costs $0.02, and your budget for model usage is $42. How many more questions can design W answer on that budget than design A?",
+      "unit": "questions"
+    },
+    {
+      "id": "q6",
+      "type": "short",
+      "objective": "O4",
+      "stem": "A request goes through three stages. Python code first checks the student's ID. Then a model with search_manuals and check_calendar tools is called repeatedly until it writes an answer. Last, Python code logs the answer to a file. In one or two sentences, which stages are fixed workflow and where does the model steer?"
+    }
+  ]
+}

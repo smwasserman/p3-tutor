@@ -1,0 +1,35 @@
+{
+  "id": "0001",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "c",
+      "rationale": "A domain is defined by its degree of enclosure, not ownership; a city-owned street can become part of a private domain once enclosed. Choosing a shows M1, that private means owned.",
+      "distractors": {"a": "M1"}
+    },
+    {
+      "id": "q2",
+      "answer": "a",
+      "rationale": "Tzurat hapetach means the shape of a doorway; a doorway is an opening in a wall, so a chain of doorways is treated as a wall. Choosing c shows M1 (enclosure confused with ownership); choosing b or d treats the wire as symbolic or as a physical barrier rather than a legal wall.",
+      "distractors": {"c": "M1"}
+    },
+    {
+      "id": "q3",
+      "answer": 10,
+      "tolerance": 0,
+      "rationale": "Peninei Halakha: if the poles are more than ten amot (4.56 m) apart, the entire eruv is disqualified. An answer of 16 confuses it with the width of a Torah-law public domain."
+    },
+    {
+      "id": "q4",
+      "answer": "c",
+      "rationale": "Peninei Halakha: a Torah-law public domain must be enclosed by a wall or fence at least ten tefachim high with gates locked at night; tzurat hapetach suffices for a karmelit. Choosing a shows M2, that the wire works everywhere."
+      ,"distractors": {"a": "M2"}
+    },
+    {
+      "id": "q5",
+      "answer": "bread",
+      "accepted": ["Bread", "bread (such as matzah)", "matzah", "matza", "matzo"],
+      "rationale": "The Alter Rebbe's code, section 366: an eruv chatzerot may only be made with bread, because a person's dwelling is where their food is. Matzah is bread, which is why communities often use it. An answer such as any food shows M3."
+    }
+  ]
+}

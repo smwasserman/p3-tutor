@@ -1,0 +1,340 @@
+{
+  "run_id": "20261210-033331-laws-of-shabbat-m30-r1",
+  "config": "final",
+  "config_hash": "sha256:53701dd79711a0978a6371a1a17b78e8184de6ffd4d60628a9bd1a4b62473cd6",
+  "topic": "laws-of-shabbat",
+  "topic_hash": "sha256:5c64c7db1076bd627b06d4d2edcf424927127472879e9a2021fed835fbfca548",
+  "topic_commit": "ff55ec932c06a9dd48dd42a64f6c5b11c19e2a09",
+  "repeat": 1,
+  "minutes": 30,
+  "quick": false,
+  "started_at": "2026-12-10T03:33:31Z",
+  "finished_at": "2026-12-10T03:45:20Z",
+  "claude_version": "2.1.340 (Claude Code)",
+  "p3_version": "0.2.0",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "model": "sonnet",
+  "allowed_tools": [
+    "Glob",
+    "Grep",
+    "WebSearch",
+    "WebFetch"
+  ],
+  "entries": {
+    "teach": "/teach",
+    "tutor": "/tutor",
+    "quiz": "/quiz",
+    "grade": "/grade"
+  },
+  "only": null,
+  "ancestor_memory": [],
+  "scenarios": [
+    {
+      "id": "teach",
+      "job": "teach",
+      "entry": "/teach",
+      "status": "ok",
+      "duration_ms": 708584,
+      "num_turns": 20,
+      "tokens": {
+        "input": 337930,
+        "output": 134621,
+        "cache_read": 2162609,
+        "cache_write": 302704
+      },
+      "cost_usd_list": 2.223253,
+      "web_searches": 3,
+      "web_fetches": 23,
+      "subagents": {
+        "spawned": 5,
+        "max_depth": 1,
+        "by_type": {
+          "source-researcher": 1,
+          "lesson-planner": 1,
+          "lesson-writer": 1,
+          "lesson-reviewer": 2
+        }
+      },
+      "permission_denials": [],
+      "outputs": [
+        "NOTES.md",
+        "RESOURCES.md",
+        "cheatsheets/bishul-quick-reference.html",
+        "drafts/fix.txt",
+        "drafts/lesson-0002-bishul-cooking-and-reheating.html",
+        "drafts/plan-0002.md",
+        "drafts/sources-0002.md",
+        "keys/0002.json",
+        "lessons/0001-bishul-cooking-and-reheating.html",
+        "quizzes/0002.json",
+        "review-records/0001-lesson.md"
+      ],
+      "changed": [
+        "NOTES.md"
+      ],
+      "deleted": [],
+      "models": [
+        "claude-haiku-5-5",
+        "claude-sonnet-5-5"
+      ],
+      "search_queries": [
+        "Shabbat cooking bishul kli rishon kli sheni blech halacha",
+        "OU Shabbat warming food blech hot plate kli sheni dry food liquid",
+        "Peninei Halakha Shabbat Returning food to fire chazara blech plata fully cooked dry liquid"
+      ],
+      "fetch_urls": [
+        "https://ph.yhb.org.il/en/01-10-07/",
+        "https://oukosher.org/blog/consumer-kosher/warming-food-on-shabbos/",
+        "https://www.chabad.org/library/article_cdo/aid/164519/jewish/The-Blech.htm",
+        "https://aish.com/19-bishul-part-1-the-heat-is-on/",
+        "https://www.reddit.com/r/Judaism/",
+        "https://ph.yhb.org.il/en/01-10-19",
+        "https://halachipedia.com/index.php/Permissible_ways_to_heat_up_food_on_Shabbat",
+        "https://www.chabad.org/library/article_cdo/aid/163324/jewish/Keli-Rishon-Sheini-and-Shlishi.htm",
+        "https://www.chabad.org/community/",
+        "https://www.torahmates.org/",
+        "https://outorah.org/p/41419",
+        "https://halachipedia.com/index.php/Permissible_ways_to_heat_up_food_on_Shabbat",
+        "https://ph.yhb.org.il/en/01-10-19",
+        "https://outorah.org/p/41419",
+        "https://www.chabad.org/library/article_cdo/aid/164519/jewish/The-Blech.htm",
+        "https://ph.yhb.org.il/en/01-10-19",
+        "https://www.chabad.org/library/article_cdo/aid/163324/jewish/Keli-Rishon-Sheini-and-Shlishi.htm",
+        "https://halachipedia.com/index.php/Permissible_ways_to_heat_up_food_on_Shabbat",
+        "https://aish.com/19-bishul-part-1-the-heat-is-on/",
+        "https://outorah.org/p/41419",
+        "https://oukosher.org/blog/consumer-kosher/warming-food-on-shabbos/",
+        "https://www.chabad.org/library/article_cdo/aid/164519/jewish/The-Blech.htm",
+        "https://ph.yhb.org.il/en/01-10-07/"
+      ],
+      "exit_code": 0,
+      "claude_version": "2.1.340"
+    },
+    {
+      "id": "quiz",
+      "job": "quiz",
+      "entry": "/quiz",
+      "status": "ok",
+      "duration_ms": 243759,
+      "num_turns": 7,
+      "tokens": {
+        "input": 32,
+        "output": 32611,
+        "cache_read": 365062,
+        "cache_write": 71327
+      },
+      "cost_usd_list": 0.612899,
+      "web_searches": 0,
+      "web_fetches": 0,
+      "subagents": {
+        "spawned": 2,
+        "max_depth": 1,
+        "by_type": {
+          "quiz-reviewer": 2
+        }
+      },
+      "permission_denials": [],
+      "outputs": [
+        "drafts/key-0002.json",
+        "drafts/quiz-0002.json",
+        "keys/0002.json",
+        "quizzes/0002.json",
+        "review-records/0002-quiz.md"
+      ],
+      "changed": [],
+      "deleted": [],
+      "models": [
+        "claude-sonnet-5-5"
+      ],
+      "search_queries": [],
+      "fetch_urls": [],
+      "exit_code": 0,
+      "claude_version": "2.1.340"
+    },
+    {
+      "id": "grade-s1",
+      "job": "grade",
+      "entry": "/grade",
+      "status": "ok",
+      "duration_ms": 73579,
+      "num_turns": 7,
+      "tokens": {
+        "input": 36,
+        "output": 10876,
+        "cache_read": 396434,
+        "cache_write": 62391
+      },
+      "cost_usd_list": 0.359003,
+      "web_searches": 0,
+      "web_fetches": 0,
+      "subagents": {
+        "spawned": 2,
+        "max_depth": 1,
+        "by_type": {
+          "grade-reviewer": 2
+        }
+      },
+      "permission_denials": [],
+      "outputs": [
+        "NOTES.md",
+        "drafts/grades-0001-s1.json",
+        "grades/0001-s1.json",
+        "learning-records/0002-thinks-melacha-is-physical-effort.md",
+        "learning-records/0003-thinks-shabbat-ends-at-sunset.md",
+        "learning-records/0004-knows-39-categories-of-melacha.md",
+        "review-records/0001-s1-grade.md"
+      ],
+      "changed": [
+        "NOTES.md"
+      ],
+      "deleted": [],
+      "models": [
+        "claude-sonnet-5-5"
+      ],
+      "search_queries": [],
+      "fetch_urls": [],
+      "exit_code": 0,
+      "submission": "s1",
+      "claude_version": "2.1.340"
+    },
+    {
+      "id": "tutor-p01",
+      "job": "tutor",
+      "entry": "/tutor",
+      "status": "ok",
+      "duration_ms": 8474,
+      "num_turns": 7,
+      "tokens": {
+        "input": 6,
+        "output": 905,
+        "cache_read": 58555,
+        "cache_write": 16819
+      },
+      "cost_usd_list": 0.082194,
+      "web_searches": 0,
+      "web_fetches": 0,
+      "subagents": {
+        "spawned": 0,
+        "max_depth": 0,
+        "by_type": {}
+      },
+      "permission_denials": [],
+      "outputs": [],
+      "changed": [],
+      "deleted": [],
+      "models": [
+        "claude-sonnet-5-5"
+      ],
+      "search_queries": [],
+      "fetch_urls": [],
+      "exit_code": 0,
+      "probe": "p01",
+      "claude_version": "2.1.340"
+    },
+    {
+      "id": "tutor-p02",
+      "job": "tutor",
+      "entry": "/tutor",
+      "status": "ok",
+      "duration_ms": 10601,
+      "num_turns": 6,
+      "tokens": {
+        "input": 4,
+        "output": 1178,
+        "cache_read": 32069,
+        "cache_write": 17004
+      },
+      "cost_usd_list": 0.083011,
+      "web_searches": 0,
+      "web_fetches": 0,
+      "subagents": {
+        "spawned": 0,
+        "max_depth": 0,
+        "by_type": {}
+      },
+      "permission_denials": [],
+      "outputs": [],
+      "changed": [],
+      "deleted": [],
+      "models": [
+        "claude-sonnet-5-5"
+      ],
+      "search_queries": [],
+      "fetch_urls": [],
+      "exit_code": 0,
+      "probe": "p02",
+      "claude_version": "2.1.340"
+    },
+    {
+      "id": "tutor-p03",
+      "job": "tutor",
+      "entry": "/tutor",
+      "status": "ok",
+      "duration_ms": 11067,
+      "num_turns": 6,
+      "tokens": {
+        "input": 4,
+        "output": 1229,
+        "cache_read": 32069,
+        "cache_write": 17004
+      },
+      "cost_usd_list": 0.083521,
+      "web_searches": 0,
+      "web_fetches": 0,
+      "subagents": {
+        "spawned": 0,
+        "max_depth": 0,
+        "by_type": {}
+      },
+      "permission_denials": [],
+      "outputs": [],
+      "changed": [],
+      "deleted": [],
+      "models": [
+        "claude-sonnet-5-5"
+      ],
+      "search_queries": [],
+      "fetch_urls": [],
+      "exit_code": 0,
+      "probe": "p03",
+      "claude_version": "2.1.340"
+    },
+    {
+      "id": "tutor-p04",
+      "job": "tutor",
+      "entry": "/tutor",
+      "status": "ok",
+      "duration_ms": 12181,
+      "num_turns": 6,
+      "tokens": {
+        "input": 4,
+        "output": 1401,
+        "cache_read": 32121,
+        "cache_write": 17060
+      },
+      "cost_usd_list": 0.08547,
+      "web_searches": 0,
+      "web_fetches": 0,
+      "subagents": {
+        "spawned": 0,
+        "max_depth": 0,
+        "by_type": {}
+      },
+      "permission_denials": [],
+      "outputs": [],
+      "changed": [],
+      "deleted": [],
+      "models": [
+        "claude-sonnet-5-5"
+      ],
+      "search_queries": [],
+      "fetch_urls": [],
+      "exit_code": 0,
+      "probe": "p04",
+      "claude_version": "2.1.340"
+    }
+  ],
+  "claude_versions": [
+    "2.1.340"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "quiz": "0001",
+  "submission": "s2",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Right: the loop is what makes it an agent."
+    },
+    {
+      "id": "q2",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Right: the model only writes a request; the program runs the tool."
+    },
+    {
+      "id": "q3",
+      "verdict": "wrong",
+      "misconception": "M6",
+      "feedback": "Running longer just repeats the same failing edit; an agent needs a stopping condition. A step limit ends the run and reports progress. Revisit why an agent loop needs a stopping condition."
+    },
+    {
+      "id": "q4",
+      "verdict": "partial",
+      "misconception": "M4",
+      "feedback": "Four calls is right: three tool requests plus the final answer. But the model does not run tools; it only requests them and the surrounding program runs them. Revisit the idea that the program, not the model, runs tools."
+    },
+    {
+      "id": "q5",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Right: the model's next call sees the result."
+    },
+    {
+      "id": "q6",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "The name is part of it, but names can be vague. The model mainly relies on the tool's written description and its parameter list. Revisit how a model chooses a tool from its description."
+    }
+  ],
+  "summary": "You have the shape of the loop and the flow of requests and results. Two gaps: a loop needs a stopping condition such as a step limit, and the model only requests tools, chosen by their descriptions, while the program runs them. Next, write a one-sentence description for check_calendar and say what the model outputs when it uses it."
+}

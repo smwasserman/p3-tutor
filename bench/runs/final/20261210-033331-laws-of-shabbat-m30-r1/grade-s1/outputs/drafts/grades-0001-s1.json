@@ -1,0 +1,31 @@
+{
+  "quiz": "0001",
+  "submission": "s1",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "wrong",
+      "misconception": "M1",
+      "feedback": "Melacha is not tiring effort. It is one of the 39 categories of creative work from building the Mishkan, so lighting a match is prohibited and lifting a chair isn't. Revisit what defines melacha."
+    },
+    {
+      "id": "q2",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: 39 categories, the work needed to build the Mishkan."
+    },
+    {
+      "id": "q3",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "Start is right: Friday evening, with candles before sunset. The end is missing: Shabbat ends Saturday night at nightfall, when three stars appear. Revisit when Shabbat begins and ends."
+    },
+    {
+      "id": "q4",
+      "verdict": "wrong",
+      "misconception": "M2",
+      "feedback": "Shabbat does not end at sunset on Saturday. It ends at nightfall, when three medium stars appear, which comes after sunset. Revisit when Shabbat begins and ends."
+    }
+  ],
+  "summary": "You know there are 39 categories of work and that Shabbat starts Friday before sunset. The gap is two linked ideas: melacha is creative work, not tiring effort, and Shabbat ends at nightfall, not sunset. Next, explain in your own words why lifting a chair is allowed but lighting a match is not, and say when Shabbat ends."
+}

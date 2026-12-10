@@ -1,0 +1,52 @@
+{
+  "id": "0002",
+  "objective": "O2",
+  "title": "Cooking and reheating on Shabbat (bishul)",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O2",
+      "stem": "A casserole of fully cooked, dry noodles was made on Thursday and chilled. Which is the right view of warming it on Shabbat?",
+      "options": [
+        {"id": "a", "text": "Forbidden, since any reheating counts as cooking again"},
+        {"id": "b", "text": "Forbidden, since it is cold and has to be cooked"},
+        {"id": "c", "text": "Allowed, since cooked dry food is not cooked again"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O2",
+      "stem": "A pot of boiling water is lifted off the stove and set on a trivet on Shabbat. What is the status of the pot?",
+      "options": [
+        {"id": "a", "text": "It is still a kli rishon, since its walls stay hot"},
+        {"id": "b", "text": "It is a kli sheni, since it is off the fire now"},
+        {"id": "c", "text": "It is a kli shlishi, since it was moved twice"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "objective": "O2",
+      "stem": "In one sentence, why may a cold, fully cooked piece of dry chicken be warmed on Shabbat, but cooled soup may not be reheated?"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O2",
+      "stem": "Your warming tray has a dial with several heat settings. What does Star-K say about using it on Shabbat?",
+      "options": [
+        {"id": "a", "text": "A blech is needed, since you might adjust the setting"},
+        {"id": "b", "text": "No blech is needed, since it has no open flame"},
+        {"id": "c", "text": "It is allowed if you turn it on after Shabbat starts"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O2",
+      "stem": "State when you must switch on a warming tray, or light the burner, if you want to use it to keep food warm on Shabbat."
+    }
+  ]
+}

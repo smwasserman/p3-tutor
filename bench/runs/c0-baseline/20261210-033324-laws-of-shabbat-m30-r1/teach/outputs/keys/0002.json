@@ -1,0 +1,45 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "c",
+      "rationale": "There is no cooking after cooking for fully cooked dry food, so warming it is not bishul. Options a and b assume that all reheating, or cold food, counts as cooking.",
+      "distractors": {"a": "M3", "b": "M3"}
+    },
+    {
+      "id": "q2",
+      "answer": "a",
+      "rationale": "A kli rishon keeps its status after leaving the heat, because its walls stay hot. Only pouring into another vessel creates a kli sheni.",
+      "distractors": {"b": "M4"}
+    },
+    {
+      "id": "q3",
+      "answer": "Fully cooked dry food cannot be cooked again, but a liquid that has cooled can be cooked again.",
+      "accepted": [
+        "There is no cooking after cooking for dry solid food, but there is for liquids",
+        "Dry cooked food is not cooked again by warming, but cooled liquid is",
+        "ein bishul achar bishul applies to dry food, not to liquids"
+      ],
+      "rationale": "The rule that there is no cooking after cooking holds for dry, fully cooked food. For liquids, a cooled liquid can be cooked again. A wrong answer that says the cold food is simply forbidden, or that all cooked food is fine, shows M3."
+    },
+    {
+      "id": "q4",
+      "answer": "a",
+      "rationale": "Star-K says an adjustable warming tray unquestionably needs a blech, because a person might change the setting.",
+      "distractors": {"b": "M5", "c": "M5"}
+    },
+    {
+      "id": "q5",
+      "answer": "Before Shabbat begins",
+      "accepted": [
+        "before Shabbat",
+        "before Shabbat starts",
+        "before candle lighting",
+        "on Friday before Shabbat",
+        "before sunset on Friday"
+      ],
+      "rationale": "The heat source is switched on before Shabbat starts. Lighting a flame or turning on an appliance during Shabbat is not permitted."
+    }
+  ]
+}

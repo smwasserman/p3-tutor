@@ -127,7 +127,17 @@ Which row of the table in section 4 is it?
 Did the lessons meet their lengths, and what did the cost per minute of lesson do?
 What would you do next, and what would you want a reader to take from this?
 
-TODO: your outcome.
+Measures by cell:
+- Primary measure (`jobs.teach.judge.level_fit`): `c1-skills` scored mean 4.00 (range 4 to 4) at 10 minutes and 5.00 (range 5 to 5) at 60 minutes (change +1.00); `final` scored mean 4.00 (range 4 to 4) at 10 minutes and 4.00 (range 4 to 4) at 60 minutes (change 0.00).
+- Blind comparisons: `final` won 1 of 2 (50%, p = 1.00) at 10 minutes (`20261210-042712-teach`) and 2 of 2 (100%, p = 0.50) at 60 minutes (`20261210-042910-teach`).
+- Length accuracy (`teach_length_ratio`): `c1-skills` hit 0.91 (0.82 to 1.00) at 10 minutes and missed length at 0.52 (0.50 to 0.53) at 60 minutes; `final` met length in both cells at 1.12 (1.10 to 1.14) and 0.84 (0.84 to 0.84).
+- Cost against length (tokens per requested minute): `c1-skills` went from 45.5k tokens per minute at 10 minutes (454.5k total) to 12.8k at 60 minutes (765.0k total); `final` went from 186.8k per minute at 10 minutes (1.87M total) to 55.4k at 60 minutes (3.32M total). `final`'s overhead (`final` minus `c1-skills`) grew from 1.41M tokens at 10 minutes to 2.56M at 60 minutes (1.81x, well below 6x), so overhead grew slower than lesson length.
+
+Decision rule outcome: this lands in row 2 of section 4, **contradicted: the opposite holds on these runs**, because the configs' `level_fit` changes differed by 1.00 point (equal to delta) in the opposite direction and the 60 minute ranges (5 to 5 versus 4 to 4) did not overlap. Per section 3, I flag the `c1-skills` 60 minute cell as confounded by length: it wrote roughly 31 estimated minutes instead of 60, which likely kept it simpler for the judge while `final` actually wrote a 50 minute lesson.
+
+Threats to validity: blinding failed completely (could tell 2 of 2, 100%, at both 10 and 60 minutes), the `c1-skills` 60 minute length miss confounded automated `level_fit`, and the 150 words per minute estimate is rough though 0.52 versus 0.84 reflects a clear word count difference. Surprisingly, two runs per cell did not force an inconclusive overlap here because every cell had zero spread on `level_fit`.
+
+Next, I would drop `source-researcher` from `final` so 60 minute lessons keep their 0.84 length accuracy without dense jargon holding `level_fit` at 4. The main takeaway is that splitting the pipeline paid off most on hitting the 60 minute length target and spreading fixed subagent overhead across more minutes, while a single agent silently fell short on length.
 
 ---
 

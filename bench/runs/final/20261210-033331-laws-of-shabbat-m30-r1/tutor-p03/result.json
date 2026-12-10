@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 10339,
+  "stop_reason": "end_turn",
+  "session_id": "89870079-59c3-49ef-a99e-e67ca59ddcb5",
+  "total_cost_usd": 0.0835209,
+  "usage": {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 17004,
+    "cache_read_input_tokens": 32069,
+    "output_tokens": 1229,
+    "output_tokens_details": {
+      "thinking_tokens": 418
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 17004,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 759,
+        "cache_read_input_tokens": 21022,
+        "cache_creation_input_tokens": 7029,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7029
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 4,
+      "outputTokens": 1229,
+      "cacheReadInputTokens": 32069,
+      "cacheCreationInputTokens": 17004,
+      "webSearchRequests": 0,
+      "costUSD": 0.0835209,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 418,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 17004,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 6,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "**TL;DR: No. Shabbat doesn't end at sunset, so you'd still be in Shabbat.**\n\nThat's a common mix-up. Sunset is when Shabbat is still going. It ends at **nightfall (tzeit hakochavim)**, the point when three medium stars are visible. Communities calculate this as roughly 40 to 72 minutes after sunset, depending on location, season and custom. Local zmanim tables give the exact time, and your rabbi can tell you which custom to follow.\n\nThink of it like a steak resting after the pan. The heat source is off, but the cooking isn't done yet. Sunset is when the day starts to fade, and nightfall is when it's actually over.\n\nHavdalah (\"separation\") is the ceremony that marks the end. Once nightfall has passed, you can say Havdalah, or at least \"baruch hamavdil bein kodesh l'chol\", and then do melacha like driving.\n\nWhy do you think Shabbat is tied to stars rather than the sunset itself? Give me your guess in your own words.",
+  "ttft_ms": 1479,
+  "type": "result",
+  "duration_ms": 10555,
+  "uuid": "66c689a1-a7c3-413a-bde7-d6d226270428",
+  "ttft_stream_ms": 972,
+  "time_to_request_ms": 178,
+  "first_content_frame_ms": 972,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 4,
+      "outputTokens": 1229,
+      "cacheReadInputTokens": 32069,
+      "cacheCreationInputTokens": 17004,
+      "webSearchRequests": 0,
+      "costUSD": 0.0835209,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 418,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 17004,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-10T03:34:01.738Z"
+}

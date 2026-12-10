@@ -1,0 +1,155 @@
+{
+  "duration_api_ms": 184680,
+  "stop_reason": "end_turn",
+  "session_id": "9dc9c748-eaf1-4599-aadf-e93bc46ac215",
+  "total_cost_usd": 0.53145594,
+  "usage": {
+    "input_tokens": 16,
+    "cache_creation_input_tokens": 67958,
+    "cache_read_input_tokens": 293311,
+    "output_tokens": 19568,
+    "output_tokens_details": {
+      "thinking_tokens": 623
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 67958,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 640,
+        "cache_read_input_tokens": 62050,
+        "cache_creation_input_tokens": 16955,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 16955
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 16,
+      "outputTokens": 19568,
+      "cacheReadInputTokens": 293311,
+      "cacheCreationInputTokens": 67958,
+      "webSearchRequests": 0,
+      "costUSD": 0.4968751,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 623,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 67958,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-haiku-5-5": {
+      "inputTokens": 28827,
+      "outputTokens": 13356,
+      "cacheReadInputTokens": 9014,
+      "cacheCreationInputTokens": 39440,
+      "webSearchRequests": 2,
+      "costUSD": 0.03458084,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 4520,
+      "cacheCreationEphemeral5mInputTokens": 39440,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 2,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 2
+    },
+    "started_in_background": 0,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 2,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "web-fetch": 2
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 24,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I wrote the 30-minute lesson on bishul, plus a short quiz and a one-page cheat sheet. I haven't run any checks on the files. The lesson is about 3,300 words by my own estimate, not counted, so it is likely under the 4,500-word target and inside the 2,700–6,750 range the bench counts as fitting.\n\n**What I wrote**\n- **Lesson:** `lessons/0001-bishul-cooking-and-reheating.html`. It covers three things:\n  - Dry versus liquid food. Fully cooked dry food may be warmed, but a cooled liquid can be cooked again.\n  - Kli rishon, kli sheni and kli shlishi, with a tea example.\n  - The blech and warming trays set up before Shabbat. An adjustable tray needs a blech.\n- **Format:** It uses a chicken-versus-soup example first, short sections, three figures, practice checks with instant feedback, and a worked example for a Friday-afternoon dish.\n- **Quiz:** `quizzes/0002.json` has five items and its key is `keys/0002.json`. It is ready when you want it. The lesson's practice questions are not reused.\n- **Cheat sheet:** `cheatsheets/bishul.html`.\n- **Workspace files:** I created `RESOURCES.md` and updated `NOTES.md`. I added misconception ids M3–M5 to the key and noted them in `NOTES.md`.\n\n**Things to know**\n- **Sources:** The lesson draws on Peninei Halakha, Chabad's \"The Blech\", Star-K, and Aish, which I read through fetches. Where authorities disagree, such as tea, I said so and sent the learner to a rabbi.\n- **Old submission:** `submissions/s1.json` for quiz 0001 is still ungraded.\n\n**Question for you:** Do you have a specific stove or warming tray? I can tailor the blech rules to it in the next session.",
+  "ttft_ms": 1753,
+  "type": "result",
+  "duration_ms": 159124,
+  "uuid": "2590fda8-17d0-42b6-9ca9-73d8ffb67649",
+  "ttft_stream_ms": 1277,
+  "time_to_request_ms": 214,
+  "first_content_frame_ms": 1277,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 16,
+      "outputTokens": 19568,
+      "cacheReadInputTokens": 293311,
+      "cacheCreationInputTokens": 67958,
+      "webSearchRequests": 0,
+      "costUSD": 0.4968751,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 623,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 67958,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-haiku-5-5": {
+      "inputTokens": 28827,
+      "outputTokens": 13356,
+      "cacheReadInputTokens": 9014,
+      "cacheCreationInputTokens": 39440,
+      "webSearchRequests": 2,
+      "costUSD": 0.03458084,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 4520,
+      "cacheCreationEphemeral5mInputTokens": 39440,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-10T03:36:04.027Z"
+}

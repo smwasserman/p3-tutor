@@ -1,0 +1,67 @@
+{
+  "id": "0002",
+  "objective": "O4",
+  "title": "Workflows, agents and who owns the control flow",
+  "items": [
+    {
+      "id": "q1",
+      "type": "short",
+      "objective": "O4",
+      "stem": "A makerspace assistant handles every question in the same three steps. Step 1: the program searches the manuals with the student's question. Step 2: the program makes one model call that writes an answer from the top three passages. Step 3: the program sends that answer to the student. Who or what decides which step runs next, and what does that make the system: a workflow or an agent?"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "A program sends each incoming question to a model with the instruction \"reply with one word: manual, booking or other\". The program then runs its manual-lookup routine, its booking routine or a canned reply, depending on that word, and finishes. Which description fits this system?",
+      "options": [
+        {"id": "a", "text": "An agent, because the model decides something about each request"},
+        {"id": "b", "text": "An agent, because the model's word picks which routine will run"},
+        {"id": "c", "text": "A workflow, because the code sets every route a request can take"},
+        {"id": "d", "text": "A workflow, because the model is called only once for each request"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Your team could write the steps for each kind of request the makerspace assistant gets before any request arrives. Which of these requests would such steps serve worst?",
+      "options": [
+        {"id": "a", "text": "\"My prints keep failing halfway through, so find out why\""},
+        {"id": "b", "text": "\"Book the laser cutter for tomorrow at 3 pm, please, if it is free then\""},
+        {"id": "c", "text": "\"What is the maximum material thickness that the laser cutter can cut?\""},
+        {"id": "d", "text": "\"Cancel my booking for the 3D printer on Friday afternoon, if I have one\""}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Your sponsor bills you per model call and wants a monthly cost forecast. Build X always runs the same two steps for every request, each step one model call. Build Y gives the model tools and lets it keep going until it finishes, and in testing it made between 2 and 9 model calls per request. Which statement is correct?",
+      "options": [
+        {"id": "a", "text": "Build Y is easier to forecast, because its calls adapt to each request"},
+        {"id": "b", "text": "Both are equally easy to forecast, because each call costs the same"},
+        {"id": "c", "text": "Build Y is easier to forecast, because a model picks the cheapest path"},
+        {"id": "d", "text": "Build X is easier to forecast, because it makes the same calls every time"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O4",
+      "stem": "A makerspace assistant is given three tools and a student's request. The model asks for check_calendar, then search_manuals, then check_calendar a second time for a different machine, and then writes its answer. Nothing in the program says a second calendar check should happen. Who decided that second check, and is this system a workflow or an agent?"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Your team requires that every laser cutter booking is preceded by a check of the student's training record, with no exceptions. Which design makes that check happen on every request?",
+      "options": [
+        {"id": "a", "text": "A system prompt telling the model to check training before any booking"},
+        {"id": "b", "text": "Code that runs the training check before the booking step can start"},
+        {"id": "c", "text": "A training-check tool with a very clear description for the model"},
+        {"id": "d", "text": "A larger model that follows instructions in its prompt more reliably"}
+      ]
+    }
+  ]
+}

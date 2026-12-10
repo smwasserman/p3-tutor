@@ -1,0 +1,39 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "A kli rishon is a vessel heated on the fire, and it keeps that status and its power to cook after it is taken off the fire. Choosing a kli sheni shows the belief that leaving the fire changes the label.",
+      "distractors": {"a": "M2", "c": "M2"}
+    },
+    {
+      "id": "q2",
+      "answer": "Its walls were never heated on the fire; it only received hot contents from a kli rishon.",
+      "accepted": [
+        "it was never on the fire",
+        "it was not heated directly on the fire",
+        "its walls were not heated on the fire",
+        "it received its heat from a kli rishon, not from the fire"
+      ],
+      "rationale": "A kli sheni got its contents from a kli rishon and its walls were never heated directly on the fire, so it generally cannot cook raw food."
+    },
+    {
+      "id": "q3",
+      "answer": "a",
+      "rationale": "Food should be fully cooked before it is left on a covered fire; if it is not, one violates the Torah prohibition of cooking, and a blech does not fix that."
+    },
+    {
+      "id": "q4",
+      "answer": "d",
+      "rationale": "The worry is that a person will turn up the flame to hurry the food; covering the fire and its controls removes that worry. The blech does not insulate, change vessel status or make food cooked.",
+      "distractors": {"a": "M3", "c": "M3"}
+    },
+    {
+      "id": "q5",
+      "answer": "Sephardi",
+      "accepted": ["sephardim", "sephardic", "the sephardi tradition"],
+      "rationale": "Halachipedia reports that Sephardim allow solid, completely cooked food on a blech or hotplate, while Ashkenazim (Dubov) hold that no food may be placed on the blech in the first instance on Shabbat."
+    }
+  ]
+}

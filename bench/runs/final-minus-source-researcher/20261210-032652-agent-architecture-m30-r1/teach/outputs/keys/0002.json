@@ -1,0 +1,43 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "Each call is separate and the model keeps no state, so the program keeps the history and sends it, including earlier tool results, on every call. Picking a, c or d shows the belief that the model or provider remembers on its own."
+    },
+    {
+      "id": "q2",
+      "answer": 6000,
+      "tolerance": 0,
+      "rationale": "The result is created after call 3, so it is part of the input to calls 4, 5, 6 and 7: 4 x 1,500 = 6,000 tokens. 7,500 (five calls) or 10,500 (all seven) counts calls that could not contain it."
+    },
+    {
+      "id": "q3",
+      "answer": "c",
+      "rationale": "Notes saved as the event happens survive a crash and are loaded by the next session. A larger window and compaction both live inside a session and are lost when it ends or is interrupted; retrieval finds manual content, not bookings."
+    },
+    {
+      "id": "q4",
+      "answer": "The chunk lost its context when it was split from its manual, so nothing says which machine it is about; prepend chunk-specific context (such as the machine and section) before embedding.",
+      "accepted": [
+        "chunk had no context about which machine; add the machine name or a short context note to each chunk",
+        "the chunks lost context so they look alike; prepend context to each chunk (contextual retrieval)",
+        "chunk does not say which machine it belongs to; add machine name to each chunk before embedding"
+      ],
+      "rationale": "Chunks cut out of a document can lose what they were about. The fix named in the lesson is to prepend short, chunk-specific context (for example the machine and section) before embedding and indexing. Metadata filtering by machine is a reasonable related answer if it fixes the same missing information."
+    },
+    {
+      "id": "q5",
+      "answer": "You pay for every token on every call, and a larger context can make the model's recall less accurate (context rot).",
+      "accepted": [
+        "it costs too much because all the tokens are sent on every call",
+        "more context means worse accuracy and recall (context rot)",
+        "the cost is repeated on every step of the loop",
+        "context rot: accuracy drops as the context grows",
+        "every call re-sends the manuals so cost multiplies"
+      ],
+      "rationale": "A window big enough to hold the manuals does not make sending them free: every token is paid for on every call, and accuracy and recall degrade as the context grows. Either reason is correct."
+    }
+  ]
+}

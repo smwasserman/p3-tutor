@@ -1,0 +1,56 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A student tells your makerspace assistant on Monday that she prefers booking afternoon slots. On Thursday she opens a new chat, and the assistant offers morning slots. The model has a 1-million-token window. What is the most likely cause?",
+      "options": [
+        {"id": "a", "text": "The window was too small to hold Monday's chat for three days"},
+        {"id": "b", "text": "Nothing saved her preference, and nothing loaded it into the new chat"},
+        {"id": "c", "text": "Context rot made the model forget her preference over time"},
+        {"id": "d", "text": "Retrieval searched the manuals instead of the booking calendar"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "objective": "O3",
+      "stem": "In one agent run, the fixed part of the input (system prompt, tool definitions and the question) is 1,000 tokens. Each step then adds 500 tokens (the model's tool request plus the tool's result), and the whole history is resent on every call. The run makes 5 model calls. Counting only input, how many tokens are sent across all 5 calls in total?",
+      "unit": "tokens"
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "objective": "O3",
+      "stem": "A student's booking is confirmed in the middle of a long chat, and the chat may later be compacted into a summary or reset by an error. Where should the program record the confirmed booking so it is not lost? Answer in a few words."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Instead of searching the manuals in advance, your assistant keeps a list of page ids in context and has a tool that opens a page when the model asks for it. Compared with a prepared search, what is the main cost of this just-in-time design?",
+      "options": [
+        {"id": "a", "text": "It loads every page, so the context fills with unneeded text"},
+        {"id": "b", "text": "It needs each page saved as a note for every student"},
+        {"id": "c", "text": "It is slower, because the model must explore at run time"},
+        {"id": "d", "text": "It cannot work once the manuals pass 500 pages in size"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "You must decide where two things live: a student's completed 3D printer training date, and the jam-clearing steps in a 200-page 3D printer manual. Which pairing fits best?",
+      "options": [
+        {"id": "a", "text": "Training date in notes; jam steps fetched by retrieval"},
+        {"id": "b", "text": "Training date by retrieval; jam steps kept in notes"},
+        {"id": "c", "text": "Both kept in notes and loaded for every student"},
+        {"id": "d", "text": "Both fetched by retrieval from the manual pages"}
+      ]
+    }
+  ]
+}

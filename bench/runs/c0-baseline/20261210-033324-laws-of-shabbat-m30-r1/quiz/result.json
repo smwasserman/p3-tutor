@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 40107,
+  "stop_reason": "end_turn",
+  "session_id": "d6ee279a-186b-4357-8f4c-ffb1912b7640",
+  "total_cost_usd": 0.18900109999999998,
+  "usage": {
+    "input_tokens": 8,
+    "cache_creation_input_tokens": 30800,
+    "cache_read_input_tokens": 106851,
+    "output_tokens": 5510,
+    "output_tokens_details": {
+      "thinking_tokens": 2125
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 30800,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 405,
+        "cache_read_input_tokens": 37324,
+        "cache_creation_input_tokens": 4523,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4523
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 8,
+      "outputTokens": 5510,
+      "cacheReadInputTokens": 106851,
+      "cacheCreationInputTokens": 30800,
+      "webSearchRequests": 0,
+      "costUSD": 0.18900109999999998,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2125,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 30800,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 11,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Quiz 0002 is ready: six questions on objective O3, covering muktzeh, carrying between domains (hotzaah) and the eruv. I wrote it to `quizzes/0002.json` and the key to `keys/0002.json`.\n\n- **Muktzeh:** Q1 asks for the definition and Q2 for a typical example.\n- **Hotzaah:** Q3 asks for the term, and Q4 applies it to carrying a key where there is no eruv.\n- **Eruv:** Q5 asks what an eruv does, and Q6 asks which activity stays prohibited inside one.\n\nFive of the questions are multiple choice and one is short answer. Each wrong option is built on a likely misconception.\n\nThis quiz is ahead of the lessons, because no lesson covers O3 yet. I wrote it from the basics of the objective, and I didn't search for a source to check it against. I also added misconception ids M3 to M6 in the key, for example \"muktzeh means forbidden food\" and \"an eruv allows all work\". `NOTES.md` doesn't list them yet.\n\nQuiz 0001 still has an ungraded submission (`s1`). Do you want me to grade it, or write a lesson on muktzeh and the eruv first?",
+  "ttft_ms": 1865,
+  "type": "result",
+  "duration_ms": 40385,
+  "uuid": "646b42dc-0e1b-4c59-ac51-e381824f5fe5",
+  "ttft_stream_ms": 1325,
+  "time_to_request_ms": 213,
+  "first_content_frame_ms": 1326,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 8,
+      "outputTokens": 5510,
+      "cacheReadInputTokens": 106851,
+      "cacheCreationInputTokens": 30800,
+      "webSearchRequests": 0,
+      "costUSD": 0.18900109999999998,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2125,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 30800,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-10T03:34:05.289Z"
+}

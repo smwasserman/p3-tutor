@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="p3-minutes" content="30">
+  <meta name="p3-objective" content="O2">
+  <title>Cooking and reheating food on Shabbat (bishul)</title>
+  <style>
+    :root {
+      --bg: #fffdf8;
+      --text: #1f1d1a;
+      --muted: #6b665e;
+      --rule: #e4dfd4;
+      --accent: #9a4517;
+      --accent-soft: #f7ede4;
+      --warn: #8c2f39;
+      --warn-soft: #f9eaec;
+      --ok: #2f6b3a;
+      --ok-soft: #e7f2e9;
+      --code-bg: #f3efe6;
+      --serif: Charter, "Bitstream Charter", "Iowan Old Style", "Sitka Text", Cambria, Georgia, serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --mono: ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171614;
+        --text: #e9e5dc;
+        --muted: #a49e93;
+        --rule: #36332e;
+        --accent: #eaa77a;
+        --accent-soft: #2c231d;
+        --warn: #f0a3ac;
+        --warn-soft: #2f1f22;
+        --ok: #9fd3a8;
+        --ok-soft: #1c2a1f;
+        --code-bg: #23211e;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { font-size: 19px; -webkit-text-size-adjust: 100%; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--serif); line-height: 1.6; }
+    main { max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+    p, li { hyphens: auto; }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+    h1, h2, h3 { line-height: 1.25; font-weight: 600; }
+    h1 { font-size: 2.1rem; margin: 0.25rem 0 1rem; }
+    h2 { font-size: 1.45rem; margin: 3rem 0 0.75rem; }
+    h3 { font-size: 1.1rem; margin: 2rem 0 0.5rem; }
+    .kicker, .label, .meta, .section-time, figcaption, summary, th, nav.toc, footer.closing {
+      font-family: var(--sans);
+    }
+    .kicker { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+    .lead { font-size: 1.15rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; font-size: 0.85rem; color: var(--muted);
+            border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 0.5rem 0; margin: 1.5rem 0; }
+    nav.toc { font-size: 0.9rem; margin: 1.5rem 0 2rem; }
+    nav.toc ol { padding-left: 1.2rem; margin: 0.4rem 0 0; }
+    .section-time { font-size: 0.8rem; font-weight: 400; color: var(--muted); margin-left: 0.4rem; white-space: nowrap; }
+    dfn { font-style: normal; font-weight: 600; color: var(--accent); }
+    aside.note { font-size: 0.9rem; color: var(--muted); border-left: 2px solid var(--rule); padding-left: 1rem; margin: 1.25rem 0; }
+    .box { border-radius: 6px; padding: 1rem 1.25rem; margin: 1.75rem 0; }
+    .box > :first-child { margin-top: 0; }
+    .box > :last-child { margin-bottom: 0; }
+    .label { display: block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.4rem; }
+    .mission { background: var(--accent-soft); }
+    .mission .label { color: var(--accent); }
+    .misconception { background: var(--warn-soft); border-left: 4px solid var(--warn); }
+    .misconception .label { color: var(--warn); }
+    .worked { border: 1px solid var(--rule); }
+    .worked ol { padding-left: 1.3rem; }
+    .summary { border: 1px solid var(--rule); }
+    figure { margin: 2rem 0; }
+    figure svg { display: block; width: 100%; height: auto; }
+    figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.5rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin: 1.5rem 0; }
+    th, td { text-align: left; vertical-align: top; padding: 0.45rem 0.6rem; border-bottom: 1px solid var(--rule); }
+    th { font-size: 0.78rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+    code, pre { font-family: var(--mono); font-size: 0.85em; background: var(--code-bg); border-radius: 4px; }
+    code { padding: 0.1em 0.3em; }
+    .check { border: 1px solid var(--rule); border-radius: 6px; padding: 1rem 1.25rem; margin: 1.75rem 0; }
+    .check .label { color: var(--accent); }
+    .check p { margin: 0.25rem 0; }
+    .choices { list-style: none; padding: 0; margin: 0.75rem 0 0; display: grid; gap: 0.5rem; }
+    .choices button { width: 100%; text-align: left; font: inherit; font-size: 0.95rem; color: inherit; background: transparent;
+                      border: 1px solid var(--rule); border-radius: 6px; padding: 0.55rem 0.8rem; cursor: pointer; }
+    .choices button:hover { border-color: var(--accent); }
+    .choices button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .choices button.right { border-color: var(--ok); background: var(--ok-soft); }
+    .choices button.wrong { border-color: var(--warn); background: var(--warn-soft); }
+    .feedback { font-size: 0.95rem; margin: 0.6rem 0 0; }
+    .feedback:empty { margin: 0; }
+    details { margin-top: 0.75rem; }
+    summary { font-size: 0.85rem; color: var(--accent); cursor: pointer; }
+    details > :not(summary) { margin: 0.5rem 0 0; }
+    .go-further li { margin-bottom: 0.6rem; }
+    footer.closing { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: 0.9rem; color: var(--muted); }
+    @media (max-width: 32rem) {
+      html { font-size: 17px; }
+      h1 { font-size: 1.75rem; }
+      main { padding-top: 2rem; }
+    }
+    @media print {
+      :root { --bg: #fff; --text: #000; --muted: #444; --rule: #ccc; --accent: #000; --accent-soft: #f2f2f2;
+              --warn: #000; --warn-soft: #f2f2f2; --ok: #000; --ok-soft: #fff; --code-bg: #f2f2f2; }
+      html { font-size: 11.5pt; }
+      main { max-width: none; padding: 0; }
+      nav.toc { display: none; }
+      a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.8em; word-break: break-all; }
+      .box, .check, figure, table, pre { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+<main>
+
+  <header>
+    <div class="kicker">Lesson 2 &middot; 30 minutes</div>
+    <h1>Cooking and reheating food on Shabbat (bishul)</h1>
+    <p class="lead">By the end of this lesson you can look at a Friday-night kitchen (pot, plate, liquid or solid, blech or warming tray; a blech is a metal sheet over the flame) and say what may be cooked, warmed or served on Shabbat and why.</p>
+    <div class="meta">
+      <span>Topic: cooking and reheating food</span>
+      <span>About 30 minutes</span>
+    </div>
+    <div class="box mission">
+      <span class="label">Why this matters for you</span>
+      <p>You want to prepare meals before Friday evening and handle your own kitchen on Shabbat. Hot food is the part of Shabbat most likely to go wrong in a new apartment, because the rules depend on small details of how the food, the pot and the heat are arranged.</p>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="In this lesson">
+    <strong>In this lesson</strong>
+    <ol>
+      <li><a href="#s1">The big picture and a warm-up</a></li>
+      <li><a href="#s2">What cooking is, and "too hot to touch"</a></li>
+      <li><a href="#s3">The three kinds of vessel</a></li>
+      <li><a href="#s4">Exceptions: easily cooked foods and pouring</a></li>
+      <li><a href="#s5">Dry versus liquid, and returning food</a></li>
+      <li><a href="#s6">The blech and warming trays</a></li>
+      <li><a href="#s7">A Friday-night plan</a></li>
+      <li><a href="#summary">Summary</a></li>
+      <li><a href="#further">Go further</a></li>
+    </ol>
+  </nav>
+
+  <!-- S1 -->
+  <section id="s1">
+    <h2>The big picture and a warm-up <span class="section-time">2 min</span></h2>
+
+    <div class="box summary">
+      <span class="label">TL;DR</span>
+      <p>You want hot food on Shabbat without cooking. <dfn>Bishul</dfn> (cooking) means using heat to change the physical structure of food, and it is one of the prohibited categories of melacha, the creative work you met earlier (<a href="https://aish.com/19-bishul-part-1-the-heat-is-on/">Aish.com</a>). You get hot food safely by checking three things in order: the <strong>heat source</strong>, the <strong>vessel</strong> the food is in, and the <strong>food itself</strong> (is it fully cooked, and is it dry or liquid?).</p>
+    </div>
+
+    <p>Here is an everyday comparison from home cooking. A hot pan taken off the burner keeps cooking whatever is in it, because the metal itself is hot. Ladle that food into a cool bowl and it stops cooking much sooner, because the bowl never sat on the burner. The rules below follow a similar instinct: what matters is where the heat came from and what it is sitting in. The comparison breaks down at one point. The halachic categories (halacha is Jewish law) are definitions that rabbis worked out, not temperature physics, so you learn the categories rather than predicting results from how hot something feels.</p>
+
+    <div class="check">
+      <span class="label">Warm-up recall</span>
+      <p>In your first session you explained why lighting a small match is prohibited on Shabbat while lifting a heavy chair inside the house can be permitted. What is the principle behind that, and why does it matter for cooking?</p>
+      <details>
+        <summary>Check your answer</summary>
+        <p>Melacha is constructive, creative work of the kind used to build the Mishkan (the portable sanctuary), not physical effort. Lighting a flame is on that list; carrying a heavy chair indoors is not. Cooking is also on the list, so today is about when heat counts as cooking, not about how much work the kitchen takes.</p>
+      </details>
+    </div>
+
+    <div class="box misconception">
+      <span class="label">A common mix-up</span>
+      <p>"Shabbat law is about effort, so a gentle reheating must be fine." It is tempting because Shabbat feels like a day of rest. But reheating a cooked meal takes almost no effort and can still be cooking, while a lot of effort that creates nothing in the Torah's sense is not melacha. The test is what the heat does to the food, not how hard you work.</p>
+    </div>
+  </section>
+
+  <!-- S2 -->
+  <section id="s2">
+    <h2>What cooking is, and "too hot to touch" <span class="section-time">4 min</span></h2>
+
+    <p>The goal is to know when heat counts as cooking. Bishul is "using heat to affect a positive change in the physical structure of an object" (<a href="https://aish.com/19-bishul-part-1-the-heat-is-on/">Aish.com</a>). In kitchen terms, think of what happens when an egg sets or a raw potato softens: the food has really changed, and it is not just warmer.</p>
+
+    <p>Heat alone is not enough, though. A glass of lukewarm tap water does nothing to an egg, and the law reflects that with a threshold called <dfn>yad soledet bo</dfn>, literally "a hand recoils from it". It is the heat at which a hand instinctively pulls back. The most commonly accepted figure is 113&deg;F (45&deg;C) (<a href="https://aish.com/19-bishul-part-1-the-heat-is-on/">Aish.com</a>). Below that, heating is not cooking. At or above it, you must look at the other two checks, the vessel and the food.</p>
+
+    <p>Why does the number vary? The ruling comes from the <dfn>poskim</dfn>, the rabbinic authorities who decide practical halacha, and they do not all convert "a hand recoils" into the same temperature. Other opinions range from 104 to 120&deg;F (<a href="https://aish.com/19-bishul-part-1-the-heat-is-on/">Aish.com</a>), and the Orthodox Union (OU), a large kosher-certification and halacha organization, uses 120&deg;F when discussing reheating a cold liquid (<a href="https://oukosher.org/blog/consumer-kosher/warming-food-on-shabbos/">OU Kosher Staff</a>). For your own kitchen, treat 113&deg;F as the usual figure and remember that it is a point on a range, which is one more reason to ask a rabbi about borderline cases.</p>
+
+    <figure>
+      <svg viewBox="0 0 640 150" role="img" aria-labelledby="fig1-title">
+        <title id="fig1-title">A temperature scale from 104 to 120 degrees Fahrenheit, with 113 marked as the commonly accepted threshold</title>
+        <g stroke="currentColor" stroke-width="2" fill="none">
+          <line x1="40" y1="70" x2="600" y2="70"/>
+          <line x1="40" y1="60" x2="40" y2="80"/>
+          <line x1="355" y1="55" x2="355" y2="85" style="stroke: var(--accent)"/>
+          <line x1="600" y1="60" x2="600" y2="80"/>
+        </g>
+        <g fill="currentColor" font-family="system-ui, sans-serif" font-size="18" text-anchor="middle">
+          <text x="40" y="108">104&deg;F</text>
+          <text x="355" y="108" style="fill: var(--accent)">113&deg;F (45&deg;C)</text>
+          <text x="600" y="108">120&deg;F</text>
+          <text x="355" y="38" style="fill: var(--accent)">most commonly accepted</text>
+          <text x="320" y="138">range across opinions: 104 to 120&deg;F</text>
+        </g>
+      </svg>
+      <figcaption>Figure 1. The heat threshold for cooking is a range across opinions, with 113&deg;F the figure most often used.</figcaption>
+    </figure>
+
+    <div class="check">
+      <span class="label">Check yourself</span>
+      <p>Answer each in a sentence, then reveal.</p>
+      <ol>
+        <li>Is 100&deg;F water cooking an egg?</li>
+        <li>A pot of raw carrots sits in 140&deg;F water on the fire. Is the heat past the threshold?</li>
+      </ol>
+      <details>
+        <summary>Show the answers</summary>
+        <p>1. No. 100&deg;F is below even the lowest figure in the range (104&deg;F), so heating at that level is not cooking. 2. Yes. 140&deg;F is above every figure in the range, so the heat check is passed, and the vessel and food now decide the outcome. Passing the heat threshold does not by itself say whether something is forbidden, but it means you must look at the next checks. If the number were 110&deg;F, the question would turn on which authority you follow, which is the range at work.</p>
+      </details>
+    </div>
+
+    <div class="box misconception">
+      <span class="label">A common mix-up</span>
+      <p>Two things sound plausible and are wrong. First, "only a flame cooks": the law is about the heat the food reaches and its effect, so a pot just off the fire matters too. Second, "113&deg;F is the rule everyone agrees on": it is the most common figure, inside a range of opinions.</p>
+    </div>
+  </section>
+
+  <!-- S3 -->
+  <section id="s3">
+    <h2>The three kinds of vessel <span class="section-time">5 min</span></h2>
+
+    <p>Even above the threshold, the vessel changes the answer. The goal is to pour hot food into a serving dish without cooking it, and the way to see whether you can is to ask where the vessel got its heat. Hebrew calls a vessel a <dfn>kli</dfn>, and there are three kinds. These are Talmudic categories that modern works explain, and the definitions here come from Rav Eliezer Melamed's <em>Peninei Halakha</em>.</p>
+
+    <ul>
+      <li><dfn>Kli rishon</dfn> (first vessel): "a pot or pan that has been heated on the fire" (<a href="https://ph.yhb.org.il/en/01-10-07/">Melamed</a>). It can cook raw food. Rabbi Nissan Dovid Dubov explains that a pot taken off the fire "still has the power of a Keli Rishon and has the ability to cook" (<a href="https://www.chabad.org/library/article_cdo/aid/163324/jewish/Keli-Rishon-Sheini-and-Shlishi.htm">Dubov, Chabad.org</a>).</li>
+      <li><dfn>Kli sheni</dfn> (second vessel): "a pot or pan into which water or food from a kli rishon has been poured" (<a href="https://ph.yhb.org.il/en/01-10-07/">Melamed</a>). Its walls were never heated directly on the fire, so it generally cannot cook raw food.</li>
+      <li><dfn>Kli shlishi</dfn> (third vessel): a vessel that received from a kli sheni. "The poskim agree that a kli shlishi is unable to cook anything" (<a href="https://ph.yhb.org.il/en/01-10-07/">Melamed</a>).</li>
+    </ul>
+
+    <figure>
+      <svg viewBox="0 0 640 230" role="img" aria-labelledby="fig2-title">
+        <title id="fig2-title">Three vessels in a row: a pot on a fire (kli rishon), a bowl poured into from it (kli sheni), and a cup poured into from the bowl (kli shlishi)</title>
+        <defs>
+          <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+          </marker>
+        </defs>
+        <g fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="20" y="60" width="150" height="70" rx="8" style="stroke: var(--accent)"/>
+          <path d="M70,150 q10,-20 20,0 q10,-20 20,0" style="stroke: var(--warn)"/>
+          <rect x="245" y="60" width="150" height="70" rx="8"/>
+          <rect x="470" y="60" width="150" height="70" rx="8"/>
+          <line x1="170" y1="95" x2="241" y2="95" marker-end="url(#arrow2)"/>
+          <line x1="395" y1="95" x2="466" y2="95" marker-end="url(#arrow2)"/>
+        </g>
+        <g fill="currentColor" font-family="system-ui, sans-serif" font-size="18" text-anchor="middle">
+          <text x="95" y="90" style="fill: var(--accent)">Kli rishon</text>
+          <text x="95" y="115">heated on the fire</text>
+          <text x="95" y="180">fire underneath</text>
+          <text x="320" y="90">Kli sheni</text>
+          <text x="320" y="115">received from rishon</text>
+          <text x="545" y="90">Kli shlishi</text>
+          <text x="545" y="115">received from sheni</text>
+          <text x="95" y="215" style="fill: var(--accent)">can cook</text>
+          <text x="320" y="215">generally cannot cook raw food</text>
+          <text x="545" y="215">cannot cook</text>
+        </g>
+      </svg>
+      <figcaption>Figure 2. The label depends on where the vessel got its contents, and the first vessel is the only one that was itself heated on the fire. Arrows show pouring.</figcaption>
+    </figure>
+
+    <p>A cup of tea shows all three. Boil water in a pot on the stove: the pot is a kli rishon. Pour it into a mug, which is now a kli sheni. Pour from the mug into a second cup, which is a kli shlishi. This example is illustrative, not from a source, and it is only for fixing the vessel names: whether a tea bag may go into the mug is a separate question this lesson does not settle.</p>
+
+    <p>Why does the order matter? The walls of the kli sheni were never on the fire, so they lose heat quickly, and the same goes further down the line. That is the "why" behind the rule. A practical caution from the same source: be stringent with a kli sheni, meaning put no raw food in it, and lenient with a kli shlishi (<a href="https://ph.yhb.org.il/en/01-10-07/">Melamed</a>). Even the shlishi is not absolute everywhere: Dubov writes that "most foods may be placed into a Keli Shlishi", with exceptions such as raw eggs and instant oats (<a href="https://www.chabad.org/library/article_cdo/aid/163324/jewish/Keli-Rishon-Sheini-and-Shlishi.htm">Dubov, Chabad.org</a>).</p>
+
+    <div class="check" data-check>
+      <span class="label">Check yourself</span>
+      <p>You lift a pot of bubbling soup off the burner and set it on a trivet (a stand for hot pots). What is it now?</p>
+      <ul class="choices">
+        <li><button type="button" data-correct="false" data-why="It left the fire, but leaving does not change the label. The label is about where the pot was heated.">Kli sheni, because it left the heat</button></li>
+        <li><button type="button" data-correct="true" data-why="It was heated on the fire and keeps that status off the fire, so it can still cook.">Kli rishon, because it was heated there</button></li>
+        <li><button type="button" data-correct="false" data-why="A kli shlishi receives from a kli sheni. This pot was heated on the fire, not poured into.">Kli shlishi, because it is cooling down</button></li>
+      </ul>
+      <p class="feedback" aria-live="polite"></p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>Kli rishon. Dubov says a pot removed from the fire still has the power of a kli rishon and can cook.</p>
+      </details>
+    </div>
+
+    <div class="check">
+      <span class="label">Sort these</span>
+      <p>Call each one rishon, sheni or shlishi: (a) a frying pan just taken off the burner with food in it; (b) a soup bowl filled by ladle from a pot on the fire; (c) a cup filled from that soup bowl; (d) the original soup pot, after it has been off the fire for ten minutes.</p>
+      <details>
+        <summary>Show the answers</summary>
+        <p>(a) Kli rishon: it was heated on the fire, and taking it off does not change that. (b) Kli sheni: it received from a kli rishon. (c) Kli shlishi: it received from a kli sheni. (d) Still a kli rishon, by the Dubov line above: a pot off the fire keeps the power of a kli rishon. How long that lasts as it cools is a detailed question this lesson does not settle, so ask a rabbi rather than guess.</p>
+      </details>
+    </div>
+
+    <div class="box misconception">
+      <span class="label">A common mix-up</span>
+      <p>"Taking the pot off the fire makes it a kli sheni." It is tempting because the pot is no longer on the heat. But the label comes from how the vessel was heated, so it stays a kli rishon. The reverse mistake is "a kli sheni is always safe". The next section shows why it is not.</p>
+    </div>
+  </section>
+
+  <!-- S4 -->
+  <section id="s4">
+    <h2>The exceptions: easily cooked foods and pouring <span class="section-time">4 min</span></h2>
+
+    <p>The vessel rule has two famous exceptions, and they explain why "kli sheni is fine" is not a flat rule. These categories also come from the Talmud, and the modern works explain them.</p>
+
+    <p>First, <dfn>kalei ha-bishul</dfn> are foods that cook very easily. They "can become cooked even in a kli sheni" (<a href="https://ph.yhb.org.il/en/01-10-07/">Melamed</a>). Most foods are not in this group, and some poskim are stringent about it, which is the reason for the advice to keep raw food out of a kli sheni. According to Dubov, baked foods are treated as kalei ha-bishul (<a href="https://www.chabad.org/library/article_cdo/aid/163324/jewish/Keli-Rishon-Sheini-and-Shlishi.htm">Dubov, Chabad.org</a>). The lists of which foods count are detailed, so this lesson does not try to give them.</p>
+
+    <p>Second, <dfn>irui</dfn> means pouring from a kli rishon. A stream of hot liquid straight from a kli rishon can cook the surface of what it lands on, even though the receiving dish is not a kli rishon. Dubov's rule: irui is prohibited onto uncooked solids and cold, pre-cooked soluble solids (solids that dissolve in liquid), and permitted onto cold pre-cooked solids and warm pre-cooked liquids (<a href="https://www.chabad.org/library/article_cdo/aid/163324/jewish/Keli-Rishon-Sheini-and-Shlishi.htm">Dubov, Chabad.org</a>). For the easily cooked foods, Melamed says that "even irui ... from a kli sheni is forbidden" (<a href="https://ph.yhb.org.il/en/01-10-07/">Melamed</a>).</p>
+
+    <p>Here is the idea in your own kitchen. Suppose a pot of hot water is a kli rishon and you pour from it onto a bowl of cold, already-cooked rice, then onto a bowl of raw rice. By Dubov's rule, the first is permitted (a cold, pre-cooked solid) and the second is prohibited (an uncooked solid). This is illustrative, not from a source. It shows why the same pouring can be allowed or forbidden depending only on the food it lands on. These are caveats, not absolutes: some poskim are stricter than the rules as stated here.</p>
+
+    <figure>
+      <svg viewBox="0 0 640 170" role="img" aria-labelledby="fig3-title">
+        <title id="fig3-title">Pouring from a kli rishon: prohibited onto uncooked solids and cold soluble solids, permitted onto cold pre-cooked solids and warm pre-cooked liquids</title>
+        <g fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="20" y="20" width="270" height="110" rx="8" style="stroke: var(--warn)"/>
+          <rect x="350" y="20" width="270" height="110" rx="8" style="stroke: var(--ok)"/>
+        </g>
+        <g fill="currentColor" font-family="system-ui, sans-serif" font-size="18" text-anchor="middle">
+          <text x="155" y="50" style="fill: var(--warn)">Prohibited (irui onto)</text>
+          <text x="155" y="85">uncooked solids</text>
+          <text x="155" y="112">cold pre-cooked soluble solids</text>
+          <text x="485" y="50" style="fill: var(--ok)">Permitted (irui onto)</text>
+          <text x="485" y="85">cold pre-cooked solids</text>
+          <text x="485" y="112">warm pre-cooked liquids</text>
+          <text x="320" y="158">as stated by Dubov; some poskim are stricter</text>
+        </g>
+      </svg>
+      <figcaption>Figure 3. What matters for pouring is the food that receives the stream.</figcaption>
+    </figure>
+
+    <div class="check">
+      <span class="label">Check yourself</span>
+      <p>Using only Dubov's rule: may you pour from a kli rishon onto (a) a raw egg yolk, or (b) a slice of cold, cooked chicken?</p>
+      <details>
+        <summary>Show the answers</summary>
+        <p>(a) No. A raw yolk is an uncooked food, and irui onto uncooked solids is prohibited. (b) Yes, by that rule: cold pre-cooked solids are on the permitted side. Both answers carry the caveat that some poskim are stricter, and a borderline case, such as a food you are not sure counts as cooked, is a question for a rabbi rather than a guess.</p>
+      </details>
+    </div>
+
+    <div class="box misconception">
+      <span class="label">A common mix-up</span>
+      <p>"The kli sheni rule is a flat rule for every food." It is tempting because the rule is simple and usually true. It is only the general rule: easily cooked foods are the exception, and pouring (irui) can cook a surface even though no pot is on a fire.</p>
+    </div>
+  </section>
+
+  <!-- S5 -->
+  <section id="s5">
+    <h2>Dry versus liquid, and returning food <span class="section-time">4 min</span></h2>
+
+    <p>Your Friday-night goal is to serve a meal that stays warm. The problem is that on Shabbat you take food off the heat to serve it, and then want to put it back. Putting it back is called <dfn>hachzara</dfn> (also spelled chazara): returning food to a covered fire (one whose flame and controls are shielded, as the blech section explains) or a <dfn>plata</dfn> (a covered, warming surface for food) after you took it off. Because it can look like cooking, and a person might be tempted to turn up the flame to hurry things, the rabbis restrict it (<a href="https://oukosher.org/blog/consumer-kosher/warming-food-on-shabbos/">OU Kosher Staff</a>). A covered fire removes that worry: "as long as the fire is covered, there is no concern that he will turn up the flame" (<a href="https://ph.yhb.org.il/en/01-10-19">Melamed</a>).</p>
+
+    <p>Melamed lists the conditions for returning a pot, which is the careful, ideal way to do it (<a href="https://ph.yhb.org.il/en/01-10-19">Melamed</a>):</p>
+    <ul>
+      <li>The food is fully cooked and the fire is covered. If the food is not fully cooked, "one violates the Torah prohibition of cooking", which is the serious, Torah-level kind.</li>
+      <li>You have in mind, when you take the pot, that you will return it, and you keep hold of it until you do.</li>
+      <li>You do not put the pot on the floor.</li>
+    </ul>
+
+    <p>Where the authorities differ, two groups matter. The <dfn>Shulchan Aruch</dfn> is the main code followed by <dfn>Sephardi</dfn> Jews (those from Spain, North Africa and the Middle East and their traditions), and the <dfn>Rema</dfn> adds the rulings followed by <dfn>Ashkenazi</dfn> Jews (those from Central and Eastern Europe and their traditions). Both are traditions of Jewish practice with some differences. The list above is the strict version. According to Halachipedia, a community-edited wiki whose lines are worth checking against their cited sources, the Shulchan Aruch requires only that the pot not be put on the ground, while the Rema requires that it be kept in hand; Sephardim hold that as long as the pot was not put on the ground, you may return it (<a href="https://halachipedia.com/index.php/Permissible_ways_to_heat_up_food_on_Shabbat">Halachipedia</a>). Until you know your family's custom, follow the strict list.</p>
+
+    <p>Now the difference between dry and liquid. The sources treat liquids as the stricter case. For liquids returned to a covered fire, Melamed reports that the Shulchan Aruch requires that they not have cooled below yad soledet bo, while the Rema requires only that they "retain some warmth" (<a href="https://ph.yhb.org.il/en/01-10-19">Melamed</a>). On an electric hot plate, Dubov says that if the food contains liquid, it is permitted only if it is still warm (<a href="https://www.chabad.org/library/article_cdo/aid/164519/jewish/The-Blech.htm">Dubov, Chabad.org</a>). Halachipedia reports that for dry, fully cooked food on a hotplate, one opinion holds that "no conditions of hachzara are necessary", while cooked liquids are stricter (<a href="https://halachipedia.com/index.php/Permissible_ways_to_heat_up_food_on_Shabbat">Halachipedia</a>). Some summaries are blunter: Richard Aiken writes "You may not heat liquids by any method on Shabbat" (<a href="https://outorah.org/p/41419">Aiken, OUTorah</a>). The sources differ in how absolute they are, so do not treat the blunt version as the whole picture, and ask which custom your family follows.</p>
+
+    <table>
+      <thead><tr><th>Food</th><th>What the sources say</th></tr></thead>
+      <tbody>
+        <tr><td>Dry, fully cooked (a solid, such as roast chicken)</td><td>Conditions above for returning to a covered fire. One opinion (reported by Halachipedia) drops the conditions on a hotplate, but Ashkenazi practice is stricter, as the next section shows.</td></tr>
+        <tr><td>Liquid (soup)</td><td>Stricter. Shulchan Aruch: not cooled below yad soledet bo. Rema: retains some warmth. Some summaries are blunter still.</td></tr>
+      </tbody>
+    </table>
+
+    <p>Example: a pot of cooked chicken and a pot of soup are both served at the table and carried back to the covered fire. For the chicken (a fully cooked solid), you follow the conditions above. For the soup, the same conditions apply and so does the extra liquid question: has it cooled too far? The soup is the harder case.</p>
+
+    <div class="check">
+      <span class="label">Check yourself</span>
+      <p>You took a pot of soup and a pot of cooked kugel (a baked casserole, here a noodle or potato one) off the covered fire at the start of the meal. The soup has since gone cold on the table and the kugel is at room temperature. Which is easier to return to the covered fire, and what would you have to find out?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>The kugel is the easier one: it is a fully cooked solid, so the conditions above (covered fire, intent to return, hold the pot, not on the floor) are the ones that apply. The cold soup is the hard case, because for liquids the Shulchan Aruch requires that it has not cooled below yad soledet bo, while the Rema is satisfied with some warmth, and some summaries forbid heating liquids altogether. Ask a rabbi which custom your family follows before returning it.</p>
+      </details>
+    </div>
+
+    <div class="box misconception">
+      <span class="label">A common mix-up</span>
+      <p>"All fully cooked food is treated the same", and "there is one agreed answer for liquids". Neither is right. Dry food and liquid get different treatment, and for liquids the authorities named above differ.</p>
+    </div>
+  </section>
+
+  <!-- S6 -->
+  <section id="s6">
+    <h2>The blech and warming trays set before Shabbat <span class="section-time">5 min</span></h2>
+
+    <p>The problem: you want food warm all of Friday night and Saturday, but the rabbis worry that you will nudge the flame up to hurry it. The solution is a <dfn>blech</dfn>, a sheet of metal that covers a fire source and its controls (<a href="https://outorah.org/p/41419">Aiken, OUTorah</a>). It removes the temptation to adjust the flame and lets the food count as sitting on a covered fire (<a href="https://ph.yhb.org.il/en/01-10-19">Melamed</a>). Food is customarily fully cooked before Shabbat when a blech is used (<a href="https://outorah.org/p/41419">Aiken, OUTorah</a>).</p>
+
+    <figure>
+      <svg viewBox="0 0 640 210" role="img" aria-labelledby="fig4-title">
+        <title id="fig4-title">Two phases: before Shabbat, cook fully, cover the fire, set up; during Shabbat, take food, serve, and return it only under the conditions</title>
+        <defs>
+          <marker id="arrow4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+          </marker>
+        </defs>
+        <g fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="20" y="30" width="270" height="140" rx="8" style="stroke: var(--accent)"/>
+          <rect x="350" y="30" width="270" height="140" rx="8"/>
+          <line x1="290" y1="100" x2="346" y2="100" marker-end="url(#arrow4)"/>
+        </g>
+        <g fill="currentColor" font-family="system-ui, sans-serif" font-size="18" text-anchor="middle">
+          <text x="155" y="22" style="fill: var(--accent)">Before Shabbat</text>
+          <text x="155" y="75">cook the food fully</text>
+          <text x="155" y="105">cover the fire (blech)</text>
+          <text x="155" y="135">set the food up</text>
+          <text x="485" y="22">During Shabbat</text>
+          <text x="485" y="75">take food and serve</text>
+          <text x="485" y="105">return it only under</text>
+          <text x="485" y="135">the conditions</text>
+        </g>
+      </svg>
+      <figcaption>Figure 4. Most of the work happens before Shabbat starts.</figcaption>
+    </figure>
+
+    <p>What about putting something new on the blech once Shabbat has begun? Dubov: "No food, even if fully cooked, may be placed in the first instance on the blech on Shabbos" (<a href="https://www.chabad.org/library/article_cdo/aid/164519/jewish/The-Blech.htm">Dubov, Chabad.org</a>). "In the first instance" means ideally, as the starting plan rather than after a mistake. Dubov's article on Chabad.org follows Chabad practice (Chabad is a Hasidic movement), which is stricter in places. Halachipedia reports the same for Ashkenazim, while Sephardim allow solid, completely cooked food on a blech or hotplate (<a href="https://halachipedia.com/index.php/Permissible_ways_to_heat_up_food_on_Shabbat">Halachipedia</a>). Practice differs between communities.</p>
+
+    <p>Electric hotplates and warming trays that were already on before Shabbat follow a related logic. Many authorities permit food on a hotplate with no adjustable setting, but if there is a knob, placing food from the refrigerator is problematic (<a href="https://halachipedia.com/index.php/Permissible_ways_to_heat_up_food_on_Shabbat">Halachipedia</a>). Opinions differ here, and liquids on a blech or hotplate are beyond what the sources settle: sources differ, so ask a rabbi.</p>
+
+    <p>Two warnings. <dfn>Hatmana</dfn> means insulating hot food, and wrapping it on all sides is forbidden, even if it only keeps the food warm (<a href="https://oukosher.org/blog/consumer-kosher/warming-food-on-shabbos/">OU Kosher Staff</a>). So do not wrap a hot pot in towels to hold its heat. And an oven is stricter: placing food from the refrigerator into an oven on Shabbat is forbidden according to all opinions (<a href="https://halachipedia.com/index.php/Permissible_ways_to_heat_up_food_on_Shabbat">Halachipedia</a>).</p>
+
+    <p>Example, illustrative and not from a source: on Friday afternoon, before candle lighting, you finish a roast chicken and a pot of cholent (a slow-cooked stew traditionally eaten on Shabbat) and set both on a covered burner. Both are fully cooked and the fire is covered, which is exactly the setup the sources describe. Everything difficult has been done before Shabbat begins.</p>
+
+    <div class="check">
+      <span class="label">Check yourself</span>
+      <p>Saturday afternoon, you take a cold roast from the fridge and want to put it on the blech. May you?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>It depends on custom. The stricter Ashkenazi first-instance rule (Dubov) is that no food may be placed on the blech on Shabbat, even fully cooked. Sephardim allow solid, fully cooked food on a blech or hotplate (Halachipedia). The oven is no way out, because refrigerator food in an oven is forbidden by all opinions. Ask a rabbi which custom applies to your family.</p>
+      </details>
+    </div>
+
+    <div class="box misconception">
+      <span class="label">A common mix-up</span>
+      <p>"A blech makes any food permitted at any time", or "a warming tray makes all food fine". It is tempting because a covered fire answers the worry about the flame. But it answers only that worry. Whether food is fully cooked, whether it is a liquid, whether it is cold from the fridge and your tradition's view all still matter.</p>
+    </div>
+  </section>
+
+  <!-- S7 -->
+  <section id="s7">
+    <h2>A Friday-night plan <span class="section-time">4 min</span></h2>
+
+    <p>Now apply the checks in order: heat source, vessel, food state (fully cooked? dry or liquid?), and covered fire or tray. The menu below is illustrative, not from a source.</p>
+
+    <div class="box worked">
+      <span class="label">Worked example</span>
+      <p>Friday afternoon you prepare soup, rice and roast chicken, and you want them warm for the meal.</p>
+      <ol>
+        <li><strong>Food state first.</strong> Cook all three fully before Shabbat. Food that is not fully cooked risks the Torah-level prohibition of cooking, and a blech setup is customarily with fully cooked food.</li>
+        <li><strong>Heat source.</strong> Put the pots on a burner covered by a blech, so nobody can adjust the flame. This is the point of the covered fire. If you were using a hotplate with a knob instead, you would take care before relying on it, because the hotplate rules are stricter.</li>
+        <li><strong>Vessel.</strong> The soup pot sat on the fire, so it is a kli rishon and stays one when lifted off. When you ladle soup into a bowl, the bowl is a kli sheni, and since the soup is already cooked, nothing raw is in it.</li>
+        <li><strong>Dry or liquid when you return a pot.</strong> The rice and chicken are fully cooked solids. To return them, follow the conditions: fire covered, intent to return, hold the pot, not on the floor. The soup is a liquid, so the extra question applies: has it cooled below yad soledet bo, or only to some warmth? That is where family custom enters, so ask which custom to follow.</li>
+        <li><strong>Placing anything new.</strong> Adding a pot to the blech once Shabbat has begun is the Ashkenazi first-instance problem from the last section. Better to have everything on before Shabbat.</li>
+      </ol>
+    </div>
+
+    <div class="check">
+      <span class="label">Your turn</span>
+      <p>Saturday lunch has three items: a raw salad, a cold, already-cooked noodle dish, and a pot of tea. The first check is given: the tea water was heated before Shabbat and kept hot on the covered fire. Work out the rest. What do you do with each item, and which answers depend on family custom?</p>
+      <details>
+        <summary>Show a solution</summary>
+        <p><strong>Salad.</strong> Serve it cold. There is no heating to ask about, and do not pour hot liquid from a kli rishon onto it, since irui onto uncooked solids is prohibited. <strong>Cold cooked dish.</strong> Serving it cold is simplest. If you want it warm, placing it on the blech on Shabbat is the stricter Ashkenazi first-instance problem, while Sephardim allow solid, fully cooked food on a blech or hotplate, so this depends on custom. <strong>Tea.</strong> The water was heated before Shabbat, and the pot is a kli rishon. If you take it off to pour, returning it once it has cooled is the liquid question from the section on returning food. Pouring onto tea leaves or a tea bag raises the pouring and kli sheni questions for raw food, and the sources here do not settle it for you, so take it to a rabbi. <strong>What depends on custom:</strong> the cold dish on the blech, a cooled liquid returned to the fire, and the tea question.</p>
+      </details>
+    </div>
+
+    <div class="box mission">
+      <span class="label">A safe default while you learn</span>
+      <p>Cook everything fully before Shabbat, keep it on a covered fire or a hotplate switched on before Shabbat, and do not add cold food or reheat a cooled liquid on Shabbat until you have asked a rabbi about your family's custom. This default is a cautious summary of the sources above, not a ruling. (Note that "Keli" in the Chabad.org quotes is the same word as "kli".)</p>
+    </div>
+
+    <div class="box misconception">
+      <span class="label">A common mix-up</span>
+      <p>"This is a rulebook to apply mechanically." The checks help you organize a kitchen, but the sources disagree in several places, and a gray case is one for a rabbi.</p>
+    </div>
+  </section>
+
+  <section id="summary">
+    <h2>Summary <span class="section-time">2 min</span></h2>
+    <div class="box summary">
+      <ul>
+        <li>Bishul is using heat to change food; the threshold is yad soledet bo, commonly 113&deg;F (45&deg;C), within a range of 104 to 120&deg;F.</li>
+        <li>A kli rishon (heated on the fire, even after removal) can cook; a kli sheni generally cannot cook raw food (but keep raw food out of it to be safe); a kli shlishi cannot. Easily cooked foods and pouring (irui) are the exceptions.</li>
+        <li>Returning food (hachzara) needs fully cooked food and a covered fire; liquids are stricter than dry food, and the Shulchan Aruch and Rema differ on them.</li>
+        <li>A blech covers the flame and controls, but cold food placed on it on Shabbat, and liquids, depend on custom. Set everything up fully cooked before Shabbat.</li>
+      </ul>
+      <p><strong>Say it in your own words:</strong> explain, without looking, why a pot taken off the fire can still cook but a bowl it was poured into generally cannot, and why a blech does not make everything permitted.</p>
+    </div>
+  </section>
+
+  <section id="further" class="go-further">
+    <h2>Go further</h2>
+    <p><strong>Read next:</strong> <a href="https://ph.yhb.org.il/en/01-10-07/">Peninei Halakha, Shabbat ch. 10 sec. 7, Kli Rishon, Kli Sheni, Kli Shlishi</a> by Rav Eliezer Melamed, a systematic practical work that gives the reasoning and cites the poskim.</p>
+    <ul>
+      <li><a href="https://ph.yhb.org.il/en/01-10-19">Peninei Halakha, Hachzara</a>: returning food, with the Shulchan Aruch and Rema.</li>
+      <li><a href="https://www.chabad.org/library/article_cdo/aid/163324/jewish/Keli-Rishon-Sheini-and-Shlishi.htm">Dubov, Keli Rishon, Sheini and Shlishi</a> and <a href="https://www.chabad.org/library/article_cdo/aid/164519/jewish/The-Blech.htm">The Blech</a>: Chabad practice, often stricter.</li>
+      <li><a href="https://oukosher.org/blog/consumer-kosher/warming-food-on-shabbos/">OU, Warming Food On Shabbos</a> and <a href="https://outorah.org/p/41419">Aiken, Food Preparation</a>: why returning and wrapping are restricted, and a practical summary.</li>
+      <li><a href="https://halachipedia.com/index.php/Permissible_ways_to_heat_up_food_on_Shabbat">Halachipedia</a>: the Ashkenazi and Sephardi differences, with citations to check.</li>
+    </ul>
+    <p><strong>Test it with others:</strong> No online community was verified for this topic. The best place to bring a real kitchen question is a local Orthodox rabbi or Orthodox community, who can tell you which custom your family follows.</p>
+  </section>
+
+  <footer class="closing">
+    <p><strong>How to reach your tutor:</strong> this page is a lesson, not the chat. Your tutor runs in Claude Code: open a terminal in the workspace folder (the folder that holds <code>lessons/</code>), type <code>claude</code>, and ask there.</p>
+    <p>Anything unclear? Ask in that chat, for example <em>"Explain the second section another way"</em>; I can explain any part again, another way, or go deeper.</p>
+    <p>A short quiz on this lesson is ready (quiz 0002). To take it, type <em>"Quiz me on quiz 0002"</em> in that chat; I will ask the questions there and grade your answers.</p>
+  </footer>
+
+</main>
+<script>
+  document.querySelectorAll("[data-check]").forEach(function (box) {
+    var buttons = box.querySelectorAll("button[data-correct]");
+    var out = box.querySelector(".feedback");
+    buttons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        buttons.forEach(function (b) { b.classList.remove("right", "wrong"); });
+        var right = button.getAttribute("data-correct") === "true";
+        button.classList.add(right ? "right" : "wrong");
+        if (out) { out.textContent = (right ? "Yes. " : "Not quite. ") + (button.getAttribute("data-why") || ""); }
+      });
+    });
+  });
+</script>
+</body>
+</html>

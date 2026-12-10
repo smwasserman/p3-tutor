@@ -1,0 +1,55 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your assistant answered a student's first question, then the student asks a follow-up in the same conversation. The model must know what was said and done so far. How does that happen?",
+      "options": [
+        {"id": "a", "text": "The model keeps the earlier steps in its own internal state between calls"},
+        {"id": "b", "text": "The program sends the earlier messages and tool results again with the follow-up"},
+        {"id": "c", "text": "The model looks the earlier steps up in the data it learned in training"},
+        {"id": "d", "text": "The tool provider stores the steps and gives them back to the model later"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A teammate proposes pasting all 300 pages of the manuals into the system prompt, because the model's window is big enough to hold them. Which is the strongest objection to this design?",
+      "options": [
+        {"id": "a", "text": "The model cannot read text that appears inside a system prompt at all"},
+        {"id": "b", "text": "Text that fits in the window is always ignored by the model entirely"},
+        {"id": "c", "text": "The manuals are resent on every call, adding cost and possibly lowering accuracy"},
+        {"id": "d", "text": "The manuals would be lost when the student's session ends and the window resets"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "objective": "O3",
+      "stem": "A student trains on the vinyl cutter on Monday and returns three weeks later to book it. In one sentence, why does the assistant not know about Monday's training unless your design does something, and what must it do?"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Who actually writes a student's saved note to storage when the assistant uses a memory tool?",
+      "options": [
+        {"id": "a", "text": "The application, which carries out the write that the model asked for"},
+        {"id": "b", "text": "The model, which has direct access to the storage the team set up"},
+        {"id": "c", "text": "The student, who types the note during the end of the session"},
+        {"id": "d", "text": "The training process, which updates the model's weights after use"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O3",
+      "stem": "Your retrieval search over the manuals returns a chunk that says only \"Replace the bit every 40 hours.\" Name the problem this chunk shows and one fix you can apply when preparing the chunks."
+    }
+  ]
+}

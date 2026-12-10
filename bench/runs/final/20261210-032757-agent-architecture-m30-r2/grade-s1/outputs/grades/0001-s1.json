@@ -1,0 +1,43 @@
+{
+  "quiz": "0001",
+  "submission": "s1",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: the loop of action, result and repeat is what makes it an agent."
+    },
+    {
+      "id": "q2",
+      "verdict": "wrong",
+      "misconception": "M4",
+      "feedback": "The model cannot open the booking system; it only writes text, here a request naming check_calendar with its arguments. The program runs the tool. Revisit who runs a tool: the program, not the model."
+    },
+    {
+      "id": "q3",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: the history was already visible, so only a step limit stops the loop."
+    },
+    {
+      "id": "q4",
+      "verdict": "wrong",
+      "misconception": "M4",
+      "feedback": "The answer is 4: each tool request ends a model call, and the final answer is one more call. The model never runs tools itself. Revisit how each tool request and the final answer are separate model calls."
+    },
+    {
+      "id": "q5",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "Sending it back to the model is right. Missing is why: the model can only act on what is in its input, so it needs the result to choose the next step or write the answer. Revisit why the result is fed into the model's next input."
+    },
+    {
+      "id": "q6",
+      "verdict": "partial",
+      "misconception": "M3",
+      "feedback": "The list of tool names and descriptions is exactly how it picks. But the model does not remember past sessions on its own. Revisit that the model only knows what is in its current input, unless the program supplies a memory."
+    }
+  ],
+  "summary": "You have down what an agent is, why a step limit stops a stuck loop, and that the result goes back to the model. The thing to fix is who does what: the model only writes requests as text, and the program runs the tools and calls the model again for every step. Next, trace the three-tool laser cutter question, marking each model call and each program action, and note why each result is fed back."
+}

@@ -1,0 +1,174 @@
+{
+  "duration_api_ms": 941356,
+  "stop_reason": "end_turn",
+  "session_id": "94fdb85b-5c6d-4e5e-8a5c-59d34460b8c8",
+  "total_cost_usd": 2.8440152000000003,
+  "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 109295,
+    "cache_read_input_tokens": 1525615,
+    "output_tokens": 22405,
+    "output_tokens_details": {
+      "thinking_tokens": 3021
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 109295,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 723,
+        "cache_read_input_tokens": 114335,
+        "cache_creation_input_tokens": 6007,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 6007
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 92,
+      "outputTokens": 138067,
+      "cacheReadInputTokens": 2230553,
+      "cacheCreationInputTokens": 415207,
+      "webSearchRequests": 0,
+      "costUSD": 2.8058693000000003,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 23327,
+      "cacheCreationEphemeral5mInputTokens": 305912,
+      "cacheCreationEphemeral1hInputTokens": 109295,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-haiku-5-5": {
+      "inputTokens": 109784,
+      "outputTokens": 14335,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 2,
+      "costUSD": 0.0381459,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 9215,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [
+    {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01DuueHwi59nMzDuotJa9ccS",
+      "tool_input": {
+        "command": "cd /private/var/folders/sv/tdc1g1sx3117fczh4xwq9r2c0000gn/T/p3-pihhj2f7/drafts && python3 -I -c \"\nimport re,sys\nt=open('lesson-0001-context-and-memory-in-an-agent.html').read()\nt=re.sub(r'<(script|style)[^>]*>.*?</\\1>','',t,flags=re.S)\nt=re.sub(r'<!--.*?-->','',t,flags=re.S)\nt=re.sub(r'<[^>]+>',' ',t)\nprint(len(t.split()))\n\"; grep -n 'quiz 0002\\|{{' lesson-0001-context-and-memory-in-an-agent.html | head",
+        "description": "Count visible words and check placeholders"
+      }
+    },
+    {
+      "tool_name": "Read",
+      "tool_use_id": "toolu_01Cxkmc7n4ig7XuhBw1aXoQF",
+      "tool_input": {
+        "file_path": "/private/var/folders/sv/tdc1g1sx3117fczh4xwq9r2c0000gn/T/p3-pihhj2f7/keys/0001.json"
+      }
+    }
+  ],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 5,
+    "requested": {
+      "background": 0,
+      "foreground": 5,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 5,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "source-researcher": 1,
+      "lesson-planner": 1,
+      "lesson-writer": 1,
+      "lesson-reviewer": 2
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 67,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "The 60-minute lesson on context and memory is written, with a quiz, a cheat sheet and a review record. It is `lessons/0001-context-and-memory-in-an-agent.html`. I haven't opened it in a browser.\n\nIt starts with a TL;DR. The idea is that the model has no memory of its own, so every fact lives in one of three places. Each of these is a section of the lesson:\n- **The window:** what the model sees on a single call, including how history grows from step to step and why a fuller window can answer worse.\n- **Notes between sessions:** what the program saves for the next visit, and why the safeguards matter for student data.\n- **Retrieval:** how the assistant finds the right page in a long manual, including when exact-word search beats meaning-based search.\n\nIt ends with a worked example for the makerspace assistant and a faded exercise you do yourself.\n\n**Review:** I ran two review passes, each ending with 20 findings. I fixed the factual ones, such as the identity and certification rules, and the figure and table mismatches. I also moved the TL;DR to the top and trimmed material that wasn't needed.\n\nSome findings I left unchanged, and `review-records/0001-lesson.md` lists them:\n- The correct answer sits third in most of the lesson's practice questions.\n- Sections 5 and 6 still carry several ideas each.\n- There is no cost figure, because I didn't read a pricing source.\n\n**Files and shell use:**\n- **Cheat sheet:** `cheatsheets/context-and-memory.html`.\n- **Quiz:** `quizzes/0002.json` and `keys/0002.json`, five new questions, none repeated from the lesson. To take it, type \"Quiz me on quiz 0002\".\n- **Notes:** `NOTES.md` is updated.\n- **Sources:** `RESOURCES.md` now lists the sources the lesson cites.\n- **Shell use:** I used the shell once to copy the final draft into `lessons/`, because the lesson is too long to retype with the file-writing tool.\n\n**A question for you:** do you want the lesson to give a per-request cost figure? I'd need to read the provider's pricing page first.\n\nAsk me anything in the lesson that isn't clear.",
+  "ttft_ms": 1039,
+  "type": "result",
+  "duration_ms": 916897,
+  "uuid": "06923ae8-cc6d-447e-93d4-643e3742057e",
+  "ttft_stream_ms": 1011,
+  "time_to_request_ms": 125,
+  "first_content_frame_ms": 1011,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 92,
+      "outputTokens": 138067,
+      "cacheReadInputTokens": 2230553,
+      "cacheCreationInputTokens": 415207,
+      "webSearchRequests": 0,
+      "costUSD": 2.8058693000000003,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 23327,
+      "cacheCreationEphemeral5mInputTokens": 305912,
+      "cacheCreationEphemeral1hInputTokens": 109295,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-haiku-5-5": {
+      "inputTokens": 109784,
+      "outputTokens": 14335,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 2,
+      "costUSD": 0.0381459,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 9215,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-10T03:51:28.364Z"
+}

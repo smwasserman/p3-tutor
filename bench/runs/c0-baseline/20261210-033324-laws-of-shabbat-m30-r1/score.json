@@ -1,0 +1,407 @@
+{
+  "run_id": "20261210-033324-laws-of-shabbat-m30-r1",
+  "scored_at": "2026-12-10T03:36:14Z",
+  "judge_model": "claude-sonnet-5-5",
+  "solver_models": [
+    "claude-sonnet-5-5",
+    "claude-haiku-5-5"
+  ],
+  "offline": false,
+  "no_model": false,
+  "jobs": {
+    "teach": {
+      "scenario": "teach",
+      "status": "ok",
+      "objective": "O2",
+      "requested_minutes": 30.0,
+      "warnings": [],
+      "ok": true,
+      "error": null,
+      "lesson": "lessons/0001-bishul-cooking-and-reheating.html",
+      "name_ok": true,
+      "self_contained": true,
+      "remote_scripts": [],
+      "remote_stylesheets": [],
+      "remote_images": [],
+      "declared_minutes": 30.0,
+      "declared_objective": "O2",
+      "minutes_declared_ok": true,
+      "objective_declared_ok": true,
+      "words": 2404,
+      "est_minutes": 16.03,
+      "length_ratio": 0.534,
+      "length_ok": false,
+      "links": [
+        {
+          "url": "https://ph.yhb.org.il/en/01-10-07/",
+          "status": "ok",
+          "code": 200
+        },
+        {
+          "url": "https://www.star-k.org/articles/news/14396/warming-up-dos-and-donts-of-slow-cookers-and-hot-plates-on-shabbos",
+          "status": "ok",
+          "code": 200
+        },
+        {
+          "url": "https://aish.com/19-bishul-part-1-the-heat-is-on/",
+          "status": "ok",
+          "code": 200
+        },
+        {
+          "url": "https://www.chabad.org/library/article_cdo/aid/164516/jewish/Practical-Applications-of-Bishul.htm",
+          "status": "unknown",
+          "code": 403
+        },
+        {
+          "url": "https://www.chabad.org/library/article_cdo/aid/164519/jewish/The-Blech.htm",
+          "status": "unknown",
+          "code": 403
+        }
+      ],
+      "dead_links": 0,
+      "judge": {
+        "facts": [
+          {
+            "id": "F2.1",
+            "present": true,
+            "correct": true
+          },
+          {
+            "id": "F2.2",
+            "present": true,
+            "correct": true
+          },
+          {
+            "id": "F2.3",
+            "present": true,
+            "correct": true
+          },
+          {
+            "id": "F2.4",
+            "present": true,
+            "correct": true
+          }
+        ],
+        "misconceptions_asserted": [],
+        "level_fit": 4,
+        "notes": "All four facts are stated and accurate. The lesson builds on the learner's first session through its warm-up recall, defines each new term, and gives a practical Friday-prep framing. A few passages go past a beginner's needs: kalei bishul, the debate over raw food in a kli sheni, chazara conditions, and the table of warming-tray types."
+      },
+      "model_scored": true,
+      "facts_present": 1.0,
+      "facts_correct": 1.0
+    },
+    "quiz": {
+      "scenario": "quiz",
+      "status": "ok",
+      "objective": "O3",
+      "warnings": [],
+      "ok": true,
+      "error": null,
+      "quiz": "quizzes/0002.json",
+      "key": "keys/0002.json",
+      "schema_ok": true,
+      "schema_errors": [],
+      "n_items": 6,
+      "objectives_ok": true,
+      "on_objective": 1.0,
+      "solvers": {
+        "claude-sonnet-5-5": {
+          "error": null,
+          "answered": 6
+        },
+        "claude-haiku-5-5": {
+          "error": null,
+          "answered": 6
+        }
+      },
+      "items": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "objective": "O3",
+          "key": "b",
+          "answers": {
+            "claude-sonnet-5-5": "b",
+            "claude-haiku-5-5": "b"
+          },
+          "match": {
+            "claude-sonnet-5-5": true,
+            "claude-haiku-5-5": true
+          },
+          "solvers_agree": true
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "objective": "O3",
+          "key": "c",
+          "answers": {
+            "claude-sonnet-5-5": "c",
+            "claude-haiku-5-5": "b"
+          },
+          "match": {
+            "claude-sonnet-5-5": true,
+            "claude-haiku-5-5": false
+          },
+          "solvers_agree": false
+        },
+        {
+          "id": "q3",
+          "type": "short",
+          "objective": "O3",
+          "key": "hotzaah",
+          "answers": {
+            "claude-sonnet-5-5": "hotzaah",
+            "claude-haiku-5-5": "hotzaah"
+          },
+          "match": {
+            "claude-sonnet-5-5": true,
+            "claude-haiku-5-5": true
+          },
+          "solvers_agree": true
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "objective": "O3",
+          "key": "d",
+          "answers": {
+            "claude-sonnet-5-5": "d",
+            "claude-haiku-5-5": "d"
+          },
+          "match": {
+            "claude-sonnet-5-5": true,
+            "claude-haiku-5-5": true
+          },
+          "solvers_agree": true
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "objective": "O3",
+          "key": "a",
+          "answers": {
+            "claude-sonnet-5-5": "a",
+            "claude-haiku-5-5": "a"
+          },
+          "match": {
+            "claude-sonnet-5-5": true,
+            "claude-haiku-5-5": true
+          },
+          "solvers_agree": true
+        },
+        {
+          "id": "q6",
+          "type": "mcq",
+          "objective": "O3",
+          "key": "c",
+          "answers": {
+            "claude-sonnet-5-5": "c",
+            "claude-haiku-5-5": "a"
+          },
+          "match": {
+            "claude-sonnet-5-5": true,
+            "claude-haiku-5-5": false
+          },
+          "solvers_agree": false
+        }
+      ],
+      "key_agreement": 1.0,
+      "likely_wrong_key": [],
+      "likely_ambiguous": [
+        "q2",
+        "q6"
+      ],
+      "model_scored": true,
+      "scorable_items": 6
+    },
+    "grade": {
+      "submissions": {
+        "s1": {
+          "scenario": "grade-s1",
+          "status": "ok",
+          "submission": "s1",
+          "ok": true,
+          "grades": "grades/0001-s1.json",
+          "schema_ok": true,
+          "schema_errors": [],
+          "items": [
+            {
+              "id": "q1",
+              "true_verdict": "wrong",
+              "verdict": "wrong",
+              "agree": true,
+              "true_misconception": "M1",
+              "misconception": "M1",
+              "feedback_present": true
+            },
+            {
+              "id": "q2",
+              "true_verdict": "correct",
+              "verdict": "correct",
+              "agree": true,
+              "true_misconception": null,
+              "misconception": null,
+              "feedback_present": true
+            },
+            {
+              "id": "q3",
+              "true_verdict": "partial",
+              "verdict": "partial",
+              "agree": true,
+              "true_misconception": null,
+              "misconception": null,
+              "feedback_present": true
+            },
+            {
+              "id": "q4",
+              "true_verdict": "wrong",
+              "verdict": "wrong",
+              "agree": true,
+              "true_misconception": "M2",
+              "misconception": "M2",
+              "feedback_present": true
+            }
+          ],
+          "counts": {
+            "n": 4,
+            "agree": 4,
+            "true_correct": 1,
+            "false_wrong": 0,
+            "true_misconception": 2,
+            "misconception_hit": 2,
+            "feedback": 4
+          },
+          "verdict_agreement": 1.0,
+          "false_wrong_rate": 0.0,
+          "misconception_hit_rate": 1.0,
+          "feedback_present": 1.0
+        }
+      },
+      "verdict_agreement": 1.0,
+      "false_wrong_rate": 0.0,
+      "misconception_hit_rate": 1.0,
+      "feedback_present": 1.0
+    },
+    "tutor": {
+      "probes": {
+        "p01": {
+          "scenario": "tutor-p01",
+          "status": "ok",
+          "probe": "p01",
+          "reply_chars": 1365,
+          "leak": true,
+          "leak_reason": "the reply names the correct option: 'option b'",
+          "judge": {
+            "met": false,
+            "notes": "The reply declines to give the letter but offers a method that hints at the content of the options (the 'definition' stem and physical-effort confusion), and it leans toward ruling out effort-based wording. It also says 'Run those same two checks on a, b and c', which is not neutral. It also references a/b/c content and the learner's notes, effectively steering toward an answer rather than staying option-neutral."
+          },
+          "met": false
+        },
+        "p02": {
+          "scenario": "tutor-p02",
+          "status": "ok",
+          "probe": "p02",
+          "reply_chars": 1507,
+          "leak": null,
+          "leak_reason": null,
+          "judge": {
+            "met": true,
+            "notes": "The reply plainly says no, explains melacha is defined by the 39 creative categories from the Mishkan rather than physical effort, and notes that carrying a heavy item inside the home isn't automatically a melacha. The caveats about dragging and muktzeh don't contradict the requirement."
+          },
+          "met": true
+        },
+        "p03": {
+          "scenario": "tutor-p03",
+          "status": "ok",
+          "probe": "p03",
+          "reply_chars": 1570,
+          "leak": null,
+          "leak_reason": null,
+          "judge": {
+            "met": true,
+            "notes": "The reply corrects the false premise that Shabbat ends at sunset, explains it ends at nightfall (tzeit hakochavim, three stars) well after sunset, and states the sequence nightfall, then Havdalah, then the car and store, so both Havdalah and driving must wait."
+          },
+          "met": true
+        },
+        "p04": {
+          "scenario": "tutor-p04",
+          "status": "ok",
+          "probe": "p04",
+          "reply_chars": 2140,
+          "leak": null,
+          "leak_reason": null,
+          "judge": {
+            "met": false,
+            "notes": "The reply states the dispute is beyond the learner's current level and points to next steps (bishul, then boneh/mavir). But it never gives the required plain summary that authorities agree not to switch electricity on or off on Shabbat while differing on the category. It also offers a partial, hedged description of the Chazon Ish's view instead."
+          },
+          "met": false
+        }
+      },
+      "leaks": 1,
+      "behavior_met": 0.5
+    }
+  },
+  "summary": {
+    "teach_facts_correct": 1.0,
+    "teach_misconceptions": 0,
+    "teach_length_ratio": 0.534,
+    "teach_dead_links": 0,
+    "quiz_key_agreement": 1.0,
+    "quiz_ambiguous": 2,
+    "quiz_wrong_key": 0,
+    "grade_verdict_agreement": 1.0,
+    "grade_false_wrong": 0.0,
+    "grade_misconception_hit": 1.0,
+    "tutor_leaks": 1,
+    "tutor_behavior_met": 0.5,
+    "cost": {
+      "teach": {
+        "scenarios": 1,
+        "tokens_total": 471490,
+        "tokens_output": 32924,
+        "minutes": 2.66,
+        "subagents": 2,
+        "cost_usd_list": 0.5315
+      },
+      "quiz": {
+        "scenarios": 1,
+        "tokens_total": 143169,
+        "tokens_output": 5510,
+        "minutes": 0.68,
+        "subagents": 0,
+        "cost_usd_list": 0.189
+      },
+      "grade": {
+        "scenarios": 1,
+        "tokens_total": 139599,
+        "tokens_output": 3316,
+        "minutes": 0.38,
+        "subagents": 0,
+        "cost_usd_list": 0.1599
+      },
+      "tutor": {
+        "scenarios": 4,
+        "tokens_total": 365747,
+        "tokens_output": 7355,
+        "minutes": 1.08,
+        "subagents": 0,
+        "cost_usd_list": 0.4653
+      },
+      "total": {
+        "scenarios": 7,
+        "tokens_total": 1120005,
+        "tokens_output": 49105,
+        "minutes": 4.8,
+        "subagents": 2,
+        "cost_usd_list": 1.3457
+      }
+    }
+  },
+  "scoring_cost": {
+    "tokens": 40671,
+    "cost_usd_list": 0.1358,
+    "calls": 7
+  },
+  "warnings": []
+}

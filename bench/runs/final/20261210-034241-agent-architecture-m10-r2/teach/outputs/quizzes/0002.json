@@ -1,0 +1,56 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A student finishes laser cutter training on Monday while chatting with your makerspace assistant. On Friday they open a new chat, and the assistant treats them as untrained. Which change fixes this?",
+      "options": [
+        {"id": "a", "text": "Switch to a model whose context window is ten times larger"},
+        {"id": "b", "text": "Save the status in a note and load it at each visit's start"},
+        {"id": "c", "text": "Put every student's training status in one shared system prompt"},
+        {"id": "d", "text": "Tell the model in its prompt to remember students from now on"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "To cut cost, an engineer changes the program so that each step of a 12-step booking chat sends the model only the newest message and the newest tool result. What is the most likely effect?",
+      "options": [
+        {"id": "a", "text": "The model still sees earlier steps, because it stores them itself"},
+        {"id": "b", "text": "The model asks the program to resend whatever it is missing"},
+        {"id": "c", "text": "The model cannot use earlier results and may repeat calls or contradict itself"},
+        {"id": "d", "text": "The cost per request stays the same, because tokens are free after step one"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "numeric",
+      "objective": "O3",
+      "stem": "A manual of 24,000 tokens is added to the history at step 1 of a chat and stays there. The agent makes 8 model calls in total, and the program resends the whole history on every call. Counting only the manual's tokens, how many input tokens are sent across all 8 calls?",
+      "unit": "tokens"
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "A student asks about error code E-47 on one machine, and your manuals are too big to include whole. Which kind of search is more reliable at finding the page with that exact code: meaning-based (embeddings) or exact-word (BM25)?"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your team builds notes as memory inside its own application. The model decides to save the line \"Sam finished laser training\". What actually writes that note?",
+      "options": [
+        {"id": "a", "text": "Your application, which runs the model's save request on storage you control"},
+        {"id": "b", "text": "The model itself, which updates what it knows for later chats"},
+        {"id": "c", "text": "The context window, which keeps the line after the session ends"},
+        {"id": "d", "text": "The model's provider, which stores it in an account automatically"}
+      ]
+    }
+  ]
+}

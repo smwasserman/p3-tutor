@@ -1,0 +1,73 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Muktzeh, carrying (hotzaah) and the eruv",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Which statement best describes muktzeh?",
+      "options": [
+        {"id": "a", "text": "Food that may not be cooked on Shabbat"},
+        {"id": "b", "text": "Objects set aside that may not be handled on Shabbat"},
+        {"id": "c", "text": "Objects that may not be carried outside the home"},
+        {"id": "d", "text": "Rooms of the home that may not be entered"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Which of these is a typical example of a muktzeh item, which you should not pick up or move on Shabbat?",
+      "options": [
+        {"id": "a", "text": "A spoon on the dinner table"},
+        {"id": "b", "text": "A prayer book on the shelf"},
+        {"id": "c", "text": "Cash lying on the counter"},
+        {"id": "d", "text": "A chair in the dining room"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "objective": "O3",
+      "stem": "What is the Hebrew term for the prohibited act of carrying an object from one domain to another on Shabbat, such as from your home into the street?"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "There is no eruv in your area. You want to walk from your apartment to a friend's house down the street on Shabbat with your house key in your pocket. What is its status?",
+      "options": [
+        {"id": "a", "text": "Permitted, because a key is small and light"},
+        {"id": "b", "text": "Permitted, because it stays in your pocket"},
+        {"id": "c", "text": "Prohibited only if the key is heavy"},
+        {"id": "d", "text": "Prohibited, because it is carrying between domains"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "What does a valid community eruv do?",
+      "options": [
+        {"id": "a", "text": "Treats the enclosed area as one shared private domain, so carrying inside it is allowed"},
+        {"id": "b", "text": "Permits every type of forbidden work to be done anywhere inside its boundary"},
+        {"id": "c", "text": "Makes muktzeh objects ordinary, so they may be handled freely"},
+        {"id": "d", "text": "Permits carrying anywhere, including far beyond the eruv's boundary"}
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your neighborhood is surrounded by a valid eruv on Shabbat. Which of these is still prohibited?",
+      "options": [
+        {"id": "a", "text": "Carrying a prayer book to the synagogue"},
+        {"id": "b", "text": "Pushing a baby stroller to the park"},
+        {"id": "c", "text": "Cooking raw vegetables on the stove"},
+        {"id": "d", "text": "Carrying a challah to a neighbor's meal"}
+      ]
+    }
+  ]
+}

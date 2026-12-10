@@ -1,0 +1,55 @@
+{
+  "id": "0002",
+  "objective": "O2",
+  "title": "Cooking and reheating food on Shabbat (bishul)",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O2",
+      "stem": "On Shabbat, a pot of boiling water was lifted off the stove two minutes ago and now sits on the counter. Someone wants to drop a raw potato slice straight into it. What is the status of the pot?",
+      "options": [
+        {"id": "a", "text": "A kli sheni, since it is no longer on the fire"},
+        {"id": "b", "text": "A kli rishon, since it was heated on the fire"},
+        {"id": "c", "text": "A kli shlishi, since it is cooling on the counter"},
+        {"id": "d", "text": "No category, since cooking needs a flame under it"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "short",
+      "objective": "O2",
+      "stem": "In one sentence, explain why a kli sheni generally cannot cook raw food, using where its heat came from."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O2",
+      "stem": "Before Shabbat starts on Friday, you place a pot of half-cooked lentils on a burner covered by a blech, planning for them to finish cooking overnight. What is the problem?",
+      "options": [
+        {"id": "a", "text": "Food that is not fully cooked risks the Torah-level prohibition of cooking"},
+        {"id": "b", "text": "Lentils are a liquid, so they may never go on a covered fire"},
+        {"id": "c", "text": "A blech turns the pot into a kli shlishi, which cannot cook"},
+        {"id": "d", "text": "Only a hotplate with a knob may hold food over Shabbat"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O2",
+      "stem": "What is the main reason for covering the flame and its controls with a blech?",
+      "options": [
+        {"id": "a", "text": "It makes the food count as already cooked"},
+        {"id": "b", "text": "It insulates the pot and keeps the food warm"},
+        {"id": "c", "text": "It turns any pot on it into a kli sheni"},
+        {"id": "d", "text": "It removes the temptation to raise the flame"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O2",
+      "stem": "On Saturday afternoon you want to place a cold, fully cooked solid dish on a blech. According to the lesson's sources, which tradition, Ashkenazi or Sephardi, allows this?"
+    }
+  ]
+}

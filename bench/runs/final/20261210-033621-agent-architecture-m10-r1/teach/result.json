@@ -1,0 +1,166 @@
+{
+  "duration_api_ms": 405302,
+  "stop_reason": "end_turn",
+  "session_id": "482f830a-0507-4e52-84a9-d9052805042b",
+  "total_cost_usd": 1.2749245000000002,
+  "usage": {
+    "input_tokens": 26,
+    "cache_creation_input_tokens": 73619,
+    "cache_read_input_tokens": 655300,
+    "output_tokens": 20285,
+    "output_tokens_details": {
+      "thinking_tokens": 1439
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 73619,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 636,
+        "cache_read_input_tokens": 84124,
+        "cache_creation_input_tokens": 542,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 542
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 66,
+      "outputTokens": 50518,
+      "cacheReadInputTokens": 984527,
+      "cacheCreationInputTokens": 204682,
+      "webSearchRequests": 0,
+      "costUSD": 1.2258982000000003,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 6731,
+      "cacheCreationEphemeral5mInputTokens": 131063,
+      "cacheCreationEphemeral1hInputTokens": 73619,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-haiku-5-5": {
+      "inputTokens": 108173,
+      "outputTokens": 16418,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 3,
+      "costUSD": 0.04902630000000001,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 11160,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [
+    {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01QBjkdjJLZKgZ4fWy6gkQSL",
+      "tool_input": {
+        "command": "mkdir -p lessons review-records && python3 - <<'EOF'\nimport re\ns=open('drafts/lesson-0001-context-and-memory.html').read()\ndef rep(a,b):\n    global s\n    assert a in s,a[:50]\n    s=s.replace(a,b,1)\n\n# TL;DR: move under title, shorter, no citations\nrep('''    <p class=\"lead\">By the end''','''    <p><strong>TL;DR.</strong> The model can only use what it is handed right now, and that amount is limited. So every fact the assistant needs must be handed over now, saved for later, or looked up on demand. This lesson covers each.</p>\n    <p class=\"lead\">By the end''')\nrep('''    <p><strong>TL;DR.</strong> The assistant must answer from long manuals and remember students, but the model can only use what it is handed right now, and that amount is limited. So every fact has to be put in front of the model, saved for later, or fetched on demand. This lesson covers each way (<a href=\"https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents\">Anthropic's context engineering article</a>; <a href=\"https://www.anthropic.com/engineering/building-effective-agents\">Anthropic's agents article</a> for the basic idea of a model plus retrieval, tools and memory).</p>\n''','''    <p>The basic unit of an agent is a model plus retrieval, tools and memory (<a href=\"https://www.anthropic.com/engineering/building-effective-agents\">Anthropic's agents article</a>). You know the tools; this lesson is the other two.</p>\n''')\nrep('TL;DR and warm-up <span','Warm-up <span')\nrep('>TL;DR and warm-up</a>','>Warm-up</a>')\nrep('<p>The program. The model only asks for the tool call and reads the result. Everything below is about what the model gets to read.</p>','<p>The program. The model only asks for the tool call and reads the result. So the question for this lesson is what the model gets to read each time it is called.</p>')\n\n# s2 goal-first\nrep('''<p>A <dfn>token</dfn> is a small piece of text, roughly a word or part of one, that the model reads and writes. The <dfn>context</dfn> is the set of tokens given to the model when it generates; it is finite (<a href=\"https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents\">Anthropic</a>). The <dfn>context window</dfn> is the limit on how many tokens the model can take in at once. The <dfn>prompt</dfn> is the text sent to the model.</p>''','''<p>The goal is a correct answer from the manuals. The obstacle is that the model sees only what is handed to it. A <dfn>token</dfn> is a small piece of text, roughly a word or part of one, that the model reads and writes. The <dfn>context</dfn> is the set of tokens given to the model when it generates; it is finite (<a href=\"https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents\">Anthropic</a>). The <dfn>context window</dfn> is the limit on how many tokens the model can take in at once. The <dfn>prompt</dfn> is the text sent to the model.</p>''')\nrep('The page is cheaper and easier for the model to use correctly.','The page is easier for the model to use correctly. Providers usually price by tokens, so it is likely cheaper too; check your provider\\'s pricing.')\nrep('''<aside class=\"note\">Food Lab comparison: a kitchen counter holds only so many ingredients. The model is different, because a crowded context does not just run out of room; the model also gets worse at finding what matters in it.</aside>''','''<aside class=\"note\">Comparison: the context is like the arguments you pass to a function; the function sees nothing else. It differs in that a crowded context does not just run out of room; the model also gets worse at finding what matters in it.</aside>''')\nrep('<p>A student asks about the 3D printer. What should go into the context?</p>','<p>A student asks how to level the 3D printer\\'s print bed. What should go into the context?</p>')\nrep('''        <li><button type=\"button\" data-correct=\"false\" data-why=\"It fits only if the window is huge, and even then more tokens can mean worse recall.\">The full manuals of all twelve machines</button></li>\n        <li><button type=\"button\" data-correct=\"false\" data-why=\"The model knows nothing about your printer from training; it needs the real page.\">Nothing, since the model already knows</button></li>\n        <li><button type=\"button\" data-correct=\"true\" data-why=\"Fewer, higher-signal tokens, and recall worsens as tokens grow.\">The printer's bed-leveling page only</button></li>''','''        <li><button type=\"button\" data-correct=\"true\" data-why=\"Fewer, higher-signal tokens, and recall worsens as tokens grow.\">The printer's bed-leveling page only</button></li>\n        <li><button type=\"button\" data-correct=\"false\" data-why=\"It fits only if the window is huge, and even then more tokens can mean worse recall.\">The full manuals of all twelve machines</button></li>\n        <li><button type=\"button\" data-correct=\"false\" data-why=\"It cannot know your makerspace's exact machine and settings, so it needs the real page.\">Nothing, since the model already knows</button></li>''')\n\n# s3\nrep(' This is how the loop works, not a quoted rule.','')\nrep('''<p>Old results go stale. <dfn>Context editing</dfn> clears stale tool results from the context to save space (<a href=\"https://claude.com/blog/context-management\">Anthropic</a>). <dfn>Compaction</dfn> summarizes''','''<p>The context cannot grow forever. <dfn>Compaction</dfn> summarizes''')\nrep('A long calendar dump from earlier could later be cleared.','Near the limit, a long conversation can be compacted to a summary.')\nrep('<p>The calendar tool has returned, and the model is now booking a slot. What does it see?</p>','<p>The calendar tool has returned, and the model is now booking a slot. Predict what it can see, and what it cannot, before you open the answer.</p>')\n\n# s4\nrep(' The model asks for file operations and your application runs them.','')\nrep('(the article\\'s name is structured note-taking)','(Anthropic\\'s context engineering article calls this structured note-taking)')\nrep('The memory tool is one example of this pattern, not the only way to build it.','Anthropic\\'s memory tool, which stores notes as files your application keeps, is one example of this pattern, not the only way to build it.')\nrep('Memory needs care. The docs point to size caps, expiring old files, and validating what gets written, especially for sensitive data. For student records that means privacy and stale entries.','Memory needs care: the docs point to size caps, expiring old files, and checking what gets written. For student records that means privacy and stale entries.')\n\n# s5\nrep('''<dfn>Retrieval</dfn> (also called RAG) finds relevant pieces of a large knowledge base and adds them to the prompt (<a href=\"https://www.anthropic.com/news/contextual-retrieval\">Anthropic</a>). A <dfn>knowledge base</dfn> is the collection of documents to search, here the manuals.''','''A <dfn>knowledge base</dfn> is the collection of documents to search, here the manuals. <dfn>Retrieval</dfn>, also called RAG (retrieval-augmented generation), finds the relevant pieces of a knowledge base and adds them to the prompt (<a href=\"https://www.anthropic.com/news/contextual-retrieval\">Anthropic</a>).''')\nrep(' Window sizes differ by model, so treat that as an example, not a rule.',' Window sizes differ by model. Fitting is only possible, not a reason to include everything: section 2 still applies.')\nrep('''<dfn>Just-in-time retrieval</dfn> keeps light references, such as file paths or stored queries, and loads the data with tools when needed, instead of loading everything first (<a href=\"https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents\">Anthropic</a>). The trade-off is that exploring at run time is slower than using precomputed data, and an agent without guidance can waste context. For mostly unchanging content such as manuals, a hybrid, with some loaded up front and some fetched, may suit better.''','''The agent can fetch pages when needed (<dfn>just-in-time retrieval</dfn>) instead of loading everything first (<a href=\"https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents\">Anthropic</a>). The trade-off: fetching at run time is slower than using precomputed data.''')\nrep('<em>Example (illustrative sizes).</em>','<em>Example (illustrative).</em>')\nrep('memory is what the agent recorded about its own work or its students.','in this lesson, memory is what the application recorded, such as a student\\'s training status.')\n# s5 check replaced\ni=s.index('<div class=\"check\" data-check>\\n      <span class=\"label\">Check yourself</span>\\n      <p>Suppose the manuals')\nj=s.index('</section>',i)\nnew='''<div class=\"check\" data-check>\n      <span class=\"label\">Check yourself</span>\n      <p>The manuals grow to 5,000 pages. What is the best way to answer a question about one machine's settings?</p>\n      <ul class=\"choices\">\n        <li><button type=\"button\" data-correct=\"false\" data-why=\"5,000 pages is far beyond the 500-page example, and a crowded window hurts recall.\">Load every page into the context for each question</button></li>\n        <li><button type=\"button\" data-correct=\"true\" data-why=\"Retrieval fetches only the relevant pages, so the context stays small and high-signal.\">Fetch the pages on that machine and load only those</button></li>\n        <li><button type=\"button\" data-correct=\"false\" data-why=\"Memory holds what the application recorded; it does not search or shrink the manuals.\">Save all the manuals as notes and trust the model</button></li>\n      </ul>\n      <p class=\"feedback\" aria-live=\"polite\"></p>\n    </div>\n    <div class=\"check\">\n      <span class=\"label\">Decide</span>\n      <p>For one request, place each item in the assistant's design: (1) the student's question and the calendar result, (2) Riley's training status from last visit, (3) the laser-cutter manual. Choices: in context this run, saved note, or retrieved on demand.</p>\n      <details>\n        <summary>Show the answer</summary>\n        <p>(1) In context this run; it is needed now and gone when the session ends. (2) A saved note, loaded when the visit starts; the model cannot remember it. (3) Retrieved on demand: only the needed pages, which keeps the context small and, with token-based pricing, cheaper.</p>\n      </details>\n    </div>\n  '''\ns=s[:i]+new+s[j:]\n# summary\nrep('<p><strong>Say it in your own words:</strong> explain where each fact in the assistant\\'s answer comes from.</p>','''<p><strong>Say it in your own words:</strong> explain where each fact in the assistant's answer comes from.</p>\n      <details>\n        <summary>A model answer</summary>\n        <p>The question and tool results are in the context for this run. The student's history comes from a note the application saved earlier. The manual's facts come from pages retrieved on demand.</p>\n      </details>''')\nrep('<li><a href=\"https://claude.com/blog/context-management\">Managing context on the Claude Developer Platform</a>: context editing and the memory tool.</li>\\n      ','')\nrep(', an active forum; ask how others handle long-term conversation memory. Expect talk specific to that framework.',', a forum with LangChain-specific discussion of agents and memory. Expect framework talk.')\nopen('lessons/0001-context-and-memory.html','w').write(s)\nimport re\nt=re.sub(r'<(script|style).*?</\\1>','',s,flags=re.S);t=re.sub(r'<[^>]+>',' ',t)\nprint(len(t.split()))\nEOF"
+      }
+    }
+  ],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 4,
+    "requested": {
+      "background": 0,
+      "foreground": 4,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 4,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "source-researcher": 1,
+      "lesson-planner": 1,
+      "lesson-writer": 1,
+      "lesson-reviewer": 1
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 25,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "The lesson is at `lessons/0001-context-and-memory.html`. It runs 10 minutes and covers:\n- **Context window:** the model sees only what it is handed. Context rot is Anthropic's name for recall getting worse as the context grows.\n- **Between steps:** the context accumulates within a run, and compaction summarizes a long conversation.\n- **Between sessions:** memory is what the application saves and reloads as notes. The model keeps nothing.\n- **Retrieval:** pulling the right pages from a long manual.\n\nIt has short checks in each section and a \"Decide\" exercise that places the question, the training status and the manual in the assistant's design. It links Anthropic's context engineering article as the main source to read next.\n\nA short quiz is ready as quiz 0002. To take it, type \"Quiz me on quiz 0002\", and ask me anything about the lesson.\n\n- **Review:** the lesson was reviewed once and had 35 findings. I fixed them in a revision, but I did not run the second review, so the revised lesson hasn't been checked. I didn't count its words; I estimate about 1,500.\n- **Unsourced claim:** the lesson says providers usually price by tokens, hedged and unsourced, because the researcher found no source. `RESOURCES.md` lists it as a gap. I didn't find a source on how the message history is resent each call either, so the lesson doesn't claim it.\n- **Not run:** the quiz reviewer was not run on quiz 0002 either.\n- **Workspace files:** I also updated `RESOURCES.md` and `NOTES.md`. The review record is in `review-records/0001-lesson.md`. I did not write a cheat sheet or learning records.\n- **Misconception ids:** the key for quiz 0002 uses M3 to M6 as new misconception ids, because none existed yet. They are listed in `NOTES.md`.\n\nQuestion for you: do you want a second review of the revised lesson before you read it?",
+  "ttft_ms": 1562,
+  "type": "result",
+  "duration_ms": 375238,
+  "uuid": "0fac8998-0e49-40a4-a0df-0ea107634646",
+  "ttft_stream_ms": 1050,
+  "time_to_request_ms": 236,
+  "first_content_frame_ms": 1050,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 66,
+      "outputTokens": 50518,
+      "cacheReadInputTokens": 984527,
+      "cacheCreationInputTokens": 204682,
+      "webSearchRequests": 0,
+      "costUSD": 1.2258982000000003,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 6731,
+      "cacheCreationEphemeral5mInputTokens": 131063,
+      "cacheCreationEphemeral1hInputTokens": 73619,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-haiku-5-5": {
+      "inputTokens": 108173,
+      "outputTokens": 16418,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 3,
+      "costUSD": 0.04902630000000001,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 11160,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-10T03:42:36.537Z"
+}

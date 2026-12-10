@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cheat sheet: context and memory in an agent</title>
+  <style>
+    body { max-width: 44rem; margin: 0 auto; padding: 1.5rem 1rem; font-family: Charter, Georgia, serif; line-height: 1.5; color: #1f1d1a; background: #fffdf8; }
+    h1 { font-size: 1.6rem; } h2 { font-size: 1.1rem; margin-top: 1.5rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { text-align: left; vertical-align: top; padding: 0.4rem 0.6rem; border-bottom: 1px solid #e4dfd4; }
+    @media (prefers-color-scheme: dark) { body { background: #171614; color: #e9e5dc; } th, td { border-color: #36332e; } a { color: #eaa77a; } }
+  </style>
+</head>
+<body>
+  <h1>Context and memory in an agent</h1>
+  <p>From <a href="../lessons/0001-context-and-memory-in-an-agent.html">the lesson</a>. The model sees only what each call contains; your program decides the rest.</p>
+
+  <h2>Terms</h2>
+  <table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td>Token</td><td>A chunk of text the model reads or writes; limits and costs are counted in tokens.</td></tr>
+    <tr><td>Context</td><td>All the tokens given to the model for one call.</td></tr>
+    <tr><td>Context window</td><td>The most tokens one call can hold, input and reply together.</td></tr>
+    <tr><td>Step / session</td><td>One model call in the loop / one run on one task or visit.</td></tr>
+    <tr><td>Context rot</td><td>The model gets less reliable at using facts as the context grows.</td></tr>
+    <tr><td>Compaction</td><td>Summarise a long conversation, continue from the summary.</td></tr>
+    <tr><td>Context editing</td><td>Clear stale tool results from the context.</td></tr>
+    <tr><td>Memory / notes</td><td>Information stored outside the window by your application, loaded back later; notes are memory the agent writes as files.</td></tr>
+    <tr><td>Retrieval / RAG</td><td>Find the relevant chunks of a large text and put only those in the prompt.</td></tr>
+  </table>
+
+  <h2>Where does each piece live?</h2>
+  <table>
+    <tr><th>Piece</th><th>Place</th><th>Why</th></tr>
+    <tr><td>System prompt, tool definitions</td><td>Context, every call</td><td>Small, needed at every step</td></tr>
+    <tr><td>Conversation and tool results</td><td>Context, for this session</td><td>Resent each step; clear or compact when long</td></tr>
+    <tr><td>Per-student facts (training status)</td><td>Notes</td><td>Must survive between visits; keep minimal</td></tr>
+    <tr><td>Manual content</td><td>Retrieved</td><td>Too big to send whole; fetch only the relevant chunk</td></tr>
+  </table>
+
+  <h2>Rules of thumb</h2>
+  <ul>
+    <li>Each step resends the whole context: input tokens at step n = everything before it + the new output and result.</li>
+    <li>A bigger window raises the ceiling; it does not make a crowded context good.</li>
+    <li>Search by meaning for paraphrases, by exact words for part numbers and model names.</li>
+    <li>A rule that must never be lost goes in the system prompt or notes, not only in clearable tool results.</li>
+  </ul>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "quiz": "0001",
+  "submission": "s2",
+  "items": [
+    {"id": "q1", "verdict": "correct", "misconception": null, "feedback": "Right: the loop of action, result and next action is what makes it an agent."},
+    {"id": "q2", "verdict": "correct", "misconception": null, "feedback": "Right: the model only writes the request; the program runs the tool."},
+    {"id": "q3", "verdict": "wrong", "misconception": "M6", "feedback": "Running longer won't help: the agent is repeating the same failed edit, so more steps only repeat the failure. A step limit that stops the loop and reports progress is the safeguard; revisit the idea of a stopping condition for the loop."},
+    {"id": "q4", "verdict": "partial", "misconception": "M4", "feedback": "Four is right: three tool requests plus the final answer. But the model does not run tools; it only requests one per call, and the program runs it. Revisit who runs a tool: the program, not the model."},
+    {"id": "q5", "verdict": "correct", "misconception": null, "feedback": "Right: the result goes into the next input so the model can decide its next step."},
+    {"id": "q6", "verdict": "partial", "misconception": null, "feedback": "The name does help, but the model is also given each tool's description and parameters in its input, and those tell it what the tool does and what to pass. Revisit how a model is given tool descriptions."}
+  ],
+  "summary": "You have the loop down: what makes an agent, one model call per step, and results feeding the next step. The one thing to work on is who does what: the model only requests a tool, and the program runs it and returns the result. Next, write out one check_calendar request step by step, labeling whether the model or the program does each part."
+}

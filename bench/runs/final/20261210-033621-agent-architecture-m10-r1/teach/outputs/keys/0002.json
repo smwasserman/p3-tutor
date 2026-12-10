@@ -1,0 +1,35 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "c",
+      "rationale": "The model keeps nothing between sessions and the old context is gone; memory lives in the application, which saves a note and reloads it. Picking a or b shows the belief that the model or the context window remembers across sessions.",
+      "distractors": {"a": "M3", "b": "M3", "d": "M4"}
+    },
+    {
+      "id": "q2",
+      "answer": "b",
+      "rationale": "A bigger window only means more can fit. Recall gets worse as the context grows (context rot) and a smaller, high-signal context is better and likely cheaper. Option a is the 'everything fits so use it all' mix-up.",
+      "distractors": {"a": "M5"}
+    },
+    {
+      "id": "q3",
+      "answer": "Because the tool result was added to the context, and the model sees the whole context at each step.",
+      "accepted": ["the result is in the context", "the calendar result is in its context", "the program put the result into the context", "the result is added to the context the model is given"],
+      "rationale": "Each step is a separate call that sees only its context; the result is there because the program appended it. An answer that the model remembers it by itself shows M6."
+    },
+    {
+      "id": "q4",
+      "answer": "d",
+      "rationale": "Retrieval finds relevant pieces of a large knowledge base. Option a is notes, b is compaction, c is clearing context. Picking a shows the retrieval-versus-memory mix-up.",
+      "distractors": {"a": "M4"}
+    },
+    {
+      "id": "q5",
+      "answer": "It could go stale or hold sensitive data; manage it by expiring or updating entries, limiting what is stored, or checking what gets written.",
+      "accepted": ["stale or out of date; update or expire it", "privacy risk; store less or restrict access", "grows too large; cap its size", "old entries treated as true; expire old notes"],
+      "rationale": "Memory docs advise size caps, expiring old files and checking writes, especially for sensitive data. Any one real problem with a matching management step is correct."
+    }
+  ]
+}

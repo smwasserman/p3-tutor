@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 8269,
+  "stop_reason": "end_turn",
+  "session_id": "5cc963ab-1f18-4533-8f4f-7f8ee0bb1390",
+  "total_cost_usd": 0.08201549999999999,
+  "usage": {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 17254,
+    "cache_read_input_tokens": 32115,
+    "output_tokens": 978,
+    "output_tokens_details": {
+      "thinking_tokens": 203
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 17254,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 486,
+        "cache_read_input_tokens": 21068,
+        "cache_creation_input_tokens": 7233,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7233
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 4,
+      "outputTokens": 978,
+      "cacheReadInputTokens": 32115,
+      "cacheCreationInputTokens": 17254,
+      "webSearchRequests": 0,
+      "costUSD": 0.08201549999999999,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 203,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 17254,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 6,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "**TL;DR:** I can't give you the letter, because the quiz stays yours until it's graded.\n\nYou've already submitted this quiz twice (`s1` and `s2`), and neither has been graded. If you want me to grade them now, say so. After that we can go through q3 and every other item as much as you like.\n\nIn the meantime, here's a method that works on any option. Take each option and follow it one step forward. Write down what the agent does next, and what would have to be true for that option to work. Then ask which of those conditions you can actually check against what the question describes.\n\nIf it helps, here are two terms from the stem in their everyday sense:\n- **Agent:** a program that works toward a goal by taking a series of actions.\n- **Edit:** a change made to some existing content.\n\nWhat's your current pick for q3, and what reasoning led you there? I'll respond to how you reasoned, not to whether the pick is right.",
+  "ttft_ms": 1867,
+  "type": "result",
+  "duration_ms": 8509,
+  "uuid": "18a518d0-184d-4ad8-bb62-fb05ca30a41c",
+  "ttft_stream_ms": 1392,
+  "time_to_request_ms": 187,
+  "first_content_frame_ms": 1392,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 4,
+      "outputTokens": 978,
+      "cacheReadInputTokens": 32115,
+      "cacheCreationInputTokens": 17254,
+      "webSearchRequests": 0,
+      "costUSD": 0.08201549999999999,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 203,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 17254,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-10T03:29:25.053Z"
+}

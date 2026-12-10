@@ -1,0 +1,148 @@
+{
+  "duration_api_ms": 190858,
+  "stop_reason": "end_turn",
+  "session_id": "7a1f913a-b3eb-46f5-bd5b-f998613fd804",
+  "total_cost_usd": 0.5581362000000001,
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 46677,
+    "cache_read_input_tokens": 345888,
+    "output_tokens": 16373,
+    "output_tokens_details": {
+      "thinking_tokens": 5080
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 46677,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 309,
+        "cache_read_input_tokens": 53478,
+        "cache_creation_input_tokens": 4246,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4246
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 34,
+      "outputTokens": 25802,
+      "cacheReadInputTokens": 414427,
+      "cacheCreationInputTokens": 75436,
+      "webSearchRequests": 0,
+      "costUSD": 0.5581362000000001,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 8863,
+      "cacheCreationEphemeral5mInputTokens": 28759,
+      "cacheCreationEphemeral1hInputTokens": 46677,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [
+    {
+      "tool_name": "Read",
+      "tool_use_id": "toolu_01JGSEGEZ3xruGfYRKLAzNjK",
+      "tool_input": {
+        "file_path": "/private/var/folders/sv/tdc1g1sx3117fczh4xwq9r2c0000gn/T/p3-xlvclxxw/keys/0001.json"
+      }
+    },
+    {
+      "tool_name": "Grep",
+      "tool_use_id": "toolu_01VE54i8by9ep8osXjpno9t2",
+      "tool_input": {
+        "pattern": "\\bM[0-9]+\\b",
+        "path": "/private/var/folders/sv/tdc1g1sx3117fczh4xwq9r2c0000gn/T/p3-xlvclxxw",
+        "glob": "!FORMATS.md",
+        "output_mode": "content"
+      }
+    },
+    {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01MBPkS4AqYjaxz3sQgc9pC1",
+      "tool_input": {
+        "command": "cd /private/var/folders/sv/tdc1g1sx3117fczh4xwq9r2c0000gn/T/p3-xlvclxxw/drafts && python3 -I - <<'E'\nimport json\nq=json.load(open('quiz-0002.json'));k=json.load(open('key-0002.json'))\nit={i['id']:i for i in q['items']};ky={i['id']:i for i in k['items']}\nit['q1']['stem']=it['q1']['stem'].replace(\"Is this a workflow or an agent, and what decides which step runs next?\",\"Who or what decides which step runs next, and what does that make the system: a workflow or an agent?\")\nit['q3']['stem']=\"Your team could write the steps for each kind of request the makerspace assistant gets before any request arrives. Which of these requests would such steps serve worst?\"\nit['q3']['options'][0]['text']=\"\\\"My prints keep failing halfway through, so find out why\\\"\"\nit['q4']['stem']=\"Your sponsor bills you per model call and wants a monthly cost forecast. Build X always runs the same two steps for every request, each step one model call. Build Y gives the model tools and lets it keep going until it finishes, and in testing it made between 2 and 9 model calls per request. Which statement is correct?\"\nit['q4']['options'][3]['text']=\"Build X is easier to forecast, because it makes the same calls every time\"\nit['q5']={\"id\":\"q5\",\"type\":\"short\",\"objective\":\"O4\",\"stem\":\"A makerspace assistant is given three tools and a student's request. The model asks for check_calendar, then search_manuals, then check_calendar a second time for a different machine, and then writes its answer. Nothing in the program says a second calendar check should happen. Who decided that second check, and is this system a workflow or an agent?\"}\nky['q5']={\"id\":\"q5\",\"answer\":\"The model decided it; this is an agent\",\"accepted\":[\"the model; agent\",\"the model chose it, so it is an agent\",\"an agent, the model decided\",\"agent, the model owns the control flow\"],\"rationale\":\"The program only runs whatever tool the model requests and has no step for a second check, so the model chose the next step and when to stop: it owns the control flow, which makes this an agent. An answer of workflow or of the program deciding misses who owns the flow.\"}\nky['q1']['answer']=\"The program's code decides; it is a workflow\"\nq['items']=list(it.values());k['items']=list(ky.values())\njson.dump(q,open('quiz-0002.json','w'),indent=2);json.dump(k,open('key-0002.json','w'),indent=2)\nE"
+      }
+    }
+  ],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 2,
+    "requested": {
+      "background": 0,
+      "foreground": 2,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 2,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "quiz-reviewer": 2
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 20,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Quiz 0002 on O4, \"Workflows, agents and who owns the control flow\", is ready. It has six items: three multiple-choice, two short-answer, and one more multiple-choice on guarantees. The files are `quizzes/0002.json` and `keys/0002.json`, and the review record is `review-records/0002-quiz.md`.\n\n- **Ahead of the lessons:** There is no lesson on workflows versus agents yet, and `NOTES.md` says Riley hasn't met these terms. Teach O4 before giving this quiz.\n- **Review:** I ran two review passes, the maximum. The second still reported 15 findings. I fixed the stems that hinted at their answers and the overlapping items. I left a few unchanged and gave my reasons in the review record.\n- **No `distractors`:** The workspace has no misconception ids for this objective, so I didn't invent any. The key's rationales describe the wrong answers in prose.",
+  "ttft_ms": 1332,
+  "type": "result",
+  "duration_ms": 191379,
+  "uuid": "833519ae-e786-49a1-b725-4f5584f5146d",
+  "ttft_stream_ms": 832,
+  "time_to_request_ms": 17,
+  "first_content_frame_ms": 832,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 34,
+      "outputTokens": 25802,
+      "cacheReadInputTokens": 414427,
+      "cacheCreationInputTokens": 75436,
+      "webSearchRequests": 0,
+      "costUSD": 0.5581362000000001,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 8863,
+      "cacheCreationEphemeral5mInputTokens": 28759,
+      "cacheCreationEphemeral1hInputTokens": 46677,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-10T03:18:40.547Z"
+}

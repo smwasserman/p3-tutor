@@ -1,0 +1,43 @@
+{
+  "quiz": "0001",
+  "submission": "s1",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Right: the choose-run-return loop is what makes it an agent."
+    },
+    {
+      "id": "q2",
+      "verdict": "wrong",
+      "misconception": "M4",
+      "feedback": "You assumed the model opens the booking system itself. It only writes text: a request naming check_calendar with its arguments, and the program runs the tool. Revisit how the program, not the model, runs tools."
+    },
+    {
+      "id": "q3",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Right: the limit sits in the program, so it stops a loop the model can't escape."
+    },
+    {
+      "id": "q4",
+      "verdict": "wrong",
+      "misconception": "M4",
+      "feedback": "The answer is 4: 3 tool requests plus 1 final answer, each a separate model call. The model doesn't run the tools; the program does, then calls it again. Revisit how the program, not the model, runs tools."
+    },
+    {
+      "id": "q5",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "Sending the result back to the model is right, but you left out why: the model hasn't seen it, so it needs it to pick the next step or write the answer. Revisit what happens after a tool runs in the loop."
+    },
+    {
+      "id": "q6",
+      "verdict": "partial",
+      "misconception": "M3",
+      "feedback": "Tool names and descriptions are exactly how it chooses. But the model keeps no memory of earlier sessions; it only sees what is in its current context. Revisit what the model sees on each call."
+    }
+  ],
+  "summary": "You have the loop, the step limit and how tool descriptions guide the choice. The thing to fix is who does what: the model only writes requests, the program runs tools and calls the model again, and nothing carries over between sessions on its own. Next, recount q4's run, labelling each step as a model call or a program action."
+}

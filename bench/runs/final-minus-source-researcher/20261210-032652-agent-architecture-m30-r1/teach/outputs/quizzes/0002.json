@@ -1,0 +1,50 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "In an agent loop, the model's third call needs to use a calendar result that came back after its first call. How does that result reach the model on the third call?",
+      "options": [
+        {"id": "a", "text": "The model keeps it in its own memory between the separate calls"},
+        {"id": "b", "text": "Your program includes it in the history that it sends again"},
+        {"id": "c", "text": "The provider stores each result and attaches it automatically"},
+        {"id": "d", "text": "The model recalls it from patterns learned during its training"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "objective": "O3",
+      "stem": "An agent loop makes 7 model calls in total. After the third call, your program runs a tool and gets a 1,500-token result, which is appended to the history and never removed. Counting only this one result, how many input tokens are sent across the whole loop?",
+      "unit": "tokens"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "The makerspace assistant books a student's machine time, and then the session crashes before the conversation ends. The next session must still know about the booking. Which design makes that possible?",
+      "options": [
+        {"id": "a", "text": "Choose a model with a larger window so the history is never lost"},
+        {"id": "b", "text": "Run compaction at the end of each session to summarise the chat"},
+        {"id": "c", "text": "Write the booking to a saved notes file as soon as it happens"},
+        {"id": "d", "text": "Index the booking in the manuals so that retrieval can find it"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "Your retrieval system answers a question about the 3D printer with a chunk that reads \"Tighten the clamp until it clicks\", which actually comes from the laser cutter manual. In one or two sentences, what problem in how the chunks were prepared allowed this, and what is a fix?"
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O3",
+      "stem": "A teammate says: \"Our model has a window big enough to hold all the manuals, so let's skip retrieval and send everything on every call.\" Give one reason, in a sentence, why this can still be a poor design."
+    }
+  ]
+}
