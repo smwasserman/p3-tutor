@@ -36,7 +36,7 @@ In `c2-review` you put reviewers on teach, quiz and grade.
 Which loop earned its cost and which did not?
 For each of the two, give what it cost in tokens against `c1-skills` and one thing its reviewer caught, or say that it caught nothing.
 
-TODO: your answer to prompt 2.
+The grade review loop earned its cost, while the quiz loop did not. Grade rose from 344.6k tokens in `c1-skills` to 889.4k in `c2-review`, and its reviewer caught a wrong reread pointer on s1 q6 plus a summary contradiction in s2, moving every Feedback rating to 5. Quiz jumped from 139.4k to 677.9k tokens. It balanced option lengths in q3, yet its pass 1 edit left q2 option c as the only "A workflow" choice and key agreement fell to 0.75.
 
 ---
 
