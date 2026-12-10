@@ -12,17 +12,19 @@ Keep every heading as it is, because `p3 check` reads them, and add a round by c
 
 ### Round 1
 
-**Run:** TODO
+**Run:** bench/runs/c2-review/20261210-010337-agent-architecture-m30-r1 (teach)
 
 **My thoughts:**
 
-TODO
+Planning is still the weakest part of the teach job. In this lesson, the section times add up to 35 minutes, yet the length ratio only reaches 0.70, so the page promises more time than its words fill. On top of that, the review record in 0001-lesson.md logged 21 findings on pass 1 and 18 more on pass 2, including moving the TL;DR, defining terms before use, and fixing a contradiction about where training status lives.
+
+Trying to plan, budget section lengths, and write all the HTML in one context leaves too much cleanup for the reviewer and ran teach cost up to 1.81M tokens. Splitting out a lesson planner subagent first should lock down the outline, word budgets, and key terms before writing starts.
 
 **What changed:**
 
-- Kind: TODO
-- Files: TODO
-- Why: TODO
+- Kind: new subagent
+- Files: tutor/.claude/agents/lesson-planner.md, tutor/.claude/skills/teach/SKILL.md
+- Why: The lesson's section times added up to 35 minutes against a 0.70 length ratio and the lesson reviewer still logged 21 and 18 findings, so a lesson-planner subagent now writes drafts/plan-NNNN.md before any writing (the win, sections with word budgets that add up to the minutes x 150 words, every term with where it is defined, examples, practice, out-of-scope details and sources), and the teach skill writes the draft to that plan before its review loop.
 
 ### Round 2
 
