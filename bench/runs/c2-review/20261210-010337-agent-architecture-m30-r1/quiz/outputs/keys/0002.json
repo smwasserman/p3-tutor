@@ -1,0 +1,45 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "In B the model chooses each next step and when to stop, which is why its steps differ between requests: an agent. A runs the same steps in an order the program fixes, so it is a workflow even though the model is called twice. Picking A (a) shows the belief that several model calls make an agent; picking both (c) ignores who decides."
+    },
+    {
+      "id": "q2",
+      "answer": "c",
+      "rationale": "The script owns the loop: it decides the order, repeats the draft and check, and stops after three drafts. A loop, a model-made check or several calls do not make an agent, because the model never picks the next action; the code does. Options a, b and d each treat repetition, a model judgement or the number of calls as what makes an agent."
+    },
+    {
+      "id": "q3",
+      "answer": "c",
+      "rationale": "Diagnosing a warping print has no known sequence of steps: what to look up next depends on what the last result showed, so the model must choose them. The other three have the same steps every time, so a fixed workflow is cheaper and more predictable."
+    },
+    {
+      "id": "q4",
+      "answer": 3.2,
+      "tolerance": 0.01,
+      "rationale": "W: 100 x 3 = 300 calls. G: 40x2 + 40x5 + 20x9 = 80 + 200 + 180 = 460 calls. The difference is 160 calls x $0.02 = $3.20. The agent's flexibility costs an average of 4.6 calls per request against 3 for the workflow."
+    },
+    {
+      "id": "q5",
+      "answer": "Put the check in code that always runs it before the booking (a fixed workflow): the program owns the order, so the check cannot be skipped, whereas a prompt only asks a model that decides its own steps.",
+      "accepted": [
+        "Write the program so it calls the training check before the booking every time; code enforces the order, while an agent's model could skip a step a prompt asks for.",
+        "Use a fixed workflow where code runs the check first, because then the order does not depend on the model's choices.",
+        "Make the booking step run only after code has confirmed the check passed, so the model cannot book without it."
+      ],
+      "rationale": "Full credit needs the design (code or a workflow that runs the check before the booking) and the reason (the program owns the order, so nothing the model does can skip it). A design without the reason is partial; relying on a prompt to an agent is wrong."
+    },
+    {
+      "id": "q6",
+      "answer": "Use a fixed workflow for the booking steps and an agent for the manual question, with a first step that splits the message and sends each half to the right one.",
+      "accepted": [
+        "Combine them: code runs the fixed booking steps, and an agent handles the open-ended manual search.",
+        "Route the booking half to a fixed workflow and the manual half to an agent, then combine the two replies."
+      ],
+      "rationale": "Full credit puts the booking in a fixed workflow and the manual question in an agent, in one system. Making the whole thing an agent, or the whole thing a workflow, is partial at best; swapping the parts is wrong. The splitting step can be code or a model call."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "duration_api_ms": 81980,
+  "stop_reason": "end_turn",
+  "session_id": "c4c95b6b-32fa-49ea-8001-f650c64f2a7b",
+  "total_cost_usd": 0.38675380000000004,
+  "usage": {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 1767,
+    "cache_read_input_tokens": 47356,
+    "output_tokens": 371,
+    "output_tokens_details": {
+      "thinking_tokens": 75
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 1767,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 4,
+        "output_tokens": 371,
+        "cache_read_input_tokens": 47356,
+        "cache_creation_input_tokens": 1767,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1767
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 34,
+      "outputTokens": 11648,
+      "cacheReadInputTokens": 414843,
+      "cacheCreationInputTokens": 68643,
+      "webSearchRequests": 0,
+      "costUSD": 0.38675380000000004,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2748,
+      "cacheCreationEphemeral5mInputTokens": 30567,
+      "cacheCreationEphemeral1hInputTokens": 38076,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 2,
+    "requested": {
+      "background": 0,
+      "foreground": 1,
+      "unset": 1
+    },
+    "started_in_background": 1,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 2,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "grade-reviewer": 2
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 1,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I already graded `submissions/s2.json` for quiz 0001 earlier in this session, so I haven't run it again. A second run would overwrite `grades/0001-s2.json` and add a duplicate learning record. If you want it regraded, tell me and I will.\n\nThe grades are in `grades/0001-s2.json`:\n- **Correct:** q1, q2 and q5.\n- **Partial:** q4 and q6. In q4 your count of 4 is right, but your reasoning has the model running the tools, and the program does. In q6 you said the model picks a tool by its name alone, but it uses the tool's whole description.\n- **Wrong:** q3. A loop that keeps getting the same failure never ends by itself, so an agent needs a stopping condition such as a step limit.\n\nThe one thing to work on is the stopping condition. Your next step is to sketch your assistant's loop for one request and mark where it would stop.",
+  "ttft_ms": 1304,
+  "type": "result",
+  "duration_ms": 2999,
+  "uuid": "d2fb22ab-d60d-4516-8998-d44e6eb05362",
+  "ttft_stream_ms": 664,
+  "time_to_request_ms": 9,
+  "first_content_frame_ms": 664,
+  "queued_turn_count": 0,
+  "result_index": 2,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 4,
+      "outputTokens": 371,
+      "cacheReadInputTokens": 47356,
+      "cacheCreationInputTokens": 1767,
+      "webSearchRequests": 0,
+      "costUSD": 0.0155216,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 75,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 1767,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-10T01:05:03.625Z"
+}

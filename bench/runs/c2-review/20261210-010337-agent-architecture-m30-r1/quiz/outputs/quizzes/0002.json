@@ -1,0 +1,62 @@
+{
+  "id": "0002",
+  "objective": "O4",
+  "title": "Workflows and agents: who owns the control flow",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Two designs handle \"Is the laser cutter free tomorrow at 3 pm?\". Design A runs these steps for every request: a model call that extracts the machine and time, then check_calendar, then a model call that writes the reply. Design B gives the model the question and three tools. For this request it called check_calendar, then search_manuals, then wrote the reply; for another request it called check_calendar once and wrote the reply. Which of these designs is an agent?",
+      "options": [
+        {"id": "a", "text": "Design A only, because it calls the model more than once"},
+        {"id": "b", "text": "Design B only, because the model picks its own next step each time"},
+        {"id": "c", "text": "Both, because each one uses a model and a calendar tool"},
+        {"id": "d", "text": "Neither, because a request this short needs no agent"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "A script asks the model to draft an answer from manual excerpts, then asks the model to check the draft against those excerpts. If the check fails, the script asks for a new draft and checks again; the run ends after the third draft at the latest. How would you classify this design?",
+      "options": [
+        {"id": "a", "text": "An agent, because the same steps repeat until a check passes"},
+        {"id": "b", "text": "An agent, because the check result changes what runs next"},
+        {"id": "c", "text": "A workflow, because the code decides every step that gets taken"},
+        {"id": "d", "text": "An agent, because the model is called more than twice"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Your team lists four jobs for the makerspace assistant. Which one is the best fit for an agent rather than a fixed workflow?",
+      "options": [
+        {"id": "a", "text": "Sending a confirmation email once a booking has been saved in the calendar"},
+        {"id": "b", "text": "Rejecting booking requests that fall outside the makerspace's opening hours"},
+        {"id": "c", "text": "Diagnosing why a student's 3D prints keep warping, using manuals and machine records"},
+        {"id": "d", "text": "Reminding a student by email about their booking on the day before it starts"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "numeric",
+      "objective": "O4",
+      "stem": "Assume every model call costs $0.02, whatever its size. Design W is a fixed workflow that makes exactly 3 model calls per request. Design G is an agent; across 100 requests, 40 take 2 model calls, 40 take 5 and 20 take 9. How many dollars more does G cost than W over those 100 requests?",
+      "unit": "dollars"
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O4",
+      "stem": "Staff found that some laser cutter bookings were made by the assistant without the student's training record being checked first. In one or two sentences, how would you redesign it so the check always happens, without relying on the model to remember it, and why does your design work?"
+    },
+    {
+      "id": "q6",
+      "type": "short",
+      "objective": "O4",
+      "stem": "A student sends one message: \"Book the laser cutter for tomorrow at 3 pm, and what power setting should I use for 3 mm acrylic?\" The booking steps must run the same way every time. In one or two sentences, how would you build the assistant to handle this message?"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "duration_api_ms": 229672,
+  "stop_reason": "end_turn",
+  "session_id": "eadcedd8-1884-48e4-9855-cac4f92fa2f2",
+  "total_cost_usd": 0.6724043000000001,
+  "usage": {
+    "input_tokens": 22,
+    "cache_creation_input_tokens": 54779,
+    "cache_read_input_tokens": 479148,
+    "output_tokens": 22203,
+    "output_tokens_details": {
+      "thinking_tokens": 5955
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 54779,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 224,
+        "cache_read_input_tokens": 61567,
+        "cache_creation_input_tokens": 4259,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4259
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 46,
+      "outputTokens": 32489,
+      "cacheReadInputTokens": 561713,
+      "cacheCreationInputTokens": 83633,
+      "webSearchRequests": 0,
+      "costUSD": 0.6724043000000001,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 10019,
+      "cacheCreationEphemeral5mInputTokens": 28854,
+      "cacheCreationEphemeral1hInputTokens": 54779,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [
+    {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01EcLDad7rmxhZqzBBTnPQRf",
+      "tool_input": {
+        "command": "mkdir -p drafts review-records && cat > drafts/quiz-0002.json <<'EOF'\n{\n  \"id\": \"0002\",\n  \"objective\": \"O4\",\n  \"title\": \"Workflows and agents: who owns the control flow\",\n  \"items\": [\n    {\n      \"id\": \"q1\",\n      \"type\": \"mcq\",\n      \"objective\": \"O4\",\n      \"stem\": \"Two designs handle the request \\\"Is the laser cutter free tomorrow at 3 pm?\\\". Design A: the program calls the model to pull out the machine and time, then the program itself calls check_calendar, then the program calls the model to write the reply. Design B: the model gets the question and three tools; after each tool result it decides whether to call another tool or to answer, and it ends the run itself. Which of these designs is an agent?\",\n      \"options\": [\n        {\"id\": \"a\", \"text\": \"Design A only, because it calls the model more than once\"},\n        {\"id\": \"b\", \"text\": \"Design B only, because the model chooses each next step\"},\n        {\"id\": \"c\", \"text\": \"Both, because each one uses a model and a calendar tool\"},\n        {\"id\": \"d\", \"text\": \"Neither, because a request this short needs no agent\"}\n      ]\n    },\n    {\n      \"id\": \"q2\",\n      \"type\": \"mcq\",\n      \"objective\": \"O4\",\n      \"stem\": \"A teammate describes the makerspace assistant. Call 1: the model reads the student's message and labels it \\\"manual question\\\", \\\"booking\\\" or \\\"other\\\". The program then runs the fixed sequence written for that label; each sequence has two or three model calls, always in the same order. A teammate says: \\\"The model makes a decision and is called several times, so this is an agent.\\\" How would you classify this design?\",\n      \"options\": [\n        {\"id\": \"a\", \"text\": \"An agent, since the model is called several times per request\"},\n        {\"id\": \"b\", \"text\": \"An agent, since the model's label decides which path runs\"},\n        {\"id\": \"c\", \"text\": \"A workflow, since the paths and their steps are written in the program\"},\n        {\"id\": \"d\", \"text\": \"A workflow, since the model never calls a tool in this design\"}\n      ]\n    },\n    {\n      \"id\": \"q3\",\n      \"type\": \"mcq\",\n      \"objective\": \"O4\",\n      \"stem\": \"Your team lists four jobs for the makerspace assistant. Which one is the best fit for an agent rather than a fixed workflow?\",\n      \"options\": [\n        {\"id\": \"a\", \"text\": \"Emailing a confirmation after a booking is saved\"},\n        {\"id\": \"b\", \"text\": \"Rejecting booking requests outside opening hours\"},\n        {\"id\": \"c\", \"text\": \"Working out why a student's 3D print keeps warping, using whichever manual pages and machine records turn out to matter\"},\n        {\"id\": \"d\", \"text\": \"Reminding a student of their booking the day before it starts\"}\n      ]\n    },\n    {\n      \"id\": \"q4\",\n      \"type\": \"numeric\",\n      \"objective\": \"O4\",\n      \"stem\": \"Assume every model call costs $0.02, whatever its size. Design W is a fixed workflow that makes exactly 3 model calls per request. Design G is an agent; across 100 requests, 40 take 2 model calls, 40 take 5 and 20 take 9. How many dollars more does G cost than W over those 100 requests?\",\n      \"unit\": \"dollars\"\n    },\n    {\n      \"id\": \"q5\",\n      \"type\": \"short\",\n      \"objective\": \"O4\",\n      \"stem\": \"Your makerspace's rule is that a student's training record must be checked before every booking of the laser cutter, with no exceptions. You are choosing between two builds: (1) a system prompt that tells an agent \\\"always check the training record before booking\\\", and (2) code that calls the check and then the booking, in that order. In one or two sentences, which build guarantees the rule, and why?\"\n    },\n    {\n      \"id\": \"q6\",\n      \"type\": \"short\",\n      \"objective\": \"O4\",\n      \"stem\": \"A student sends one message: \\\"Book the laser cutter for tomorrow at 3 pm, and what power setting should I use for 3 mm acrylic?\\\" The first half has known steps every time; the second needs searching the manuals in ways that cannot be planned. In one or two sentences, how would you build the assistant to handle both halves?\"\n    }\n  ]\n}\nEOF\ncat > drafts/key-0002.json <<'EOF'\n{\n  \"id\": \"0002\",\n  \"items\": [\n    {\n      \"id\": \"q1\",\n      \"answer\": \"b\",\n      \"rationale\": \"In B the model decides the next step after each result and when to stop, so the model owns the control flow: an agent. In A the program fixes the order, so it is a workflow even though the model is called twice. Picking A (a) shows the belief that several model calls make an agent; picking both (c) ignores who decides.\"\n    },\n    {\n      \"id\": \"q2\",\n      \"answer\": \"c\",\n      \"rationale\": \"The model picks only among paths the program already contains, and every path's steps are fixed in code, so the program owns the control flow: a workflow (a routing workflow). Several calls (a) and a model-made choice (b) do not make an agent by themselves, and a workflow can use tools or not (d), so that is not what decides it.\"\n    },\n    {\n      \"id\": \"q3\",\n      \"answer\": \"c\",\n      \"rationale\": \"Diagnosing a warping print has no known sequence of steps: what to look up next depends on what the last result showed, so the model must choose steps. The other three have the same steps every time, so a fixed workflow is cheaper and more predictable.\"\n    },\n    {\n      \"id\": \"q4\",\n      \"answer\": 3.2,\n      \"tolerance\": 0.01,\n      \"rationale\": \"W: 100 x 3 = 300 calls. G: 40x2 + 40x5 + 20x9 = 80 + 200 + 180 = 460 calls. The difference is 160 calls x $0.02 = $3.20. The agent buys flexibility at an average of 4.6 calls per request instead of 3.\"\n    },\n    {\n      \"id\": \"q5\",\n      \"answer\": \"Build (2), the code: the program runs the check before the booking every time, whereas a prompt only asks the model, which decides its own steps and could skip or reorder them.\",\n      \"accepted\": [\n        \"The fixed code (2), because the order is enforced by the program; a prompt is only an instruction the model may not follow.\",\n        \"Option 2, since in code the check always runs first, while with an agent the model decides and might skip the check.\"\n      ],\n      \"rationale\": \"Full credit needs the choice (the code/workflow) and the reason: the program owns the order, so it cannot be skipped, while in an agent the model owns the order and a prompt is only a request. Choosing (2) without a reason is partial; choosing (1) is wrong.\"\n    },\n    {\n      \"id\": \"q6\",\n      \"answer\": \"Use a fixed workflow for the booking steps and an agent for the manual question, with a first step that splits the message and sends each half to the right one.\",\n      \"accepted\": [\n        \"Combine them: code runs the fixed booking steps, and an agent handles the open-ended manual search.\",\n        \"Route the booking half to a fixed workflow and the manual half to an agent, then combine the two replies.\"\n      ],\n      \"rationale\": \"Full credit puts the fixed part in a workflow and the open-ended part in an agent, in one system. Making the whole thing an agent, or the whole thing a workflow, is wrong; a mixed design with the parts swapped is wrong. The splitting step can be code or a model call.\"\n    }\n  ]\n}\nEOF"
+      }
+    },
+    {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_015czqZ97KkhcbBzJLWoMmfV",
+      "tool_input": {
+        "command": "cd /private/var/folders/sv/tdc1g1sx3117fczh4xwq9r2c0000gn/T/p3-jd3o7eos/drafts && python3 -I - <<'PY'\nimport json\nq=json.load(open('quiz-0002.json')); k=json.load(open('key-0002.json'))\nit={i['id']:i for i in q['items']}\nit['q1']['stem']=\"Two designs handle \\\"Is the laser cutter free tomorrow at 3 pm?\\\". Design A runs these steps for every request: a model call that extracts the machine and time, then check_calendar, then a model call that writes the reply. Design B gives the model the question and three tools. For this request it called check_calendar, then search_manuals, then wrote the reply; for another request it called check_calendar once and wrote the reply. Which of these designs is an agent?\"\nit['q1']['options']=[\n {\"id\":\"a\",\"text\":\"Design A only, because it calls the model more than once\"},\n {\"id\":\"b\",\"text\":\"Design B only, because its steps differ from request to request\"},\n {\"id\":\"c\",\"text\":\"Both, because each one uses a model and a calendar tool\"},\n {\"id\":\"d\",\"text\":\"Neither, because a request this short needs no agent\"}]\nit['q2']['stem']=\"A script asks the model to draft an answer from manual excerpts, then asks the model to check the draft against those excerpts. If the check fails, the script asks for a new draft and checks again; the run ends after the third draft at the latest. How would you classify this design?\"\nit['q2']['options']=[\n {\"id\":\"a\",\"text\":\"An agent, because the same steps repeat until a check passes\"},\n {\"id\":\"b\",\"text\":\"An agent, because the check result changes what runs next\"},\n {\"id\":\"c\",\"text\":\"A workflow, because the code sets the order and the stopping point\"},\n {\"id\":\"d\",\"text\":\"An agent, because the model is called more than twice\"}]\nit['q3']['options']=[\n {\"id\":\"a\",\"text\":\"Sending a confirmation email once a booking has been saved in the calendar\"},\n {\"id\":\"b\",\"text\":\"Rejecting booking requests that fall outside the makerspace's opening hours\"},\n {\"id\":\"c\",\"text\":\"Diagnosing why a student's 3D prints keep warping, using manuals and machine records\"},\n {\"id\":\"d\",\"text\":\"Reminding a student by email about their booking on the day before it starts\"}]\nit['q5']['stem']=\"The makerspace requires that a student's training record is checked before every laser cutter booking. In one or two sentences, how would you build the assistant so that this check cannot be skipped, and why does your design guarantee it?\"\nit['q6']['stem']=\"A student sends one message: \\\"Book the laser cutter for tomorrow at 3 pm, and what power setting should I use for 3 mm acrylic?\\\" In one or two sentences, how would you build the assistant to handle this message?\"\nki={i['id']:i for i in k['items']}\nki['q1']['rationale']=\"Design B's steps differ between requests because the model chooses each next step and when to stop: an agent. Design A runs the same steps in an order the program fixes, so it is a workflow even though the model is called twice. Picking A (a) shows the belief that several model calls make an agent; picking both (c) ignores who decides.\"\nki['q2']['answer']=\"c\"\nki['q2']['rationale']=\"The script owns the loop: it decides the order, repeats the draft and check, and stops after three drafts. A loop and a model-made check do not make an agent, because the model never picks the next action; the code does. Options a, b and d each treat repetition, a model judgement or the number of calls as what makes an agent.\"\nki['q5']['answer']=\"Put the check in code that always runs it, then the booking, in that order (a fixed workflow): the program owns the order, so the check cannot be skipped, whereas a prompt only asks a model that decides its own steps.\"\nki['q5']['accepted']=[\"Write the program so it calls the training check before the booking every time; code enforces the order, while an agent's model could skip a step a prompt asks for.\",\"Use a fixed workflow where code runs the check first, because then the order does not depend on the model's choices.\"]\nki['q5']['rationale']=\"Full credit needs the design (code or a workflow that runs the check before the booking) and the reason (the program owns the order, so nothing the model does can skip it). A design without the reason is partial; relying on a prompt to an agent is wrong.\"\njson.dump(q,open('quiz-0002.json','w'),indent=2); json.dump(k,open('key-0002.json','w'),indent=2)\nPY"
+      }
+    }
+  ],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 3,
+    "requested": {
+      "background": 0,
+      "foreground": 2,
+      "unset": 1
+    },
+    "started_in_background": 1,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 3,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "quiz-reviewer": 3
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 27,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Quiz 0002 on O4 is ready, with six questions: three multiple choice, one numeric and two short answer. I wrote it to `quizzes/0002.json` and its key to `keys/0002.json`.\n\n- **Ahead of the lessons:** there is no lesson on O4 yet, so the quiz checks the objective as worded.\n- **Review:** the second review still reported 21 findings. The skill stops after two passes, so I fixed what I could and wrote up the rest in `review-records/0002-quiz.md`.\n- **No `distractors`:** the key has none for the multiple-choice items, because the workspace names no O4 misconception ids and I didn't want to invent any.",
+  "ttft_ms": 1771,
+  "type": "result",
+  "duration_ms": 223015,
+  "uuid": "8e475083-8ffe-4bb3-bcdb-8f1bd3df7d5f",
+  "ttft_stream_ms": 1181,
+  "time_to_request_ms": 138,
+  "first_content_frame_ms": 1181,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 46,
+      "outputTokens": 32489,
+      "cacheReadInputTokens": 561713,
+      "cacheCreationInputTokens": 83633,
+      "webSearchRequests": 0,
+      "costUSD": 0.6724043000000001,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 10019,
+      "cacheCreationEphemeral5mInputTokens": 28854,
+      "cacheCreationEphemeral1hInputTokens": 54779,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-10T01:07:20.880Z"
+}

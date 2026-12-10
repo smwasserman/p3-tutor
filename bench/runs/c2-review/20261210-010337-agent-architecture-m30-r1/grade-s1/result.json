@@ -1,0 +1,111 @@
+{
+  "duration_api_ms": 74461,
+  "stop_reason": "end_turn",
+  "session_id": "ed6e9704-cbf4-4625-86de-0e81ff01786f",
+  "total_cost_usd": 0.3438006,
+  "usage": {
+    "input_tokens": 8,
+    "cache_creation_input_tokens": 5375,
+    "cache_read_input_tokens": 124541,
+    "output_tokens": 3372,
+    "output_tokens_details": {
+      "thinking_tokens": 97
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5375,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 482,
+        "cache_read_input_tokens": 43031,
+        "cache_creation_input_tokens": 2651,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2651
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 30,
+      "outputTokens": 10449,
+      "cacheReadInputTokens": 321656,
+      "cacheCreationInputTokens": 62053,
+      "webSearchRequests": 0,
+      "costUSD": 0.3438006,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2258,
+      "cacheCreationEphemeral5mInputTokens": 27418,
+      "cacheCreationEphemeral1hInputTokens": 34635,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "origin": {
+    "kind": "task-notification",
+    "producer": "session-task",
+    "runId": "0mxgut5c4-f31d5b08"
+  },
+  "subagent_stats": {
+    "spawned": 2,
+    "requested": {
+      "background": 0,
+      "foreground": 1,
+      "unset": 1
+    },
+    "started_in_background": 1,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 2,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "grade-reviewer": 2
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 8,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I graded submission s1 for quiz 0001 and wrote the grades to `grades/0001-s1.json`. Two of the six answers are correct, two are partial and two are wrong.\n\n- **q1 and q3, correct:** you know a loop is what makes a system an agent, and that a repeating loop needs a stopping condition.\n- **q2, wrong:** you said the model reads the calendar itself. The model only outputs a request naming the tool and its arguments, and the program runs it.\n- **q4, wrong:** you said 1 model call. The program runs the tools, and the model is called once per input (the question plus three tool results), so the answer is 4.\n- **q5, partial:** the result goes back to the model, but you left out why. The model needs it to choose its next step or write the final answer.\n- **q6, partial:** the model picks a tool from the names and descriptions it is sent. It does not remember earlier choices on its own.\n\nThe one thing to work on is who does what in a loop step: the model only requests a tool, and the program runs it. As a next step, trace one request on paper and mark each step as \"model call\" or \"program action\".\n\nThe grade reviewer ran twice and flagged two things each time (feedback length, summary shape, a reread pointer). I fixed all of them, and the review record is in `review-records/0001-s1-grade.md`. I also added a learning record (`learning-records/0003-model-requests-program-runs.md`) and updated `NOTES.md`. Submission s2 is still ungraded.",
+  "ttft_ms": 1376,
+  "type": "result",
+  "duration_ms": 42756,
+  "uuid": "bf89828a-1a50-4526-a986-c01218306eab",
+  "ttft_stream_ms": 805,
+  "time_to_request_ms": 41,
+  "first_content_frame_ms": 805,
+  "queued_turn_count": 0,
+  "result_index": 1,
+  "model_usage_since_last_result": {},
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-10T01:04:51.532Z"
+}

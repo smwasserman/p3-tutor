@@ -1,0 +1,43 @@
+{
+  "quiz": "0001",
+  "submission": "s1",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: the loop is what makes it an agent."
+    },
+    {
+      "id": "q2",
+      "verdict": "wrong",
+      "misconception": "M4",
+      "feedback": "You picked the model reading the calendar itself. The model only outputs a request naming the tool and its arguments; the program runs it. Reread the part of the agent loop session on who runs a tool."
+    },
+    {
+      "id": "q3",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: a repeating loop needs a stopping condition, not more context or a harder push."
+    },
+    {
+      "id": "q4",
+      "verdict": "wrong",
+      "misconception": "M4",
+      "feedback": "You said 1, with the model running the three tools itself. The program runs the tools; the model is called once per input: the question plus three results, so 4. Reread the loop trace in the agent loop session."
+    },
+    {
+      "id": "q5",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "Right that the result goes back to the model. Missing the why: so the model can use it to pick its next step or write the final answer. Reread the part of the agent loop session on feeding results back."
+    },
+    {
+      "id": "q6",
+      "verdict": "partial",
+      "misconception": "M3",
+      "feedback": "Right that it picks from the tool names and descriptions it is sent. Wrong that it remembers past choices on its own; a model keeps nothing between sessions unless the program supplies it. Reread the part on tool descriptions."
+    }
+  ],
+  "summary": "You have the agent loop and the need for a stopping condition, and you know the model picks tools from descriptions. The thing to fix is who does what: the model only requests a tool and the program runs it, and the model remembers nothing by itself. Next, trace one request on paper, marking each step as 'model call' or 'program action'."
+}

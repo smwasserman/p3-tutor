@@ -1,0 +1,32 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "The model keeps no state between calls or sessions; only text the program puts in the window is available, so unsaved chat is gone. Picking a, c or d shows the belief that the model itself remembers."
+    },
+    {
+      "id": "q2",
+      "answer": "b",
+      "rationale": "The whole context is resent on every call, so the fourth call reads the fixed part plus all earlier results; it grows with each step."
+    },
+    {
+      "id": "q3",
+      "answer": "It costs tokens on every call, and a long context can reduce the model's accuracy (context rot).",
+      "accepted": ["cost and context rot", "expensive because it is re-read each call, and accuracy drops with more text", "it is paid for on every call and recall gets worse with long contexts"],
+      "rationale": "Two reasons: the manuals are re-read and paid for on every call, and more tokens can degrade recall even if everything fits. 'It will not fit' alone is not enough."
+    },
+    {
+      "id": "q4",
+      "answer": "a",
+      "rationale": "A student's own stated constraint is small, useful next time and available nowhere else. The calendar goes stale, manual text can be searched again, and full transcripts are bulky."
+    },
+    {
+      "id": "q5",
+      "answer": "The model calls a search tool with a query, the program returns the matching passage from the manual store, and that passage is added to the context.",
+      "accepted": ["it searches the manual with a tool and only the relevant page is added to the context", "a search tool fetches the page and the result goes into the context"],
+      "rationale": "Retrieval is a tool call: the model requests a search, the program runs it against the stored manuals, and the returned passage becomes part of the next call's context."
+    }
+  ]
+}

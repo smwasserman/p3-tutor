@@ -63,7 +63,7 @@ Next I want to add a lesson reviewer subagent. Looking at this teach run, the le
 
 ## Major review
 
-**Run:** bench/runs/c2-review/TODO
+**Run:** bench/runs/c2-review/20261210-010337-agent-architecture-m30-r1
 
 **Live tries:**
 
@@ -73,79 +73,79 @@ TODO
 
 #### Technical correctness and facts
 
-Rating: TODO
+Rating: 5
 
-TODO
+All six O3 facts are accurate with zero misconceptions and zero dead links, and the reviewer fixed a contradiction about where training status lives.
 
 #### Pedagogy
 
-Rating: TODO
+Rating: 5
 
-TODO
+The lesson reviewer caught the missing TL;DR at the start, defined terms like compaction and attention budget before use, and tightened the practice exercise.
 
 #### Alignment with the learning goal
 
-Rating: TODO
+Rating: 5
 
-TODO
+Judge level fit rose to 5 after the reviewer trimmed extra API details and kept the whole lesson grounded in the makerspace assistant.
 
 #### Overall quality
 
-Rating: TODO
+Rating: 4
 
-TODO
+The finished lesson reads well, though length ratio dipped from 0.80 to 0.70 and two review passes pushed teach cost up to 1.81M tokens.
 
 ### Quiz
 
 #### Difficulty
 
-Rating: TODO
+Rating: 4
 
-TODO
+Mixes three multiple choice items, one numeric budget question, and two short answers at a solid level, even though q4 tripped one solver on arithmetic.
 
 #### Coverage of the lesson's core
 
-Rating: TODO
+Rating: 5
 
-TODO
+Covers every major O4 angle across q1 through q6, from control flow and loops to cost, mandatory checks, and hybrid designs.
 
 #### Wording and possible misreadings
 
-Rating: TODO
+Rating: 3
 
-TODO
+Option lengths in q3 are now balanced, which fixes my c1-skills complaint, but pass 1 turned q2 option c into the only "A workflow" choice after rewriting option d as "An agent".
 
 #### Writing quality
 
-Rating: TODO
+Rating: 4
 
-TODO
+The stems and key rationales are clear, and q5 and q6 are fair short answers, yet the reviewer still flagged 21 items on pass 2 without catching the imbalance it created in q2.
 
 #### Alignment with the learning goal
 
-Rating: TODO
+Rating: 5
 
-TODO
+Every item tests O4 directly and stays tied to the makerspace assistant mission.
 
 ### Feedback
 
 #### Useful
 
-Rating: TODO
+Rating: 5
 
-TODO
+Every wrong and partial item across s1 and s2 now includes a reread or revisit pointer, and the reviewer caught a bad pointer in s1 q6 plus nonexistent section names in s2.
 
 #### Explains enough
 
-Rating: TODO
+Rating: 5
 
-TODO
+Each wrong or partial reply names what worked, what went wrong, and why, catching every true misconception while the reviewer removed a summary contradiction in s2.
 
 #### Personalized to how I like things explained
 
-Rating: TODO
+Rating: 5
 
-TODO
+Correct items stay to a single direct line, summaries no longer leak internal ids, and the tone matches PREFERENCES.md without fluff.
 
 ### Compared with the previous step
 
@@ -153,4 +153,4 @@ TODO
 
 ### What the next step should fix
 
-TODO
+The lesson and grade reviewers fixed the issues from my c1-skills review, including missing reread pointers in s1 q5 and s2 q4, leaked ids, and extra API noise in the lesson. However, revising a whole lesson inside one long context pushed teach cost from 749k to 1.81M tokens while length ratio dropped to 0.70 and pass 2 still listed 18 findings. Splitting teach across subagents in c3-split should keep each step focused so the lesson hits its target length without burning that many tokens. On the quiz side, q2 ended up with option c as the only "A workflow" answer after pass 1 changed option d to "An agent", so the quiz reviewer needs a tighter checklist that stops flagging 20 items a pass and avoids breaking option balance.

@@ -1,0 +1,55 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A student ends a chat with the makerspace assistant on Monday and opens a new chat on Thursday. Nothing was saved anywhere. What does the model have available about Monday's chat in the Thursday session?",
+      "options": [
+        {"id": "a", "text": "A summary it wrote itself, kept inside the model between sessions"},
+        {"id": "b", "text": "Nothing, because Thursday's context window starts without that chat"},
+        {"id": "c", "text": "The whole chat, because the model remembers every user it served"},
+        {"id": "d", "text": "Only the facts it judged important enough to keep from Monday"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "In one request, the assistant makes four model calls. Every tool result is about the same size, and none is ever removed from the context. Compared with the first call, roughly how does the amount of text the fourth call has to read change?",
+      "options": [
+        {"id": "a", "text": "It is about the same, since the model only reads the newest text"},
+        {"id": "b", "text": "It is much larger, since the fourth call re-reads all earlier text"},
+        {"id": "c", "text": "It is smaller, since earlier results are dropped once they are used"},
+        {"id": "d", "text": "It is exactly double, since each call adds one question to read"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "objective": "O3",
+      "stem": "Your sponsor asks why you cannot simply buy a model with a huge context window and paste all the machine manuals into every request. Give two reasons in one or two sentences."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Which of these is the best fit for a saved note that the assistant loads at the start of a later session?",
+      "options": [
+        {"id": "a", "text": "A student asked not to be booked on Fridays because of a part-time job"},
+        {"id": "b", "text": "The free time slots on the 3D printer calendar as seen last week"},
+        {"id": "c", "text": "The chapter of the soldering manual that covers how to tin a tip"},
+        {"id": "d", "text": "The full text of every message in the student's previous chat"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O3",
+      "stem": "A student asks which blade to use for cutting acrylic on the band saw, and the answer is on one page of a 120-page manual. In one or two sentences, describe how an assistant using retrieval gets that page into the context."
+    }
+  ]
+}
