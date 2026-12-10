@@ -31,11 +31,29 @@ I want to add a quiz reviewer subagent that catches stems giving away the rule, 
 
 ### Round 2
 
-**Run:** TODO
+**Run:** bench/runs/_live/20261210-001637-agent-architecture-m30-r1 (quiz, grade-s1)
 
 **My thoughts:**
 
-TODO
+The quiz reviewer definitely helped. Option lengths are balanced now, the stems stopped giving away the answers, and q4 actually asks for a short explanation instead of a single word guess. The scenarios feel more varied too. My only complaint is that it flagged 24 items on both passes and made up ids M7 through M10, which drove up the token cost.
+
+Next I want a grade reviewer subagent. On submission s1, the summary leaked internal ids ("(M4)" and "(M3)") right to the student. On top of that, q4, q5, and q6 were all missing a reread pointer even though none of them were fully correct.
+
+**What changed:**
+
+- Kind: new subagent
+- Files: tutor/.claude/agents/grade-reviewer.md, tutor/.claude/skills/grade/SKILL.md
+- Why: The grade summary leaked "(M4)" and "(M3)" and the wrong or partial items q4, q5 and q6 had no reread pointer, so a grade-reviewer subagent that reads PREFERENCES.md now checks every draft for verdicts, real misconception ids, no ids in learner-facing text, a reread pointer on every wrong or partial item, length and fit, and the grade skill drafts in drafts/, revises on its findings for at most two passes, then writes grades/ once and a record in review-records/.
+
+### Round 3
+
+**Run:** bench/runs/_live/20261210-003557-agent-architecture-m30-r1 (grade-s1, teach)
+
+**My thoughts:**
+
+The grade reviewer worked well. Both problems from Round 2 are gone: the summary stopped leaking internal ids, and every wrong or partial item now ends with a reread pointer. The reviewer only needed two passes to reach zero findings, though q6 still ran slightly long at 49 words.
+
+Next I want to add a lesson reviewer subagent. Looking at this teach run, the lesson left out the TL;DR at the start even though PREFERENCES.md asks for one. It also dropped in "BM25" without defining it, brought up "/memories" path validation details that go past what a beginner needs, and came in near the short end at a 0.67 length ratio. A lesson reviewer should check for the TL;DR, undefined terms, beginner level fit, and target length before finishing.
 
 **What changed:**
 

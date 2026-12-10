@@ -36,9 +36,16 @@ Name a misconception id only when the response shows it, from the ids the worksp
 - The `summary` is two or three sentences: what they have down, the one thing to work on, and one concrete next step.
 
 Count before you write: if an item's feedback runs past its limit, cut it.
+Every `wrong` and `partial` item ends by naming where to reread. Never put a misconception id, an objective id or a file name in any feedback or in the summary; name the idea in words.
 
-## After grading
+## Review loop, then write
 
-1. Write `grades/NNNN-sN.json` exactly as `FORMATS.md` shows.
-2. Write a learning record for what the grades show, in the format in `.claude/skills/teach/references/LEARNING-RECORD-FORMAT.md`, and update `NOTES.md`.
-3. Finish in the chat with the summary and the one next step, nothing more.
+1. **Write a draft**, not the final file: the grades to `drafts/grades-NNNN-sN.json`, exactly as `FORMATS.md` shows for `grades/NNNN-sN.json`. Never put a draft in `grades/`.
+2. **Review loop, at most two passes.** Start the `grade-reviewer` subagent with a task message that gives only the paths of the draft grades, the quiz, its key, the submission, and the lesson the quiz is on if there is one. Do not pass your own reasoning. **Wait for its report** before you go on.
+   - If it ends `FINDINGS: 0`, the loop is done.
+   - Otherwise fix every finding in the draft, or note why you did not, and start the reviewer again on the revised draft. Wait for that report too.
+   - Stop after the second review, whatever it says, and fix what you can from it.
+3. **Write the final file once**, with the file-writing tool (no shell): `grades/NNNN-sN.json`, from the last version of the draft.
+4. **Write a record** to `review-records/NNNN-sN-grade.md`: how many passes ran, each finding by check number and item id, what you changed for it or why you did not, and the final `FINDINGS` count.
+5. Write a learning record for what the grades show, in the format in `.claude/skills/teach/references/LEARNING-RECORD-FORMAT.md`, and update `NOTES.md`.
+6. Finish in the chat with the summary and the one next step, nothing more.
