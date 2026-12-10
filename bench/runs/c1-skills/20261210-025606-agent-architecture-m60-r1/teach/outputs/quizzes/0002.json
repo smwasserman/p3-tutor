@@ -1,0 +1,56 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "On Monday a student tells your makerspace assistant that they only come in the evenings. On Wednesday they start a new session and the assistant asks again. Your program saved nothing between the sessions. What best explains why it asks again?",
+      "options": [
+        {"id": "a", "text": "The window was too small to hold a chat from two days earlier"},
+        {"id": "b", "text": "Nothing from Monday was loaded into the new session's context"},
+        {"id": "c", "text": "The model deletes what it has heard once a few days pass"},
+        {"id": "d", "text": "The model must be retrained before it can use any new fact"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "objective": "O3",
+      "stem": "An agent's system prompt and tool descriptions total 800 tokens and the student's question is 100 tokens. The loop makes three model calls: the first requests a tool, the second requests another tool, and the third writes the final answer. Each tool request the model writes is 50 tokens. The first tool's result is 200 tokens and the second's is 600 tokens. Each call's input is the whole conversation so far. How many input tokens are sent in total across the three calls?",
+      "unit": "tokens"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A teammate proposes pasting all 40 machine manuals into the system prompt because the chosen model's context window is big enough to hold them. What is the strongest objection for a team with a small model budget?",
+      "options": [
+        {"id": "a", "text": "It would cost nothing extra, because the window is already paid for"},
+        {"id": "b", "text": "The model would learn the manuals and keep them for later sessions"},
+        {"id": "c", "text": "All of that text would be sent, and billed, on every single call"},
+        {"id": "d", "text": "A model cannot read text that sits inside a system prompt"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "Your assistant could either read a student's training status from a note it saved in an earlier session, or look it up in the training database with a tool. In one sentence, why is the database lookup the better design for deciding whether to allow a booking?"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your manual search keeps missing a chunk that reads only \"Set speed to 40% and power to 70%\"; the machine and material are named in a heading on an earlier page. Which change to the indexing step is most likely to help?",
+      "options": [
+        {"id": "a", "text": "Add the machine name and section heading to each chunk before indexing"},
+        {"id": "b", "text": "Switch to a model with a larger context window to read the chunk"},
+        {"id": "c", "text": "Make the system prompt longer with a reminder to search carefully"},
+        {"id": "d", "text": "Resend the conversation more often so the model sees the chunk again"}
+      ]
+    }
+  ]
+}

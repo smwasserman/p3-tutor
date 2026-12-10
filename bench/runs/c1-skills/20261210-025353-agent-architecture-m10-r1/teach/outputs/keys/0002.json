@@ -1,0 +1,39 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "A model call forgets everything when it ends; a new session starts with an empty context unless the program saved and reloaded the information. Choosing a, c or d shows the belief that the model remembers users by itself.",
+      "distractors": {"a": "M3", "c": "M3", "d": "M3"}
+    },
+    {
+      "id": "q2",
+      "answer": "a",
+      "rationale": "The whole context is sent on every call, so manual text pasted in at the start is paid for on every step of the run. It is not billed once (b), and it is not forgotten between calls (c) because the program resends it."
+    },
+    {
+      "id": "q3",
+      "answer": "a",
+      "rationale": "This is retrieval: a search tool finds the relevant page and only that page enters the context. A notes file (b) carries facts across sessions, a step limit (c) stops loops, and a table of contents (d) does not supply the page itself."
+    },
+    {
+      "id": "q4",
+      "answer": "Save the status outside the model (a file or database) and load it into the context, or give the model a tool to look it up, at the start of the session.",
+      "accepted": [
+        "Store it in a file or database and load it back into the context in the next session.",
+        "Keep notes outside the context and retrieve the student's record when a new session starts."
+      ],
+      "rationale": "Full credit needs both saving it outside the context and getting it back into the context (or a tool) in the new session. Only saying 'the model remembers' is wrong and shows M3; only saving without loading is partial."
+    },
+    {
+      "id": "q5",
+      "answer": "The program carries them by resending the message history on every call, and the cost is that every call gets longer and more expensive, and recall can degrade.",
+      "accepted": [
+        "The program resends the history each call; a longer context costs more tokens each step.",
+        "The message history kept by the program is sent again each time, so cost grows."
+      ],
+      "rationale": "Full credit names the program (not the model) resending the history, and the growing token cost. Saying the model remembers it itself is wrong; naming only one half is partial."
+    }
+  ]
+}

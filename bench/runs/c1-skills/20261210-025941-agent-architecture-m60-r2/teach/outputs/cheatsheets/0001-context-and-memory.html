@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cheat sheet: context and memory in an agent</title>
+<style>
+  body { max-width: 42rem; margin: 0 auto; padding: 2rem 1rem; font-family: Charter, Georgia, serif; line-height: 1.5; background: #fffdf8; color: #1f1d1a; }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.1rem; margin-top: 1.5rem; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 0.35rem 0.5rem; border-bottom: 1px solid #e4dfd4; vertical-align: top; }
+  @media (prefers-color-scheme: dark) { body { background: #171614; color: #e9e5dc; } th, td { border-color: #36332e; } }
+</style>
+</head>
+<body>
+<h1>Context and memory in an agent</h1>
+<h2>Terms</h2>
+<ul>
+  <li><b>Context window</b>: all text the model sees in one call: system prompt, tool definitions, messages, tool results, its own output.</li>
+  <li><b>Stateless</b>: the model keeps nothing between calls; the program re-sends the message list.</li>
+  <li><b>Context rot</b>: recall gets worse as the context grows.</li>
+  <li><b>Memory</b>: information stored outside the window and loaded into a later context.</li>
+  <li><b>Retrieval</b>: a search step that puts only the relevant chunks into the context.</li>
+</ul>
+<h2>Cost rule</h2>
+<p>Call n sends everything before it. Total input = sum of all call sizes, not just the last one. Tool definitions are sent on every call.</p>
+<h2>Shrinking a long run (lightest first)</h2>
+<ol><li>Clear old tool results</li><li>Compaction: summarize and restart</li><li>Sub-agent with its own clean context</li></ol>
+<h2>Where does it live?</h2>
+<table>
+<tr><th>Lasts</th><th>Layer</th><th>Example</th></tr>
+<tr><td>One call</td><td>Context window</td><td>Fresh calendar result</td></tr>
+<tr><td>One conversation</td><td>Message list</td><td>Booking choices so far</td></tr>
+<tr><td>Many sessions, small and stable</td><td>Stored notes</td><td>Prefers afternoons</td></tr>
+<tr><td>Trusted source, changes</td><td>Read by a tool each time</td><td>Training record, calendar</td></tr>
+<tr><td>Large reference</td><td>Searchable index</td><td>Machine manuals</td></tr>
+</table>
+<p>Source: <a href="https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents">Anthropic: effective context engineering</a>. Lesson: <a href="../lessons/0001-context-and-memory-in-an-agent.html">Context and memory in an agent</a>.</p>
+</body>
+</html>

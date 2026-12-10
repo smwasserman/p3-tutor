@@ -1,0 +1,33 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "The model is stateless: each call sees only the text the program sends. Without a saved note re-loaded in the new session, nothing carries over. Option a blames window size, which does not create persistence."
+    },
+    {
+      "id": "q2",
+      "answer": 6600,
+      "tolerance": 0,
+      "rationale": "Call 1 sends 1,600; call 2 sends 1,600 + 600 = 2,200; call 3 sends 2,200 + 600 = 2,800. Total 1,600 + 2,200 + 2,800 = 6,600. An answer of 2,800 counts only the final context and misses that every call re-sends the history."
+    },
+    {
+      "id": "q3",
+      "answer": "c",
+      "rationale": "Retrieval loads only the few relevant, labelled chunks, so each call stays small and cheap and the relevant text is not buried. Loading all or some manuals every call pays for them on every step."
+    },
+    {
+      "id": "q4",
+      "answer": "Read it from the database with a tool, because a copied note can go stale and the database is the trusted source.",
+      "accepted": ["read it from the database", "use a tool to read the database", "read it from the database each time because a copy can become out of date"],
+      "rationale": "Facts with a single trusted source should be fetched from it, since a copied note can be outdated and this is a safety matter."
+    },
+    {
+      "id": "q5",
+      "answer": "Clear old tool results, replacing the bulky used calendar results with short placeholders; or compact by summarizing the conversation into a new context.",
+      "accepted": ["clear old tool results", "tool result clearing", "compaction", "summarize the conversation", "replace old results with short placeholders"],
+      "rationale": "Clearing used tool results is the lightest way; compaction summarizes the history into a fresh context, losing whatever the summary omits."
+    }
+  ]
+}

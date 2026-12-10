@@ -1,0 +1,50 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "On Monday a student tells your makerspace assistant they are left-handed and prefer the lathe. On Wednesday they start a brand-new session and the assistant knows nothing about this. Your program saved nothing. Why does the assistant not know it?",
+      "options": [
+        {"id": "a", "text": "The model's context window was too small to hold it"},
+        {"id": "b", "text": "The model keeps nothing between calls or sessions"},
+        {"id": "c", "text": "The model deletes details it judges to be unimportant"},
+        {"id": "d", "text": "The model needs more conversations before it learns"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "objective": "O3",
+      "stem": "In your agent, the system prompt and tool definitions take 1,500 tokens and the student's question takes 100 tokens. Each tool step adds 600 tokens (the model's request plus the tool result) to the messages. The model is called three times: two tool steps, then the final answer. What is the total number of input tokens sent across all three calls?",
+      "unit": "tokens"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your assistant must answer questions from 40 machine manuals totalling about 250,000 tokens, and the model's window could hold all of them. Which design best fits a small model budget?",
+      "options": [
+        {"id": "a", "text": "Put all 40 manuals in every call so nothing is missed"},
+        {"id": "b", "text": "Put the five most used manuals in every call"},
+        {"id": "c", "text": "A search tool returns a few labelled chunks per question"},
+        {"id": "d", "text": "Ask students to paste the relevant page into the chat"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "A student's training status for the band saw is kept in the university's training database. Should the assistant copy it into its own memory notes, or read it from the database with a tool when needed? Answer in one sentence, with the reason."
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O3",
+      "stem": "A long booking conversation has filled the context with large, already-used calendar results. Name one way the program can shrink the context without ending the conversation, and say what it removes or replaces."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "a",
+      "rationale": "The model is stateless and the context is discarded when a session ends, so unless code saves and reloads something, Thursday's context holds nothing from Monday. Options b and d show the misconception that the model remembers earlier conversations by itself; option c describes summarising nobody does automatically.",
+      "distractors": {"b": "M3", "c": "M3", "d": "M3"}
+    },
+    {
+      "id": "q2",
+      "answer": "b",
+      "rationale": "Every model call receives the entire accumulated context, so each step pays for all earlier tokens again, and the cost per step grows as results pile up. Nothing about the model or the tool changes in price, and input tokens are billed, not only the new output.",
+      "distractors": {}
+    },
+    {
+      "id": "q3",
+      "answer": "a",
+      "rationale": "Retrieval puts only the relevant pages into the context, which stays small, cheap and focused. Loading everything is too large and costly and hurts recall, reciting from training has no source for the details, and a first page alone will not hold the answer.",
+      "distractors": {}
+    },
+    {
+      "id": "q4",
+      "answer": "In a database or file that the application owns, outside the model; the model reads it through a tool call, and only the result enters its context.",
+      "accepted": [
+        "In a database, read through a tool such as check_training_record, so the result is put into the context.",
+        "Saved by the application outside the context and loaded into the context when needed."
+      ],
+      "rationale": "Full credit needs the storage outside the model or context, and the way it gets into the context (a tool call or loading it in). Saying the model remembers it is wrong and shows M3. Giving only the storage, or only the loading, is partial."
+    },
+    {
+      "id": "q5",
+      "answer": "Information the agent writes to storage outside the context so it can load it again later, which lets work continue after old context is cleared or summarised.",
+      "accepted": [
+        "Notes written to a file outside the context window that the agent can read back later, so nothing important is lost when the context is cleared.",
+        "Saved text outside the context that is loaded back in later, so the agent keeps key facts when the window is full."
+      ],
+      "rationale": "Full credit needs both: the notes are saved outside the context, and they let the agent keep or recover key information after the window is cleared or compacted. Saying only that notes are a bigger window is wrong."
+    }
+  ]
+}

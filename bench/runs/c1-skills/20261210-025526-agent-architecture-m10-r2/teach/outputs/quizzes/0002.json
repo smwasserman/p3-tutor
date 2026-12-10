@@ -1,0 +1,55 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A student chats with your makerspace assistant on Monday and says they are left-handed. On Thursday they start a new chat session and ask for a bandsaw tip. Your code saves nothing between sessions. What does the model know on Thursday?",
+      "options": [
+        {"id": "a", "text": "Only what Thursday's context contains, so nothing about Monday's chat"},
+        {"id": "b", "text": "Monday's chat, because the model keeps a private record of each user"},
+        {"id": "c", "text": "A short summary of Monday's chat, which the model writes by itself"},
+        {"id": "d", "text": "Monday's chat, as long as it fits inside the model's context window"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your assistant runs a long request with many tool calls, and each tool result is appended to the context. Why does the cost of each later step tend to be higher than that of the earlier ones?",
+      "options": [
+        {"id": "a", "text": "Later steps use a more expensive model than the earlier steps do"},
+        {"id": "b", "text": "Each step sends the whole accumulated context to the model again"},
+        {"id": "c", "text": "Tool calls cost more money each time that the same tool is used"},
+        {"id": "d", "text": "The model charges only for the new tokens that it writes out"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your team wants the assistant to answer from 40 machine manuals totalling thousands of pages, on a small budget. Which design is the best fit?",
+      "options": [
+        {"id": "a", "text": "Search the manuals and put only the matching pages in the context"},
+        {"id": "b", "text": "Put all 40 manuals in the context so that nothing is missed"},
+        {"id": "c", "text": "Ask the model to recite the manuals from what it learned in training"},
+        {"id": "d", "text": "Put the first page of each manual in the context and stop there"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "In one or two sentences: the assistant must know on a student's next visit which machines they have been trained on. Where should that information be stored, and how does the model get to see it?"
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O3",
+      "stem": "In one sentence, what is an agent's notes (agent memory), and why do they help when the context window fills up?"
+    }
+  ]
+}

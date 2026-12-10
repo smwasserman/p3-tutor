@@ -1,0 +1,55 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A student ends a chat with your makerspace assistant after being told she still needs the safety class. A week later she opens a brand-new chat. Your program saved nothing from the first chat. What does the assistant know about her?",
+      "options": [
+        {"id": "a", "text": "Her status, because the model keeps what it learned from users"},
+        {"id": "b", "text": "Nothing about her, since the new context starts without that chat"},
+        {"id": "c", "text": "Her status, but only if the chat was short enough to fit"},
+        {"id": "d", "text": "Her name only, since the model stores basic identifying details"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your team pastes all 400 pages of the machine manuals into the context at the start of every request. Which is the main cost problem with this design?",
+      "options": [
+        {"id": "a", "text": "Those tokens are sent and paid for again on every model call"},
+        {"id": "b", "text": "Tokens in the manuals are billed only once per student visit"},
+        {"id": "c", "text": "The manuals would be forgotten after the first call of a run"},
+        {"id": "d", "text": "The model refuses to read text that it has already seen"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "You want the assistant to find the one page about changing the router bit out of a long manual. Which design fits best?",
+      "options": [
+        {"id": "a", "text": "A search tool the model calls, loading only the matching page"},
+        {"id": "b", "text": "A notes file where the assistant saves every student's status"},
+        {"id": "c", "text": "A step limit that ends the loop after a fixed number of calls"},
+        {"id": "d", "text": "A longer system prompt that lists each manual's table of contents"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "In one or two sentences: what must your program do for the assistant to know a student's training status at the start of a new session?"
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O3",
+      "stem": "In one sentence: between two steps of the same run, what carries the earlier tool results to the model, and what is the cost of letting that grow?"
+    }
+  ]
+}

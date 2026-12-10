@@ -1,0 +1,155 @@
+{
+  "duration_api_ms": 118060,
+  "stop_reason": "end_turn",
+  "session_id": "9f8f3468-e534-4e45-8408-d7f83b4c7e27",
+  "total_cost_usd": 0.449735175,
+  "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 59174,
+    "cache_read_input_tokens": 395468,
+    "output_tokens": 14484,
+    "output_tokens_details": {
+      "thinking_tokens": 513
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 59174,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 557,
+        "cache_read_input_tokens": 57921,
+        "cache_creation_input_tokens": 12300,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 12300
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 20,
+      "outputTokens": 14484,
+      "cacheReadInputTokens": 395468,
+      "cacheCreationInputTokens": 59174,
+      "webSearchRequests": 0,
+      "costUSD": 0.4211228,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 513,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 59174,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-haiku-5-5": {
+      "inputTokens": 26560,
+      "outputTokens": 4692,
+      "cacheReadInputTokens": 3225,
+      "cacheCreationInputTokens": 28625,
+      "webSearchRequests": 2,
+      "costUSD": 0.028612375000000002,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 1479,
+      "cacheCreationEphemeral5mInputTokens": 28625,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 1,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 1
+    },
+    "started_in_background": 0,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 1,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "web-fetch": 1
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 23,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I wrote the 10-minute lesson on context and memory. It's at `lessons/0001-context-and-memory.html`. I haven't opened it in a browser, and I didn't count its words. I sized each section to the 10-minute budget, about 1,500 words.\n\n- **What it covers:**\n  - The context window and why every call re-sends, and re-bills, the whole context.\n  - What is kept between steps (the program's message list) and between sessions (nothing, unless your code saves it).\n  - Retrieval and notes as the two ways to hold more than fits in the window.\n  - Each topic has a short check, plus a worked example on where \"passed laser cutter training\" should live.\n  - There is a recall warm-up on the agent loop and two figures.\n- **Sources:** Anthropic's article on context engineering and its memory-tool documentation, both read in full. I also cited a Cloudflare Agents page on memory that I only saw in search results, not opened. They are listed in `RESOURCES.md`.\n- **Quiz:** quiz 0002 is ready, with five items and its key in `keys/0002.json`. To take it, type \"Quiz me on quiz 0002\".\n- **Other changes:**\n  - I added a line to `NOTES.md` that the lesson and quiz exist.\n  - I didn't write a cheat sheet or a learning record, since nothing has been graded yet.\n  - The quiz reuses the existing misconception id for \"the model remembers earlier chats by itself\".\n  - The lesson has no community link, because I haven't found a trusted one yet. `RESOURCES.md` lists that as a gap.\n\nQuiz 0001 has two submissions that are still ungraded. Do you want me to grade them next?",
+  "ttft_ms": 1551,
+  "type": "result",
+  "duration_ms": 113110,
+  "uuid": "6a3b3ebb-f51e-4d9d-87d4-7798108cc981",
+  "ttft_stream_ms": 1015,
+  "time_to_request_ms": 150,
+  "first_content_frame_ms": 1016,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 20,
+      "outputTokens": 14484,
+      "cacheReadInputTokens": 395468,
+      "cacheCreationInputTokens": 59174,
+      "webSearchRequests": 0,
+      "costUSD": 0.4211228,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 513,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 59174,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-haiku-5-5": {
+      "inputTokens": 26560,
+      "outputTokens": 4692,
+      "cacheReadInputTokens": 3225,
+      "cacheCreationInputTokens": 28625,
+      "webSearchRequests": 2,
+      "costUSD": 0.028612375000000002,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 1479,
+      "cacheCreationEphemeral5mInputTokens": 28625,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-23T04:06:58.808Z",
+  "written_at": "2026-12-10T02:57:19.525Z"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "The model keeps nothing between calls and each session's context starts empty, so Monday's fact is available on Wednesday only if the program saved it and loaded it back. Option c (the model forgets after some days) and option d show the belief that the model itself holds or fails to hold memories (M7); option a blames the window size, but a new session's context is nearly empty (M8).",
+      "distractors": {"a": "M8", "c": "M7", "d": "M7"}
+    },
+    {
+      "id": "q2",
+      "answer": 3850,
+      "tolerance": 0,
+      "rationale": "Call 1 input = 800 + 100 = 900. Call 2 = 900 + 50 + 200 = 1,150. Call 3 = 1,150 + 50 + 600 = 1,800. Total = 900 + 1,150 + 1,800 = 3,850. Answering 1,800 counts only the last call's input, as if the earlier text were sent once rather than resent on every call."
+    },
+    {
+      "id": "q3",
+      "answer": "c",
+      "rationale": "The whole system prompt is part of the context of every call, so the manuals would be resent and billed on each call of each request, and the cost grows with every manual added. Option a (the window is already paid for) is the belief that a bigger window is free (M8); option b is the belief that text in context changes the model or persists (M7).",
+      "distractors": {"a": "M8", "b": "M7"}
+    },
+    {
+      "id": "q4",
+      "answer": "The database is the authoritative, current record, while a saved note can be stale, wrong or invented.",
+      "accepted": [
+        "A note could be out of date or wrong, but the database always has the current, authoritative status.",
+        "The database is the source of truth and is always up to date; a note may be stale or incorrect.",
+        "Because training status is safety-critical, it should be looked up fresh from the system that owns it rather than trusted from a note that may be outdated."
+      ],
+      "rationale": "Full credit names the reason: the database is the current, authoritative record and a note may be stale or wrong, which matters for a safety decision. Saying only that a database is more reliable or more secure with no reason about staleness or authority is partial. Saying that the model cannot read notes, or that notes cost nothing, is wrong."
+    },
+    {
+      "id": "q5",
+      "answer": "a",
+      "rationale": "The chunk fails retrieval because it carries no hint of which machine or material it concerns; adding that context to each chunk before indexing lets the search match it (the idea behind contextual retrieval). A larger window (b), a longer prompt (c) or resending (d) cannot help the model use a chunk that was never retrieved.",
+      "distractors": {"b": "M8"}
+    }
+  ]
+}
