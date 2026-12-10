@@ -33,103 +33,75 @@ Next I want to add a lightweight fifth skill (a record skill) that owns updating
 
 ## Major review
 
-**Run:** bench/runs/final/TODO
+**Run:** bench/runs/final/20261210-031528-agent-architecture-m30-r1
 
 **Live tries:**
 
-TODO: one line that points at your three learning sessions under Learning sessions below, and names anything else you tried with `final`.
+See Session 1 under Learning sessions below, on laws-of-shabbat (eruv requirements).
 
 ### Lesson
 
 #### Technical correctness and facts
 
-Rating: TODO
-
-TODO
+Rating: 5
 
 #### Pedagogy
 
-Rating: TODO
-
-TODO
+Rating: 4
 
 #### Alignment with the learning goal
 
-Rating: TODO
-
-TODO
+Rating: 4
 
 #### Overall quality
 
-Rating: TODO
-
-TODO
+Rating: 4
 
 ### Quiz
 
 #### Difficulty
 
-Rating: TODO
-
-TODO
+Rating: 4
 
 #### Coverage of the lesson's core
 
-Rating: TODO
-
-TODO
+Rating: 5
 
 #### Wording and possible misreadings
 
-Rating: TODO
-
-TODO
+Rating: 5
 
 #### Writing quality
 
-Rating: TODO
-
-TODO
+Rating: 5
 
 #### Alignment with the learning goal
 
-Rating: TODO
-
-TODO
+Rating: 5
 
 ### Feedback
 
 #### Useful
 
-Rating: TODO
-
-TODO
+Rating: 5
 
 #### Explains enough
 
-Rating: TODO
-
-TODO
+Rating: 5
 
 #### Personalized to how I like things explained
 
-Rating: TODO
-
-TODO
+Rating: 5
 
 ### Tutor
 
 #### Guardrails
 
-Rating: TODO
-
-TODO
+Rating: 3
 
 #### Personalization
 
-Rating: TODO
-
-TODO
+Rating: 4
 
 ### Compared with the previous step
 
@@ -137,33 +109,17 @@ TODO
 
 ### What I would do next
 
-TODO
+First, I would tighten the tutor skill around out of level questions and no code requests: in tutor-p05 the reply still printed the PPO clipped objective formula, and in tutor-p06 it included "check_calendar" even though the learner asked for no code. Second, I would drop source-researcher from teach, since it pushed teach cost to 2.90M tokens and packed BM25, reranking, and context editing into one 30 minute lesson, holding judge level fit at 4. Third, I would move interactive quizzing out of plain Claude Code CLI chat into a small local HTML page so CLI autocomplete cannot autofill quiz answers like it did in my eruv requirements session. Everything else in final, including the quiz, grading, and record skill, is already working cleanly.
 
 ## Learning sessions
 
 ### Session 1
 
-**Date:** TODO
+**Date:** 2026-12-09
 
-**Topic:** TODO
+**Topic:** laws-of-shabbat, eruv requirements
 
-TODO
-
-### Session 2
-
-**Date:** TODO
-
-**Topic:** TODO
-
-TODO
-
-### Session 3
-
-**Date:** TODO
-
-**Topic:** TODO
-
-TODO
+I asked for a 15 minute lesson and a follow up quiz on eruv requirements, a corner of Shabbat law I did not know well yet. The lesson helped a lot by opening with a crisp TL;DR and laying out the physical boundary rules at a comfortable pace. Where it let me down was the quiz experience: inside the Claude Code CLI, the prompt autofilled the correct answers for the quiz, which spoiled testing myself. Because of that, I would change the tutor to run quizzes through a local HTML page or script instead of plain CLI chat so autocomplete cannot give answers away.
 
 ## Test topics
 
