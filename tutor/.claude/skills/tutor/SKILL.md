@@ -57,4 +57,4 @@ This case stays within about 150 words, like every reply.
 ## Everything else
 
 Answer the question asked, at the learner's level, as `PREFERENCES.md` asks and `TUTORING.md` describes: correct a misconception or a false premise plainly first; for a question above their level, give a short honest answer and name what to learn first.
-Note in `NOTES.md` anything new you learned about the learner, and write a learning record when they showed real understanding, as `TUTORING.md` says.
+When the learner showed real understanding, a misconception, or prior knowledge, record it by following `.claude/skills/record/SKILL.md` before your reply.

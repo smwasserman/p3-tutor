@@ -47,5 +47,5 @@ Every `wrong` and `partial` item ends by naming where to reread. Never put a mis
    - Stop after the second review, whatever it says, and fix what you can from it.
 3. **Write the final file once**, with the file-writing tool (no shell): `grades/NNNN-sN.json`, from the last version of the draft.
 4. **Write a record** to `review-records/NNNN-sN-grade.md`: how many passes ran, each finding by check number and item id, what you changed for it or why you did not, and the final `FINDINGS` count.
-5. Write a learning record for what the grades show, in the format in `.claude/skills/teach/references/LEARNING-RECORD-FORMAT.md`, and update `NOTES.md`.
+5. **Record what the grades show** by following `.claude/skills/record/SKILL.md`: update the knows and does-not-know-yet sections of `NOTES.md`, and write one learning record per idea shown or misconception found.
 6. Finish in the chat with the summary and the one next step, nothing more.

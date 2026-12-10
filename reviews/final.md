@@ -17,17 +17,19 @@ Keep every heading as it is, because `p3 check` reads them, and add a round by c
 
 ### Round 1 (optional)
 
-**Run:** TODO
+**Run:** bench/runs/_live/20261210-024814-agent-architecture-m30-r1 (grade-s1)
 
 **My thoughts:**
 
-TODO
+Grading itself worked cleanly on this run, yet the way the tutor tracks progress afterward is messy because no skill owns learner records. In NOTES.md, grading left "What Riley knows" and "What Riley does not know yet" untouched and just tacked bullets onto "Working notes". Meanwhile, learning record 0003-who-runs-the-tools.md lumps misconceptions and mastered ideas into one paragraph with no consistent structure.
+
+Next I want to add a lightweight fifth skill (a record skill) that owns updating NOTES.md and writing learning records after a grade or session. It should keep the "knows" and "does not know yet" sections current so later sessions read clean state.
 
 **What changed:**
 
-- Kind: TODO
-- Files: TODO
-- Why: TODO
+- Kind: new skill
+- Files: tutor/.claude/skills/record/SKILL.md, tutor/.claude/skills/grade/SKILL.md, tutor/.claude/skills/tutor/SKILL.md
+- Why: Grading left NOTES.md's "What Riley knows" and "does not know yet" sections untouched and tacked bullets onto "Working notes", and learning record 0003 mixed a misconception with mastered ideas, so a record skill now owns those updates (each section edited in place, working notes kept for neither, one learning record per idea or misconception), and the grade and tutor skills follow it after they grade or tutor.
 
 ## Major review
 
