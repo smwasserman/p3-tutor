@@ -60,7 +60,7 @@ Two things still need work. First, the teach skill skipped its second review pas
 
 ## Major review
 
-**Run:** bench/runs/c3-split/TODO
+**Run:** bench/runs/c3-split/20261210-021848-agent-architecture-m30-r1
 
 **Live tries:**
 
@@ -70,27 +70,27 @@ TODO
 
 #### Technical correctness and facts
 
-Rating: TODO
+Rating: 5
 
-TODO
+All six O3 facts are accurate with zero misconceptions and zero dead links, and pass 1 caught mismatched token counts between the sketch and worked example.
 
 #### Pedagogy
 
-Rating: TODO
+Rating: 4
 
-TODO
+The planner and writer nailed the 30 minute target at a 1.02 length ratio (4,613 words), though the TL;DR still landed below the table of contents on pass 1 and took 33 findings to clean up.
 
 #### Alignment with the learning goal
 
-Rating: TODO
+Rating: 4
 
-TODO
+Judge level fit slipped from 5 to 4 because extra details from the source researcher on BM25, embeddings, and Anthropic retrieval miss rates went beyond what a beginner needs.
 
 #### Overall quality
 
-Rating: TODO
+Rating: 4
 
-TODO
+Pacing improved a lot from 0.70 to 1.02, yet the finished lesson did not beat c2-review overall while teach cost climbed from 1.81M to 2.92M tokens.
 
 ### Compared with the previous step
 
@@ -98,4 +98,4 @@ TODO
 
 ### What the next step should fix
 
-TODO
+In final, I should drop source-researcher, since its extra material on BM25 and Anthropic retrieval miss rates pulled level fit down to 4 and pushed teach cost to 2.92M tokens with 33 and 21 findings. I should also drop quiz-reviewer because it still adds heavy token cost without beating c1-skills reliably, while keeping lesson-planner, lesson-writer, and grade-reviewer. Finally, final needs the keys/ guard, a fix for tutor-p02 and tutor-p05 from c1-skills, and one lightweight fifth skill so the whole pipeline runs faster and cheaper.
