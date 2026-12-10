@@ -54,7 +54,7 @@ One or two sentences: as the requested length grows from 10 to 60 minutes, which
 For example: "The single-agent `c1-skills` loses more than `final` as lessons get longer, because one context writing a 60-minute lesson drifts from the plan, so its `teach_facts_correct` falls further from 10 to 60 minutes, and `final` wins more of the blind pairs at 60 minutes than at 10."
 It should be something you could be wrong about.
 
-TODO: your hypothesis.
+As the requested lesson length grows from 10 to 60 minutes, `c1-skills` will lose more quality than `final` in the judge's `level_fit` score (and win fewer blind comparisons at 60 minutes than at 10). Writing a 60-minute lesson in one context makes a single agent drift from the plan and learner level, while `final` splits planning, writing, and reviewing so each step stays on track.
 
 ---
 
@@ -69,7 +69,7 @@ Across both lengths there are four pairs: 4 of 4 gives a p-value of 0.125, so th
 An objective measure, such as `teach_facts_correct` or the judge's level fit, gives two numbers per cell, and you can see a difference only when it is larger than the spread between the two runs.
 So choose a Δ that is large enough to matter and large enough for two runs to see.
 
-TODO: your primary measure and your Δ, with the reason.
+My primary measure is the judge's `level_fit` score (`jobs.teach.judge.level_fit`, 1 to 5 in `score.json`), with delta = 1.0 point. On a 5-point scale, a 1-point drop is the smallest change a learner notices, and unlike `teach_facts_correct` (already 1.00 across baseline and `c1-skills`), `level_fit` has room to move; the non-overlapping range rule in section 4 guards against 1-point run-to-run noise.
 
 ---
 
@@ -85,7 +85,10 @@ At least these:
 - **Cost against length:** tokens per minute of lesson for each config, and whether `final`'s overhead grows in step with length or faster.
   Say whether you divide by the minutes requested or by the estimated minutes.
 
-TODO: your measures, and how you compute each one.
+- Primary measure: `jobs.teach.judge.level_fit` per cell from each run's `score.json`, reported as mean and range (min to max) of the two runs.
+- Blind comparison: One session per length (`uv run p3 compare c1-skills final --job teach --teach-only --minutes 10` and `--minutes 60`), never across lengths, reporting `final`'s share of non-tie picks at each length.
+- Length accuracy: `teach_length_ratio` per cell (words / 150 / requested minutes). If a cell falls outside 0.6 to 1.5, I keep the runs, still apply the section 4 rule, and flag that cell as confounded by length.
+- Cost against length: `tokens_total` divided by requested minutes (10 or 60) for each cell, plus `final`'s overhead (`final` mean `tokens_total` minus `c1-skills` mean `tokens_total`) at 10 and 60 minutes to check whether 60-minute overhead exceeds 6x the 10-minute overhead.
 
 ---
 
@@ -105,7 +108,15 @@ This is the default rule, and you can tighten it, but do not loosen it after you
 Then name the threats to validity you will report (lecture 22): blinding failures (your could-tell share at each length), judge bias toward longer outputs (lecture 24), the rough length estimate, and two runs per cell.
 Say which one worries you most for your hypothesis.
 
-TODO: confirm or tighten this rule, and name your threats to validity.
+I keep the default rule in the table above as written, comparing each config's change in `level_fit` from 10 to 60 minutes against delta = 1.0 and checking whether the 60-minute ranges overlap.
+
+Threats to validity I will report:
+- Blinding failures: the could-tell share at 10 and 60 minutes.
+- Judge bias toward longer outputs: never comparing 10 against 60 minutes blind, while noting any length bias in automated judge scores.
+- Rough length estimate: 150 words per minute misses time spent on diagrams and exercises.
+- Two runs per cell: noisy mean and range estimates and only two blind pairs per length.
+
+Two runs per cell worries me most, because with only two runs any single outlier creates overlapping ranges and pushes the outcome to inconclusive.
 
 ---
 

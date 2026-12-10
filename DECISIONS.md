@@ -26,7 +26,7 @@ They are about what you chose and what you saw, and the Builder and the Guide ne
 Of everything you changed while building `c1-skills`, which one change to a skill made the biggest difference, and how do you know?
 Name the round, and give the evidence: a rating that moved, a check in `REPORT.md` that moved, or a quote from an output before and after.
 
-TODO: your answer to prompt 1.
+Adding the `tutor` skill in Round 3 (with the Round 5 hint fix) made the biggest difference in `c1-skills`. Pulling tutoring out of `/teach` with a length limit and option-neutral hints raised `behavior met` from 0.61 in `c0-baseline` to 0.67 in `c1-skills` and kept replies short and direct.
 
 ---
 
