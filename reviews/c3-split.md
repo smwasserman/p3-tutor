@@ -28,17 +28,35 @@ Trying to plan, budget section lengths, and write all the HTML in one context le
 
 ### Round 2
 
-**Run:** TODO
+**Run:** bench/runs/_live/20261210-013434-agent-architecture-m30-r1 (teach)
 
 **My thoughts:**
 
-TODO
+The planner helped a lot. Length ratio jumped from 0.70 to 0.92, reviewer findings fell from 21 and 18 down to 13 on both passes, and teach tokens actually dropped from 1.81M to 1.33M.
+
+Even with a solid plan, drafting the entire lesson inside the main teach context still produced small slips that forced two full review passes. In 0001-lesson.md, the draft falsely claimed "you wrote tool descriptions in the previous lesson", wrote "the model keeps what it concluded" on pass 2, and left terms like top_k and source of truth unglossed. Next I want to split out a lesson writer subagent that runs once per lesson to draft the whole page from the plan in one fresh context, keeping one consistent voice without multiplying subagent calls.
 
 **What changed:**
 
-- Kind: TODO
-- Files: TODO
-- Why: TODO
+- Kind: new subagent
+- Files: tutor/.claude/agents/lesson-writer.md, tutor/.claude/skills/teach/SKILL.md
+- Why: Drafting in the main teach context still produced slips the reviewer had to catch ("you wrote tool descriptions in the previous lesson", "the model keeps what it concluded", top_k and source of truth unglossed), so a lesson-writer subagent now drafts the whole lesson once from the plan in a fresh context, with rules to gloss every term and identifier at first use, claim nothing about the learner's past without a record, and state only what the sources support, and the teach skill hands it the plan and then runs its review loop on that draft.
+
+### Round 3
+
+**Run:** bench/runs/_live/20261210-014908-agent-architecture-m30-r1 (teach)
+
+**My thoughts:**
+
+The lesson writer helped with pacing and speed. Length ratio climbed to 0.97 at 4,376 words, time dropped from 8.5 to 7.1 minutes, and all automated checks stayed clean with zero permission denials.
+
+Two things still need work. First, the teach skill skipped its second review pass even with 15 findings, so the revised draft was never checked again and the TL;DR still had to be moved up. Second, several findings in 0001-lesson.md came from source handling: context rot attribution in A1c, just in time retrieval nuance in A3, and a missing checked community link in C11. Next I want to add a source researcher subagent to gather and verify references before drafting starts, and enforce running the second review pass whenever pass 1 still has findings.
+
+**What changed:**
+
+- Kind: new subagent
+- Files: tutor/.claude/agents/source-researcher.md, tutor/.claude/agents/lesson-planner.md, tutor/.claude/agents/lesson-writer.md, tutor/.claude/skills/teach/SKILL.md
+- Why: Several lesson findings came from source handling (context rot attribution in A1c, the just-in-time retrieval caveat in A3, no checked community link in C11), so a source-researcher subagent now opens and verifies every source before planning and writes drafts/sources-NNNN.md with each claim's quote, exact attribution, caveats and a checked community, and the planner (which no longer searches the web) and the writer work only from that file; enforcing the second review pass is left for Round 4.
 
 ## Major review
 

@@ -111,10 +111,10 @@ Read `references/LESSONS.md` and `references/lesson-template.html`, then the tit
 
 1. **Pin down the lesson:** the objective and its id, the requested length in minutes, where the learner starts, and the one tangible win they will walk away with.
    When no length is asked for, use the one `PREFERENCES.md` implies, or 15 minutes, declare it in `p3-minutes`, and say in your message that the learner can ask for a shorter or longer lesson.
-2. **Plan, with the `lesson-planner` subagent.** Start it with a task message that gives only the objective's id and text, the requested minutes, and the plan's path, `drafts/plan-NNNN.md`. **Wait for its report**, then read the plan.
-   Add the plan's sources to `RESOURCES.md` in the format in `references/RESOURCES-FORMAT.md`.
-3. **Follow the plan as written:** its sections in order, each to its word budget, its terms defined where the plan says, its examples and practice checks, and nothing from its out-of-scope list. If a section runs short, add a worked example or practice, never padding. Change the plan only to fix an error, and say so in the review record.
-4. **Write a draft of the lesson** from the plan to `drafts/lesson-NNNN-<slug>.html`, following `FORMATS.md` and the template: beautiful and self-contained, with figures, worked examples, practice with immediate feedback, and citations. Never put a draft in `lessons/`.
+2. **Sources, with the `source-researcher` subagent.** Start it with a task message that gives only the objective's id and text and the sources file's path, `drafts/sources-NNNN.md`. **Wait for its report.** Add its sources and community to `RESOURCES.md` in the format in `references/RESOURCES-FORMAT.md`.
+   **Then plan, with the `lesson-planner` subagent.** Start it with a task message that gives only the objective's id and text, the requested minutes, the sources file's path, and the plan's path, `drafts/plan-NNNN.md`. **Wait for its report**, then read the plan.
+3. **Draft, with the `lesson-writer` subagent.** Start it once, with a task message that gives only the plan's path, the sources file's path, the draft's path `drafts/lesson-NNNN-<slug>.html`, the objective's id and the requested minutes. **Wait for its report.** Do not write the draft yourself; never put a draft in `lessons/`.
+4. **Check the draft against the plan** yourself: every section present and near its budget, and the quiz number in the closing filled in.
    **Review loop, at most two passes.** Start the `lesson-reviewer` subagent with a task message that gives only the draft's path, the objective's id and text, and the requested minutes. Do not pass your own reasoning. **Wait for its report** before you go on.
    - If it ends `FINDINGS: 0`, the loop is done.
    - Otherwise fix every finding in the draft, or note why you did not, and start the reviewer again on the revised draft. Wait for that report too.
