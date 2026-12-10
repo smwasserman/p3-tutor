@@ -1,0 +1,56 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A student finishes 3D printer training on Monday. When they return the next Monday, a brand-new session starts and the assistant must already know they are trained. Which design achieves this?",
+      "options": [
+        {"id": "a", "text": "Trust the model to remember Monday, since it handled that conversation"},
+        {"id": "b", "text": "Pick a model with a bigger window so last week still fits in it"},
+        {"id": "c", "text": "Save a note through a tool call and have the program load it first"},
+        {"id": "d", "text": "Add every trained student's name to the system prompt for all visits"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "objective": "O3",
+      "stem": "An agent request takes 5 model calls. The first call sends 1,000 input tokens. Each later call resends everything from before and adds 200 new tokens (the model's request plus the tool result). How many input tokens are sent across all 5 calls in total?",
+      "unit": "tokens"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your assistant must answer from 3,000 pages of machine manuals. A student asks for the torque setting in the CNC router's collet-change procedure. Which approach keeps cost per request low while still finding that setting?",
+      "options": [
+        {"id": "a", "text": "Search the manuals and put only the few best-matching chunks in the window"},
+        {"id": "b", "text": "Put all 3,000 pages in every request so that nothing can be missed"},
+        {"id": "c", "text": "Summarize the manuals by compaction and keep only that summary in the window"},
+        {"id": "d", "text": "Write the manuals into a notes file and have the model load all of it"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "A teammate says: \"The model has a huge context window, so we can paste every manual into every request.\" In one or two sentences, give one reason this is still a poor design."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "During a visit the model asks for a write_notes call to save a student's new training status, but your program has no code that handles write_notes. What is saved?",
+      "options": [
+        {"id": "a", "text": "The status is saved, because the model stores what it decides to"},
+        {"id": "b", "text": "The status is saved, because it is in the window for the visit"},
+        {"id": "c", "text": "The status is saved, but only until the current visit ends"},
+        {"id": "d", "text": "Nothing, because the model only requests it and the program saves"}
+      ]
+    }
+  ]
+}

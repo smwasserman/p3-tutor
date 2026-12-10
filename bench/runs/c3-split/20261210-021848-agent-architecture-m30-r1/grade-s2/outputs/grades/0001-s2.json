@@ -1,0 +1,43 @@
+{
+  "quiz": "0001",
+  "submission": "s2",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: the loop of action, result and next step is what makes it an agent."
+    },
+    {
+      "id": "q2",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: the model only writes the request; the program runs the tool."
+    },
+    {
+      "id": "q3",
+      "verdict": "wrong",
+      "misconception": "M6",
+      "feedback": "You assumed it will fix the bug if left running, but a loop with the same failing result repeats forever. It needs a stopping condition such as a step limit; revisit how an agent loop ends."
+    },
+    {
+      "id": "q4",
+      "verdict": "partial",
+      "misconception": "M4",
+      "feedback": "The count of 4 is right, but the model does not run tools; it only requests them and the program runs them. Each call ends in one request or the final answer. Revisit who runs a tool: the model or the program."
+    },
+    {
+      "id": "q5",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: the result becomes the next input, so the model can decide its next step."
+    },
+    {
+      "id": "q6",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "The name is part of it, but the model relies on each tool's whole description: what it does and its parameters. A name alone can mislead. Revisit how the model chooses a tool from its description."
+    }
+  ],
+  "summary": "You have the agent loop and the fact that the program feeds results back to the model. The one thing to work on: the model only requests a tool, chosen from its description, and the program runs it. Next, trace the three-tool laser cutter request again, marking which steps are model calls and which are program actions."
+}

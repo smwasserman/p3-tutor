@@ -1,0 +1,43 @@
+{
+  "quiz": "0001",
+  "submission": "s1",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: the loop of action, result and next step is what makes it an agent."
+    },
+    {
+      "id": "q2",
+      "verdict": "wrong",
+      "misconception": "M4",
+      "feedback": "You think the model opens the booking system itself. The model only outputs a request naming the tool and its arguments; the program runs it. Reread the part of the agent loop lesson on who carries out a tool call."
+    },
+    {
+      "id": "q3",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: a step limit is the stopping condition; more context or stronger prompts don't break a loop."
+    },
+    {
+      "id": "q4",
+      "verdict": "wrong",
+      "misconception": "M4",
+      "feedback": "The answer is 4, not 1. The model doesn't run tools; the program does, and each tool result starts a new model call: three tool requests plus the final answer. Reread the part of the agent loop lesson on the model being called once per step."
+    },
+    {
+      "id": "q5",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "Sending the result back to the model is right, but you left out why: so the model can use it to pick its next step or write the final answer. Reread the part of the agent loop lesson on how results feed the next step."
+    },
+    {
+      "id": "q6",
+      "verdict": "partial",
+      "misconception": "M3",
+      "feedback": "The tool list with names and descriptions is right. The claim that it remembers past choices from earlier sessions is wrong: memory is not automatic, and the model only sees what it is given. Reread the part of the agent loop lesson on tool descriptions."
+    }
+  ],
+  "summary": "You have the shape of the agent loop and know why a stopping condition matters, and you know the model chooses tools from their descriptions. The idea to fix is who does what: the model only requests a tool and the program runs it, and each result triggers a new model call. Next, trace the three-tool laser cutter question on paper, labelling each step as model or program."
+}

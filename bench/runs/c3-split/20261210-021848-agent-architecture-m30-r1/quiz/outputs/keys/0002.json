@@ -1,0 +1,43 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "c",
+      "rationale": "The code decides the order of the steps and the model only fills in each step, so this is a workflow. Calling a model several times (a) or having a search step (b) does not make a system an agent, and (d) gives a reason that does not decide the question: what matters is who chooses the next step."
+    },
+    {
+      "id": "q2",
+      "answer": "b",
+      "rationale": "The model chooses each next action and when to answer; the program only runs tools and enforces a cap. That makes it an agent. Having loop code (a) or a preset cap (c) does not make the program the one choosing steps, and merely having tools (d) is not the deciding point."
+    },
+    {
+      "id": "q3",
+      "answer": "d",
+      "rationale": "The steps are known in advance, so a fixed program gives predictable cost and behaviour, with the model used only where language is needed. An agent (a, c) or several agents (b) would pay for decisions that are never needed."
+    },
+    {
+      "id": "q4",
+      "answer": 66,
+      "tolerance": 0,
+      "rationale": "To be sure of covering every request, plan for the worst case of 9 calls each: 600 / 9 = 66.7, so 66 whole requests. The workflow would serve 600 / 3 = 200. Answering 200 uses the workflow's cost, and 67 rounds up past what the budget covers."
+    },
+    {
+      "id": "q5",
+      "answer": "a",
+      "rationale": "Which lookups are needed depends on what earlier results show, so the steps cannot be written in advance; this is where an agent, with the model choosing each next action, earns its extra cost. A fixed order (b) runs useless lookups or misses needed ones, and (c) and (d) cannot gather the information."
+    },
+    {
+      "id": "q6",
+      "answer": "Who decides the next step: the code, with the order written in advance, or the model?",
+      "accepted": [
+        "Who decides the next step, the code or the model?",
+        "Does the code fix the sequence of steps, or does the model decide what to do next?",
+        "Who controls what happens next, the program or the model?",
+        "Who owns the control flow?",
+        "Does the model choose its own next action?"
+      ],
+      "rationale": "Using a model does not make a system an agent. The test is who owns the control flow: code with a pre-written path is a workflow, a model choosing its next action from results is an agent. Answers that only count model calls or tools miss this."
+    }
+  ]
+}

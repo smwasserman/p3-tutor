@@ -1,0 +1,39 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "c",
+      "rationale": "A new session starts with an empty window, so the fact must be saved outside it: the model requests a save through a tool call, the program stores it, and the program loads it at the start of the next visit. The model keeps nothing between sessions (a), a bigger window is still empty at the start of a new session (b), and a prompt listing every student does not scale and is resent on every call (d).",
+      "distractors": {"a": "M3"}
+    },
+    {
+      "id": "q2",
+      "answer": 7000,
+      "tolerance": 0,
+      "rationale": "Each call sends the whole history again: 1,000 + 1,200 + 1,400 + 1,600 + 1,800 = 7,000 input tokens. An answer of 1,800 counts only the last call, and 1,800 is also the number of distinct tokens produced (1,000 + 4 x 200), so both miss that the history is resent on every call."
+    },
+    {
+      "id": "q3",
+      "answer": "a",
+      "rationale": "Retrieval brings only the few relevant chunks into the window, so the request stays small and the model sees the torque setting. Pasting everything (b) costs thousands of pages of input on every call and recall suffers; compaction (c) summarizes a conversation and would drop the exact figure; notes (d) are for small facts the agent saves, and loading the whole file puts the whole manual in the window again."
+    },
+    {
+      "id": "q4",
+      "answer": "Every call would pay for all those input tokens, and the model's recall gets worse as the window fills (context rot).",
+      "accepted": [
+        "It costs too much because the manuals are resent as input tokens on every call",
+        "Recall and accuracy degrade as the window fills, so the model may miss the right page",
+        "Cost per request would be very high because all the manual tokens are billed on every call",
+        "Context rot: more context is not automatically better, and answers get worse as the window grows"
+      ],
+      "rationale": "Either reason is fully correct: cost (every request resends and pays for all the manual tokens) or quality (recall degrades as the window grows). A window being large only raises the limit; it does not make a crowded window a good idea. Saying only that it will not fit is partial, since it may fit on a large window."
+    },
+    {
+      "id": "q5",
+      "answer": "d",
+      "rationale": "The memory pattern works through tool calls the application carries out: the model only writes a request. With no handler, no write happens, so nothing is saved. The model does not store anything itself (a), being in the window does not persist it beyond the session (b), and nothing is written for any duration (c).",
+      "distractors": {"a": "M3"}
+    }
+  ]
+}
