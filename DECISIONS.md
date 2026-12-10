@@ -46,7 +46,7 @@ The grade review loop earned its cost, while the quiz loop did not. Grade rose f
 Did the lesson get better by your own ratings, and what did the split cost against `c2-review`?
 Say in one sentence whether you would pay that price again.
 
-TODO: your answer to prompt 3.
+The lesson did not get better by my ratings, slipping from 5, 5, 5, 4 in `c2-review` to 5, 4, 4, 4 in `c3-split` even though length ratio improved from 0.70 to 1.02. Teach cost jumped from 1.81M tokens ($1.54) in `c2-review` to 2.92M tokens ($2.52) in `c3-split`, mostly because `source-researcher` pulled in extra details like BM25 and retrieval miss rates that lowered judge level fit to 4. I would keep the planner and writer for pacing, yet I would not pay the full 2.92M token price again with the source researcher in the loop.
 
 ---
 
@@ -64,7 +64,9 @@ TODO: your answer to prompt 4.
 Which component did you remove, and what did you predict would happen to quality and to cost before you ran it?
 Then the result, with the numbers of the ablation's run beside `final`'s, and what one run lets you claim and what it does not.
 
-TODO: your answer to prompt 5.
+Prediction before running `final-minus-source-researcher`: I am removing `source-researcher` because it was the most expensive addition in `c3-split` and pulled judge level fit down to 4. Without it, I expect teach token cost to drop noticeably (by roughly 1M tokens) while `teach_facts_correct` stays at 1.00 with 0 dead links and level fit holds at 4 or climbs back to 5, with the only downside being a possible missing checked community link or minor citation slip.
+
+TODO: add ablation result and what one run lets me claim after running `final-minus-source-researcher`.
 
 ---
 
