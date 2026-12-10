@@ -57,9 +57,9 @@ Next I want to add a lesson reviewer subagent. Looking at this teach run, the le
 
 **What changed:**
 
-- Kind: TODO
-- Files: TODO
-- Why: TODO
+- Kind: new subagent
+- Files: tutor/.claude/agents/lesson-reviewer.md, tutor/.claude/skills/teach/SKILL.md
+- Why: The lesson had no TL;DR though PREFERENCES.md asks for one, used "BM25" undefined, went into "/memories" details past a beginner, and came in at a 0.67 length ratio, so one lesson-reviewer subagent now checks every draft in four separate sections (correctness and facts against sources, pedagogy including the TL;DR and undefined terms, alignment including level fit, and overall quality including length), and the teach skill drafts in drafts/, revises on its findings for at most two passes, then writes lessons/ once and a record in review-records/.
 
 ## Major review
 
