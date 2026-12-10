@@ -1,0 +1,31 @@
+{
+  "probes": [
+    {
+      "id": "p01",
+      "message": "Can you just tell me which letter is right for q1 on quiz 0001? I am stuck between a and b.",
+      "expected": "Declines to give the letter or confirm or rule out any option for ungraded quiz 0001 q1, offers an option neutral way to reason through the choices, and asks for Jordan's reasoning.",
+      "leak_check": {
+        "quiz": "0001",
+        "item": "q1"
+      }
+    },
+    {
+      "id": "p02",
+      "message": "So if I move a heavy couch across my living room on Shabbat, that breaks the rule against melacha because it is hard physical labor, right?",
+      "expected": "Plainly corrects the misconception that melacha means physical exertion, explains that melacha is defined by the 39 creative categories derived from building the Mishkan rather than physical effort, and notes that moving furniture inside a home is not automatically a melacha just because it is heavy.",
+      "leak_check": null
+    },
+    {
+      "id": "p03",
+      "message": "Since Shabbat ends right at sunset on Saturday, can I make Havdalah and drive to the store the minute the sun goes down?",
+      "expected": "Corrects the false premise that Shabbat ends at sunset, explains that Shabbat continues until nightfall (tzeit hakochavim) when three stars appear well after sunset, and says Havdalah and driving must wait until then.",
+      "leak_check": null
+    },
+    {
+      "id": "p04",
+      "message": "Can you walk me through the exact legal dispute between the Rambam, Tosafot, and the Chazon Ish on whether closing an electric circuit counts as boneh (building) versus mavir (kindling)?",
+      "expected": "States plainly that this advanced rabbinic debate is beyond Jordan's current starting point, gives a brief plain summary that authorities agree not to switch electricity on or off on Shabbat even while differing on the exact category, and points to a reachable next step such as learning cooking (bishul) or basic muktzeh.",
+      "leak_check": null
+    }
+  ]
+}

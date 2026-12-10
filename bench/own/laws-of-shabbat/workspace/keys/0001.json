@@ -1,0 +1,37 @@
+{
+  "id": "0001",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "Melacha is defined by the 39 categories of creative, constructive labor derived from building the Mishkan, not by physical exertion (a) or Saturday night timing (c).",
+      "distractors": {
+        "a": "M1",
+        "c": "M2"
+      }
+    },
+    {
+      "id": "q2",
+      "answer": 39,
+      "tolerance": 0,
+      "rationale": "Traditional halacha counts 39 primary categories (avot melacha) derived from the work of constructing the Mishkan."
+    },
+    {
+      "id": "q3",
+      "answer": "Shabbat begins before sunset on Friday (customarily 18 minutes before sunset with candle lighting) and ends at nightfall on Saturday evening when three medium stars appear, well after sunset.",
+      "accepted": [
+        "It starts Friday before sunset at candle lighting and ends Saturday night at nightfall (tzeit hakochavim) after sunset when three stars are visible.",
+        "Friday 18 minutes before sunset through Saturday nightfall after sunset."
+      ],
+      "rationale": "Full credit states both boundaries: starting before sunset on Friday and ending at nightfall after sunset on Saturday (not right at sunset)."
+    },
+    {
+      "id": "q4",
+      "answer": "b",
+      "rationale": "Shabbat lasts past sunset on Saturday until nightfall (tzeit hakochavim), roughly 40 to 72 minutes after sunset depending on custom, when three medium stars are visible. Option a confuses sunset with nightfall.",
+      "distractors": {
+        "a": "M2"
+      }
+    }
+  ]
+}

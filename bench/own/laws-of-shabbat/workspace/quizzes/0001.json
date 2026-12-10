@@ -1,0 +1,60 @@
+{
+  "id": "0001",
+  "objective": "O1",
+  "title": "Melacha and the boundaries of Shabbat",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O1",
+      "stem": "Which statement best defines a prohibited melacha on Shabbat?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Any task that takes heavy physical effort or makes you tired"
+        },
+        {
+          "id": "b",
+          "text": "One of the 39 categories of creative work derived from building the Mishkan"
+        },
+        {
+          "id": "c",
+          "text": "Any activity done after sunset on Saturday evening"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "objective": "O1",
+      "stem": "How many primary categories of prohibited creative work (avot melacha) are traditionally derived from the construction of the Mishkan?",
+      "unit": "categories"
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "objective": "O1",
+      "stem": "In one or two sentences, state when Shabbat begins on Friday and when it ends on Saturday."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O1",
+      "stem": "When does Shabbat end on Saturday evening under traditional halacha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Right at sunset as soon as the sun drops below the horizon"
+        },
+        {
+          "id": "b",
+          "text": "At nightfall after sunset when three medium stars appear"
+        },
+        {
+          "id": "c",
+          "text": "At noon on Saturday after the morning meal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "laws-of-shabbat",
+  "title": "Laws of Shabbat: foundations for home observance",
+  "learner_summary": "A college student who grew up lighting Friday night candles and eating Shabbat dinner with family, and now wants to start keeping Shabbat more fully in their own apartment. They have had one introductory session covering when Shabbat starts and ends and the idea of the 39 categories of creative labor (melachot) derived from building the Mishkan. They have not yet studied kitchen laws like cooking and warming food (bishul), muktzeh, or carrying between domains.",
+  "minutes": 30,
+  "teach_objective": "O2",
+  "quiz_objective": "O3",
+  "graded_quiz": "0001",
+  "submissions": [
+    "s1"
+  ],
+  "objectives": [
+    {
+      "id": "O1",
+      "text": "Explain what defines prohibited creative work (melacha) on Shabbat, its origin in the 39 categories of the Mishkan, and when Shabbat begins and ends."
+    },
+    {
+      "id": "O2",
+      "text": "Explain the laws of cooking and reheating food (bishul) on Shabbat, including dry versus liquid foods, kli rishon versus kli sheni, and using a blech or warming tray set before Shabbat."
+    },
+    {
+      "id": "O3",
+      "text": "Explain the basics of muktzeh (objects set aside from use on Shabbat) and carrying between domains (hotzaah), including what an eruv permits and does not permit."
+    }
+  ],
+  "facts": [
+    {
+      "id": "F2.1",
+      "objective": "O2",
+      "text": "In traditional Shabbat law, bishul (cooking) prohibits heating raw food or liquid to yad soledet bo (roughly 110 to 120 degrees Fahrenheit, too hot to comfortably hold a hand in)."
+    },
+    {
+      "id": "F2.2",
+      "objective": "O2",
+      "text": "Under standard Ashkenazi practice, once a fully cooked dry solid food cools down it may be reheated on Shabbat (ein bishul achar bishul), whereas reheating a cooled liquid such as soup back to yad soledet bo is still prohibited."
+    },
+    {
+      "id": "F2.3",
+      "objective": "O2",
+      "text": "A kli rishon (the pot food was cooked in on the flame) is treated as capable of cooking even after removal from the heat, whereas a kli sheni (a second vessel food is poured into) is generally treated as not cooking most ordinary foods."
+    },
+    {
+      "id": "F2.4",
+      "objective": "O2",
+      "text": "A blech (metal cover over the burners and knobs) or a preset warming tray is used so that food kept warm from before Shabbat cannot be casually turned up or adjusted on Shabbat."
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "M1",
+      "text": "Melacha on Shabbat means anything physically tiring or strenuous.",
+      "correction": "Melacha refers to the 39 categories of creative, constructive labor derived from building the Mishkan, not physical exertion; moving heavy furniture inside a home can be permitted while striking a single match is prohibited."
+    },
+    {
+      "id": "M2",
+      "text": "Shabbat ends right at sunset on Saturday evening.",
+      "correction": "Shabbat begins before sunset on Friday (customarily 18 minutes before sunset at candle lighting) and ends only at nightfall (tzeit hakochavim) on Saturday evening, roughly 40 to 72 minutes after sunset depending on custom, when three medium stars are visible."
+    },
+    {
+      "id": "M3",
+      "text": "If food was already fully cooked before Shabbat, you can always reheat it on Shabbat even if it is a liquid soup.",
+      "correction": "The rule of no cooking after cooking (ein bishul achar bishul) applies to fully cooked dry solids; reheating a cooled liquid like soup back to yad soledet bo is prohibited under standard Ashkenazi practice."
+    }
+  ]
+}

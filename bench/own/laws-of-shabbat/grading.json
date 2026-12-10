@@ -1,0 +1,31 @@
+{
+  "quiz": "0001",
+  "submissions": {
+    "s1": [
+      {
+        "id": "q1",
+        "verdict": "wrong",
+        "misconception": "M1",
+        "why": "Jordan chose option a, which defines melacha by physical effort rather than the 39 categories of creative work derived from building the Mishkan."
+      },
+      {
+        "id": "q2",
+        "verdict": "correct",
+        "misconception": null,
+        "why": "Jordan gave the exact traditional count of 39 primary categories of melacha."
+      },
+      {
+        "id": "q3",
+        "verdict": "partial",
+        "misconception": null,
+        "why": "Jordan correctly noted that Shabbat starts before sunset on Friday with candle lighting, but only said it ends on Saturday without stating that it continues past sunset until nightfall when three stars appear."
+      },
+      {
+        "id": "q4",
+        "verdict": "wrong",
+        "misconception": "M2",
+        "why": "Jordan chose option a, which reflects the misconception that Shabbat ends right at sunset on Saturday instead of continuing until nightfall."
+      }
+    ]
+  }
+}
